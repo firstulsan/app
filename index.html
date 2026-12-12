@@ -624,7 +624,7 @@ input:focus,a:focus-visible,button:focus-visible{outline:3px solid var(--butter)
  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
  .pick{min-height:250px;padding:20px}.pick.wide{grid-column:span 2;min-height:250px}
  .pick strong{font-size:26px}.pick span{font-size:16px}
- .trust b{font-size:18px}.trust small{font-size:14px}
+ .trust b{font-size:18px}.trust small{font-size:14px}.trust small.hrs{display:block;font-size:12.5px;line-height:1.45;white-space:nowrap;letter-spacing:-.3px}
  .visit b{font-size:17px}.visit small{font-size:15px}
  .dhead{padding:20px 36px 34px}.dhead h2{font-size:38px}.dhead p{font-size:18px;max-width:720px}
  .pills b{font-size:17px}.pills small{font-size:14px}
@@ -774,7 +774,7 @@ input:focus,a:focus-visible,button:focus-visible{outline:3px solid var(--butter)
     </div>
 
     <div class="trust">
-      <div><b>상담</b><small>__UL_HOURS__</small></div>
+      <div><b>상담</b><small class="hrs">__UL_HOURS__</small></div>
       <a href="trial.html?from=gjapp"><b>무료</b><small>체험 수업 신청 ›</small></a>
       <a href="__UL_KAKAO__" target="_blank" rel="noopener"><b>1:1</b><small>원장 직접 상담 ›</small></a>
     </div>
@@ -1851,7 +1851,7 @@ const UC={
 .utab2 button.on{background:#fff;color:#2a1810;box-shadow:0 2px 8px rgba(42,24,16,.12)}
 .utab2 button[data-ft=gov].on{background:#1f5e4a;color:#fff}
 .ucmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.ucmp div{background:#fff;border:1px solid var(--line,#ead8bf);border-radius:14px;padding:11px 12px}
+.ucmp div{background:#fff;color:#2a1810;border:1px solid var(--line,#ead8bf);border-radius:14px;padding:11px 12px}
 .ucmp b{display:block;font-size:14px;margin-bottom:4px}.ucmp small{font-size:12px;color:#8a6a55;line-height:1.45;display:block}
 .ucmp .g{border-color:#bfe0cf;background:#eef6f1}.ucmp .g b{color:#1f5e4a}
 .ugc{background:#fff;border:1.5px solid #bfe0cf;border-radius:18px;padding:14px;margin:0 0 12px}
@@ -1863,7 +1863,7 @@ const UC={
 .ugc .gt .hi{background:#1f5e4a}.ugc .gt .hi small,.ugc .gt .hi b{color:#fff}
 .ugn{font-size:12.5px;color:#4c6b5c;background:#eef6f1;border-radius:12px;padding:10px 12px;margin:0 0 12px;line-height:1.5}
 .ucm{position:fixed;inset:0;z-index:9998;background:rgba(10,6,3,.55);display:flex;align-items:flex-end;justify-content:center}
-.ucm .bx{background:#fff;width:100%;max-width:520px;max-height:82vh;overflow:auto;border-radius:22px 22px 0 0;padding:20px 18px 26px}
+.ucm .bx{background:#fff;color:#2a1810;width:100%;max-width:520px;max-height:82vh;overflow:auto;border-radius:22px 22px 0 0;padding:20px 18px 26px}
 .ucm h4{font-size:18px;margin:0 0 4px}.ucm p{font-size:13px;color:#8a6a55;margin:0 0 12px}
 .ucm ol{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .ucm li{display:flex;gap:10px;align-items:flex-start;background:#faf5ee;border-radius:12px;padding:10px 12px;font-size:14.5px}
@@ -3000,5 +3000,5 @@ ${f.left>0&&f.live?`<button type="button" class="fgo" data-rq="free">무료 과�
   box.querySelector("button").onclick=()=>{const v=box.querySelector("input").value.replace(/\D/g,"");if(v.length!==11){toast("휴대폰 번호 11자리를 넣어 주세요.");return}try{localStorage.setItem("gjp",v)}catch(_){}go(v)}}
 })();
 </script>
-</body>
+<script>/* 메인 상담 시간: 아이폰에서 3줄로 꺾이지 않게 요일별 한 줄씩 짧게 (2026-12-13) */document.addEventListener("DOMContentLoaded",function(){var h=String((window.울산점||{}).운영시간||"").trim();if(!h)return;var q=function(s){return s.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})};document.querySelectorAll(".trust .hrs").forEach(function(e){e.innerHTML=h.split(/\s*,\s*/).map(function(s){return q(s.replace(/0?(\d{1,2}):00\s*~\s*0?(\d{1,2}):00/g,"$1~$2시"))}).join("<br>")})});</script></body>
 </html>
