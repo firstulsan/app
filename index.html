@@ -1874,7 +1874,7 @@ function uWon(n){n=+n||0;return n%10000===0?(n/10000).toLocaleString()+"만 원"
 function uGovHTML(k){const u=UC[k],rows=(FEE||[]).filter(r=>r.p===u.p&&r.k==="국비");
  if(!rows.length)return `<div class="fee"><p class="nt">국비 과정이 아직 입력되지 않았어요. 울산 시트 '수강료' 탭에 구분 '국비'로 넣으면 여기에 나와요.</p>${feeOut()}</div>`;
  const T=["일반 45%","국민취업 Ⅱ 50%","국민취업 Ⅰ 100%","근로장려금 67.5%"];
- return `<div class="ugn">📌 내일배움카드가 있어야 들을 수 있어요. 카드가 없으면 발급 방법부터 함께 안내해 드려요. 금액은 지원 유형별 본인부담금이에요.</div>`+rows.map(r=>{const a=String(r.inc||"").split("/").map(x=>+String(x).replace(/\D/g,"")||0),ord=[0,3,1,2];
+ return `<div class="ugn">📌 내일배움카드가 있어야 들을 수 있어요. 카드가 없으면 발급 방법부터 함께 안내해 드려요. 금액은 지원 유형별 본인부담금이에요.</div><div class="ugn">📚 교육 내용은 일반 과정과 같아요. 국비 과정은 정원이 늘어 회차가 길어지는 만큼 실습량이 늘어나요. (과정 이름 옆 숫자가 회차예요)</div>`+rows.map(r=>{const a=String(r.inc||"").split("/").map(x=>+String(x).replace(/\D/g,"")||0),ord=[0,3,1,2];
   return `<div class="ugc"><div class="gh"><b>${esc(r.n)}</b><span>${esc(r.d||"")}</span></div><div class="gp"><small>수강료</small><strong>${uWon(feeNum(r.w))}</strong></div><div class="gt">${ord.map(i=>`<div${i===2?' class="hi"':""}><small>${T[i]}</small><b>${a[i]?uWon(a[i]):"-"}</b></div>`).join("")}</div></div>`}).join("")+`<p class="nt" style="text-align:center">🔒 관리자 화면에서만 보이는 상담용 금액이에요.</p>${feeOut()}`}
 function uCards(k){const u=UC[k],a=u.acc,ad=!!FEE;
  if(ad&&FEETAB==="gov"&&!u.gov)FEETAB="cur";
