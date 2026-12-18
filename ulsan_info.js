@@ -17,7 +17,7 @@ var 울산점 = {
   운영시간: "월~금 09:00~19:00, 토 09:00~14:00",           // 예: "매일 09:00~22:00" 이면 "09:00~22:00"
   앱주소: "app.usfirst.co.kr",  // 깃허브 저장소 이름이 app일 때 주소 (도메인을 사면 그 주소로, https:// 빼고)
   서버주소: "https://script.google.com/macros/s/AKfycbzKimkm7o16ABRxiqK8S8RG_0bT_py9F7z_rk0dRchSEMDkrLsA_j24PkAmnoKpJpy8vw/exec",             // 울산 전용 서버 주소 (https://script.google.com/macros/s/.../exec)
-  알림앱번호: "",           // (선택) 울산 알림 서비스(원시그널) 앱 번호 — 없으면 알림 버튼만 꺼져 있어요
+  알림앱번호: "0b3814db-18a1-4db3-abef-70fcf333ffcc",           // (선택) 울산 알림 서비스(원시그널) 앱 번호 — 없으면 알림 버튼만 꺼져 있어요
   무료체험과목: ["구움과자", "제빵", "바리스타"]
 };
 
