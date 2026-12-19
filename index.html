@@ -2021,7 +2021,7 @@ function pkList(){const L=PKGS.filter(p=>p.g==="pkg");return `<p class="cl">패�
 #pkSh .pst[data-ucm]{cursor:pointer}#pkSh .pst.opt{background:#fffdf8;border:1.5px dashed #d9c7b2}#pkSh .pst.opt>i{background:#f9c53a;color:#2a1810}
 #pkSh .pst.add{background:#fff8e6;border:1.5px solid #f3c56b}#pkSh .pst.add>i{background:#c45a2a;color:#fff}
 #pkSh table{width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;border-radius:14px;overflow:hidden}#pkSh th,#pkSh td{border-bottom:1px solid #f0e6da;padding:8px 5px;text-align:center}#pkSh th{background:#efe4d6;font-size:12px}#pkSh td:first-child,#pkSh th:first-child{text-align:left;padding-left:12px}
-#pkSh td.y{color:#2f8a4c;font-weight:900}#pkSh td.n{color:#cbbcab}
+#pkSh th{background:#2a1810;color:#f9c53a;font-weight:900;font-size:15px}#pkSh td{color:#2a1d14;font-weight:700;font-size:13.5px}#pkSh td.y{color:#1f7a3e;font-weight:900;font-size:17px}#pkSh td.n{color:#9a8878;font-size:15px}
 #pkSh .ggt{background:#fff;border-radius:14px;padding:10px 14px}#pkSh .ggt div{display:flex;gap:8px;font-size:13.5px;margin:6px 0;color:#2a1d14;line-height:1.45}#pkSh .ggt i{font-style:normal;color:#2f8a4c;font-weight:900}
 #pkSh .gnt{font-size:12px;color:#8a7768;text-align:center;margin:14px 0 0}
 #pkSh .gask{position:sticky;bottom:0;z-index:3;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px -16px 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(246,241,234,.97);backdrop-filter:blur(6px);border-top:1px solid #eadfce}#pkSh .gask a{display:block;text-align:center;padding:14px 8px;border-radius:14px;font-weight:900;font-size:15px;text-decoration:none;background:#f9c53a;color:#2a1810}#pkSh .gask a.on{background:#2a1810;color:#fff}`;document.head.appendChild(st);
@@ -2100,7 +2100,7 @@ function cAsk(det){try{if(cAskIO){cAskIO.disconnect();cAskIO=null}
 addEventListener("hashchange",render);
 try{if("serviceWorker" in navigator&&location.protocol==="https:"&&window===window.top&&!location.hostname.endsWith("claude.ai")&&!location.hostname.includes("claudeusercontent"))navigator.serviceWorker.register("sw.js")}catch(e){}
 /* 새 버전 자동 적용 (2026-12-05 수정): sw.js의 버전 번호를 확인해서 다를 때만 한 번 새로 불러와요. */
-try{if(location.protocol==="https:"){const APPV="gjapp-v216";let need=false;
+try{if(location.protocol==="https:"){const APPV="gjapp-v217";let need=false;
  const busy=()=>document.querySelector(".sheet.on")||(document.activeElement&&/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName));
  const go=v=>{try{if(sessionStorage.getItem("gjrl")===v)return;sessionStorage.setItem("gjrl",v)}catch(_){return}if(busy()){need=v;return}location.reload()};
  const chk=()=>fetch("sw.js?v="+Date.now(),{cache:"no-store"}).then(r=>r.text()).then(t=>{const m=t.match(/gjapp-v\d+/);if(m&&m[0]!==APPV)go(m[0])}).catch(()=>{});
