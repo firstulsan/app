@@ -6,7 +6,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2B2320">
-<title>태화강카페</title>
+<title>르누아카페</title>
 <script>/*외부용 1시간 체험 링크 (2026-12-08): 주소 끝에 ?x=1 이 붙은 링크로 연 기기는 처음 연 때부터 1시간만 쓸 수 있어요. 한 번 연 기기는 ?x 없이 열어도 같은 시간이 적용돼요. 그냥 주소(원장님용)는 제한 없음*/
 (function(){try{var K="cf_ext",H=36e5,Q=new URLSearchParams(location.search),x=Q.get("x");
 /*원장님 기기 풀기: 주소 끝 ?owner=8hjmbdz79 로 한 번 열면 1시간 제한이 풀리고, 그 기기는 외부용 링크를 잘못 눌러도 잠기지 않아요*/
@@ -128,7 +128,7 @@ label.lb{display:block;font-size:14px;font-weight:700;margin:0 0 8px}
 <script>
 (function(){
 'use strict';
-var KEY='taehwagang-cafe-demo-v1';
+var KEY='renua-cafe-demo-v1';
 var WD=['일','월','화','수','목','금','토'];
 var MIN_WAGE={2026:10320,2027:10700};
 function pad(n){return (n<10?'0':'')+n}
@@ -146,7 +146,7 @@ function defaults(){
   var t=today(),y=addDays(-1),y2=addDays(-2);
   return {
     role:'customer',page:'home',meStaff:'s1',
-    shop:{name:'태화강카페',hours:'매일 10:00~22:00 · 연중무휴',addr:'울산 중구 태화강변길 12, 1층 (샘플 주소)',tel:'052-000-0000',bank:'샘플은행 000-1234-5678',holder:'태화강카페 (샘플 계좌)',depositHours:2,target:30},
+    shop:{name:'르누아카페',hours:'매일 10:00~22:00 · 연중무휴',addr:'울산 중구 태화강변길 12, 1층 (샘플 주소)',tel:'052-000-0000',bank:'샘플은행 000-1234-5678',holder:'르누아카페 (샘플 계좌)',depositHours:2,target:30},
     menu:[
       {id:'m1',cat:'커피',name:'아메리카노',desc:'따뜻하게 · 차갑게',price:4000,img:'americano.jpg'},
       {id:'m2',cat:'커피',name:'카페라떼',desc:'우유 변경 가능',price:4500,img:'latte.jpg'},
@@ -181,7 +181,7 @@ function defaults(){
       {id:'a3',staff:'s2',date:y,in:'13:57',out:'',fix:''}
     ],
     orders:[{id:'o1',staff:'s2',items:[['원두 1kg',2],['우유 1L',12],['테이크아웃 컵',1]],memo:'',status:'발주 완료',created:md(y)+' 21:40',direct:true}],
-    messages:[{id:'g1',staff:'s2',target:'이번 달 생일 단골',count:5,text:'[태화강카페] 생일 축하드려요! 이번 달 안에 오시면 조각 케이크를 드려요.',coupon:true,status:'발송 완료',created:md(y)+' 15:10',direct:true}],
+    messages:[{id:'g1',staff:'s2',target:'이번 달 생일 단골',count:5,text:'[르누아카페] 생일 축하드려요! 이번 달 안에 오시면 조각 케이크를 드려요.',coupon:true,status:'발송 완료',created:md(y)+' 15:10',direct:true}],
     orderItems:['우유 1L','원두 1kg','생크림 1L','딸기 1박스','테이크아웃 컵 1줄','바닐라 시럽 1L'],
     ingredients:[
       {id:'i1',name:'원두',buy:'1kg',price:25000,qty:1000,unit:'g'},
@@ -251,7 +251,7 @@ function pHome(){
   var cp=S.coupons.filter(function(x){return !x.used});
   var slides=S.slides.map(menuBy).filter(Boolean);
   var labels=['이번 주 신메뉴 · 겨울 한정','이번 주 추천','단골 인기 메뉴'];
-  return head('태화강카페','안녕하세요, 단골님')+
+  return head('르누아카페','안녕하세요, 단골님')+
   '<section class="sec card y"><div class="row"><h2 style="margin:0">내 스탬프</h2><p><b style="font-size:24px">'+n+'</b> / 10</p></div><div class="stamp">'+dots+'</div><p class="small" style="margin-top:12px">'+(10-n)+'개 더 모으면 아메리카노 1잔 무료</p></section>'+
   '<section class="sec"><div class="row"><h2>내 쿠폰 '+cp.length+'장</h2><button class="back" data-a="go" data-v="coupon">전체 보기</button></div><div class="grid2">'+cp.slice(0,2).map(function(x){return '<div class="card" style="padding:14px"><p class="small b" style="color:var(--am)">'+esc(x.type)+' 쿠폰</p><p style="font-size:14px;font-weight:500;margin-top:4px">'+esc(x.title)+'</p><p class="small muted" style="margin-top:6px">'+esc(x.until)+'</p></div>'}).join('')+(cp.length?'':'<p class="muted">사용할 수 있는 쿠폰이 없어요</p>')+'</div></section>'+
   '<section class="sec" aria-label="이번 주 메뉴"><div class="car"><div class="track" id="track" style="transform:translateX(-'+(slideI*100)+'%)">'+slides.map(function(m,i){return '<div class="slide"><img src="'+m.img+'" alt="'+esc(m.name)+'"><div><p class="small b" style="color:var(--am)">'+labels[i%3]+'</p><p style="font-size:17px;font-weight:700;margin-top:4px">'+esc(m.name)+'</p><p class="muted" style="margin-top:4px">'+esc(m.desc)+'</p><p class="b" style="margin-top:6px">'+won(m.price)+'</p></div></div>'}).join('')+'</div><div class="dots" id="dots">'+slides.map(function(m,i){return '<button aria-label="'+(i+1)+'번 메뉴" data-a="slide" data-v="'+i+'" class="'+(i===slideI?'on':'')+'"></button>'}).join('')+'</div></div></section>'+
@@ -385,7 +385,7 @@ var TARGETS=[['단골 전체',48],['한 달 넘게 안 오신 단골',9],['이�
 function pMsg(){
   var owner=S.role==='owner',st=me(),direct=owner||st.perms.msgDirect;
   var tg=F.tg||TARGETS[1][0],cnt=TARGETS.filter(function(x){return x[0]===tg})[0][1];
-  if(F.text==null)F.text='[태화강카페] 요즘 뵙기 어려웠어요! 겨울 신메뉴 딸기 크림 라떼가 나왔어요. 이번 주 오시면 음료 1,000원 할인해 드릴게요.';
+  if(F.text==null)F.text='[르누아카페] 요즘 뵙기 어려웠어요! 겨울 신메뉴 딸기 크림 라떼가 나왔어요. 이번 주 오시면 음료 1,000원 할인해 드릴게요.';
   if(F.cp==null)F.cp=true;
   var mineList=S.messages.filter(function(m){return owner||m.staff===st.id}).slice().reverse();
   return head('단골 문자 보내기',owner?'사장님이 보내는 문자는 바로 발송돼요':'직원이 쓴 문자는 사장님이 확인한 뒤에 손님께 나가요',owner?['ohome','오늘 현황']:['shome','직원 홈'])+
