@@ -96,11 +96,11 @@ header.top small{display:block;font-size:11px;color:#f3d39a;font-weight:500}
 </div>
 <div class="alt"><a href="trial.html?from=gjapp">🧁 무료 체험 신청</a><a href="tel:__UL_TELD__">__UL_TEL__</a></div>
 </div>
-<div class="ok" id="ok"><div class="ck">✓</div><h2 id="okt">신청이 접수됐어요</h2><p>확인 후 원장님이 바로 연락드려요.<br>상담 시간: __UL_HOURS__</p>
+<div class="ok" id="ok"><div class="ck">✓</div><h2 id="okt">신청이 접수됐어요</h2><p>확인 후 상담 선생님이 바로 연락드려요.<br>상담 시간: __UL_HOURS__</p>
  <div class="sum"><div><b>신청 종류</b><span id="o1"></span></div><div><b>이름</b><span id="o2"></span></div><div><b>관심 과정</b><span id="o3"></span></div></div>
  <a class="btn" href="./" style="margin-top:22px">홈으로 가기</a></div>
 <div class="fit" id="fit">
- <div class="done"><i>✓</i><div><b>수강료 조회가 접수됐어요</b><span>원장님이 확인 후 연락드려요. 그동안 예산에 맞는 과목을 먼저 살펴보세요.</span></div></div>
+ <div class="done"><i>✓</i><div><b>수강료 조회가 접수됐어요</b><span>상담 선생님이 확인 후 연락드려요. 그동안 예산에 맞는 과목을 먼저 살펴보세요.</span></div></div>
  <div class="fbox"><div class="lb">생각하는 예산</div><div class="bud"><span id="fbv">50만 원</span> <small id="fbk">까지</small></div><div class="fhist" id="fhi"></div>
  <input type="range" class="frng" id="frg" min="10" max="1000" step="10" value="50" aria-label="생각하는 예산"><div class="fax"><span>10만</span><span>250만</span><span>500만</span><span>750만</span><span>1,000만+</span></div></div>
  <div class="fcnt">이 예산으로 가능한 과목 <em id="fct">0개</em></div>
@@ -171,7 +171,7 @@ $("frg").addEventListener("input",e=>{const v=Number(e.target.value);FB=isNaN(v)
 $("frg").addEventListener("change",()=>{clearTimeout(FBT);FBT=setTimeout(()=>fitSend(""),1200)});
 $("fls").addEventListener("click",e=>{const g=e.target.closest("[data-fg]");if(g){FMAN=true;const i=Number(g.dataset.fg);FOPEN.has(i)?FOPEN.delete(i):FOPEN.add(i);g.parentElement.classList.toggle("op");return}
  const b=e.target.closest("[data-fi]");if(!b||FPICK.has(b.dataset.fi))return;const n=b.dataset.fi;b.textContent="보내는 중…";
- fitSend(n).then(ok=>{if(ok){FPICK.add(n);b.textContent="신청됨 ✓";b.classList.add("dn");ftoast(n+" 상담 신청을 원장님께 전했어요")}else{b.textContent="상담받기 ›";ftoast("잘 전달되지 않았어요. __UL_TEL__로 전화 주세요.")}})});
+ fitSend(n).then(ok=>{if(ok){FPICK.add(n);b.textContent="신청됨 ✓";b.classList.add("dn");ftoast(n+" 상담 신청을 상담 선생님께 전했어요")}else{b.textContent="상담받기 ›";ftoast("잘 전달되지 않았어요. __UL_TEL__로 전화 주세요.")}})});
 </script>
 </body>
 </html>
