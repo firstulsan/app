@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#2a1810">
-<title>퍼스트 입시맵 · 울산점</title>
+<title>퍼스트 합격노트 · 울산점</title>
 <script src="ulsan_info.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -69,14 +69,14 @@ const exNote=()=>LIST.some(x=>x.ex)?`<p class="warn">'예시대학교'와 그 �
 function uni(x){const j=judge(x.cut,grade());return `<button type="button" class="u" data-u="${LIST.indexOf(x)}"><span class="v ${j?j[1]:"w"}">${j?j[0]:x.cut==null?"자료 없음":"성적 전"}</span><span><b>${E(x.u)}</b><small>${E(x.d)} · ${E(x.rg)} ${E(x.ty)}</small></span><em>합격선<strong>${x.cut==null?"–":N(x.cut)}</strong></em></button>`}
 function sorted(l){const g=grade(),r=x=>{const j=judge(x.cut,g);return j?JG.indexOf(j):9};return l.slice().sort((p,q)=>r(p)-r(q)||(p.cut||9)-(q.cut||9))}
 const V={
- lock(m){return bar("퍼스트 입시맵")+`<div class="hero"><h1>내 성적으로 갈 수 있는<br><i>제과제빵·조리 학과</i></h1><p>퍼스트 울산점 수강생 전용</p></div>
- <form class="card" id="cf"><h2><label for="cd">수강생 코드를 넣어 주세요</label></h2><input class="code" id="cd" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="코드 8자리"><button class="bt" id="cb">입시맵 열기</button><p class="err" id="ce" role="alert">${m||""}</p><p class="nt">코드는 학원에서 드려요. 한 번 넣으면 이 휴대폰에서는 다시 묻지 않아요.</p></form>
- <div class="card"><h2>코드를 넣으면</h2><div class="ck"><i>✓</i>학과별 합격선을 볼 수 있어요</div><div class="ck"><i>✓</i>내 성적으로 적정·소신·도전을 알려 줘요</div><div class="ck"><i>✓</i>입시 일정과 면접 연습도 쓸 수 있어요</div></div>
+ lock(m){return bar("퍼스트 합격노트")+`<div class="hero"><h1>내 성적으로 갈 수 있는<br><i>제과제빵·조리 학과</i></h1><p>퍼스트 울산점 수강생 전용</p></div>
+ <form class="card" id="cf"><h2><label for="cd">수강생 코드를 넣어 주세요</label></h2><input class="code" id="cd" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="코드 8자리"><button class="bt" id="cb">합격노트 열기</button><p class="err" id="ce" role="alert">${m||""}</p><p class="nt">코드는 학원에서 드려요. 코드 하나로 합격노트와 진로노트를 모두 열 수 있어요.</p></form>
+ <div class="card"><h2>코드를 넣으면</h2><div class="ck"><i>✓</i>학과별 합격선을 볼 수 있어요</div><div class="ck"><i>✓</i>내 성적으로 적정·소신·도전을 알려 줘요</div><div class="ck"><i>✓</i>진로노트도 함께 쓸 수 있어요</div></div>
  <div class="out"><a class="bt l" href="tel:__UL_TELD__">코드가 없어요 · 학원에 전화</a></div>`},
  home(){const d=days()[0],near=LIST.filter(x=>!x.ex&&/울산|부산/.test(x.rg)).sort((a,b)=>(b.rg==="울산")-(a.rg==="울산")).slice(0,3);
- return bar("퍼스트 입시맵",`<button type="button" class="r" data-go="fav">★ 관심 학과</button>`)+exNote()+`<form class="card" id="gf"><h2>내신만 넣으면 바로 나와요</h2><div class="f"><label for="gi">전 과목 평균 등급 (5등급제)</label><input class="in" id="gi" inputmode="decimal" autocomplete="off" maxlength="4" placeholder="1~5" value="${grade()?N(grade()):""}"></div><button class="bt">갈 수 있는 학과 보기</button><p class="err" id="ge" role="alert"></p></form>
+ return bar("퍼스트 합격노트",`<button type="button" class="r" data-go="fav">★ 관심 학과</button>`)+exNote()+`<form class="card" id="gf"><h2>내신만 넣으면 바로 나와요</h2><div class="f"><label for="gi">전 과목 평균 등급 (5등급제)</label><input class="in" id="gi" inputmode="decimal" autocomplete="off" maxlength="4" placeholder="1~5" value="${grade()?N(grade()):""}"></div><button class="bt">갈 수 있는 학과 보기</button><p class="err" id="ge" role="alert"></p></form>
  <div class="card"><div class="g"><button type="button" data-go="result"><i>🏫</i>학과 찾기</button><button type="button" data-go="days"><i>📅</i>입시 일정</button><button type="button" data-go="talk"><i>🎤</i>면접 연습</button><a href="index.html#student"><i>🥐</i>기능사</a></div></div>
- ${d?`<div class="card">${dayRow(d)}</div>`:""}${near.length?`<div class="card"><h2>울산에서 가까운 학과</h2>${near.map(x=>`<button type="button" class="it" data-u="${LIST.indexOf(x)}"><span><b>${E(x.u)}</b><small>${E(x.d)} · ${E(x.rg)} ${E(x.ty)}</small></span><em>자세히 ›</em></button>`).join("")}</div>`:""}`},
+ ${d?`<div class="card">${dayRow(d)}</div>`:""}${near.length?`<div class="card"><h2>울산에서 가까운 학과</h2>${near.map(x=>`<button type="button" class="it" data-u="${LIST.indexOf(x)}"><span><b>${E(x.u)}</b><small>${E(x.d)} · ${E(x.rg)} ${E(x.ty)}</small></span><em>자세히 ›</em></button>`).join("")}</div>`:""}<div class="out"><a class="bt l" href="jinronote.html">퍼스트 진로노트 열기 · 적성과 전국 학과</a></div>`},
  result(){const g=grade(),rs=["전체"].concat(NEAR.filter(r=>LIST.some(x=>x.rg===r)),LIST.some(x=>!NEAR.includes(x.rg))?["그 밖"]:[]),l=sorted(LIST.filter(x=>inRg(x)&&inTy(x))),ok=l.filter(x=>{const j=judge(x.cut,g);return j&&JG.indexOf(j)<2}).length;
  let left=0;if(g)left=Math.min(88,Math.max(12,pct(g)));
  return bar(g?"진단 결과":"학과 찾기",`<button type="button" class="r" data-go="fav">★ 관심 학과</button>`)+exNote()+(g?`<div class="card"><div class="big">${N(g)}<small> 등급</small></div><div class="pos"><span class="pin" style="left:${left}%">상위 약 ${pct(g)}%</span><span class="ln" style="left:${pct(g)}%"></span><div class="sg"><div style="width:10%;background:#f9c53a">1</div><div style="width:24%;background:#f7dd94">2</div><div style="width:32%;background:#e6d3bd">3</div><div style="width:24%;background:#cbb097">4</div><div style="width:10%;background:#7a6050;color:#fff">5</div></div></div></div>`:`<div class="out"><button type="button" class="bt" data-go="home">내신 넣고 판정 보기</button></div>`)+

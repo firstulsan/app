@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2a1810">
+<title>퍼스트 진로노트 · 울산점</title>
+<script src="ulsan_info.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#e9e1d6;font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;color:#1d130d;word-break:keep-all;overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid #c45a2a;outline-offset:2px}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:#f6f1ea;padding-bottom:28px}
+.bar{position:sticky;top:0;z-index:5;background:#2a1810;color:#fff;display:flex;align-items:center;gap:4px;padding:6px 14px 6px 6px;min-height:54px}
+.bar button{background:none;border:0;color:#fff;min-width:44px;min-height:44px;font-size:24px;line-height:1}
+.bar b{font-size:17px;font-weight:900}.bar .r{margin-left:auto;color:#f9c53a;font-size:14px;font-weight:700;min-width:0;padding:0 4px}
+.hero{height:210px;background:linear-gradient(180deg,rgba(42,24,16,.25),rgba(42,24,16,.94)),url(im-ipsi.webp) center/cover #2a1810;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:0 18px 18px}
+.hero h1{margin:0 0 4px;font-size:26px;line-height:1.3;font-weight:900}.hero i{font-style:normal;color:#f9c53a}.hero p{margin:0;font-size:15px}
+.card{background:#fff;border:1px solid #ebe2d6;border-radius:18px;margin:13px 14px;padding:16px}
+h2{margin:0 0 10px;font-size:18px;font-weight:900}
+.bt{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border-radius:13px;border:0;padding:10px;font-size:16px;font-weight:900;background:#f9c53a;color:#2a1810;text-align:center}
+.bt.d{background:#2a1810;color:#fff}.bt.l{background:#fff;border:1.5px solid #2a1810}.bt:disabled{opacity:.6}.out{margin:13px 14px}
+.code{width:100%;border:2px solid #2a1810;border-radius:13px;padding:12px;text-align:center;font-size:22px;font-weight:900;letter-spacing:4px;margin-bottom:10px;background:#fff;text-transform:uppercase}
+.nt{font-size:14px;font-weight:500;color:#3d2c20;margin:10px 0 0;line-height:1.6}.err{color:#b3261e;font-weight:700;font-size:14.5px;margin:10px 0 0}.err:empty{display:none}
+.ck{display:flex;gap:9px;font-size:15px;margin:8px 0}.ck i{font-style:normal;width:21px;height:21px;border-radius:6px;background:#2f8a4c;color:#fff;text-align:center;line-height:21px;font-size:13px;font-weight:900;flex:none}
+.f{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:15px;font-weight:700;margin-bottom:12px}
+.in{width:92px;border:1.5px solid #a8937c;border-radius:11px;padding:8px;font-size:20px;font-weight:900;text-align:center;background:#fff}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.g button,.g a{background:#f6f1ea;border:0;border-radius:13px;text-align:center;padding:10px 2px;font-size:14px;font-weight:700}.g i{display:block;font-style:normal;font-size:23px}
+.it{display:flex;align-items:center;gap:11px;padding:11px 0;border:0;border-top:1px solid #e3d7c7;background:none;width:100%;text-align:left}.it:first-of-type{border-top:0}
+.it b{display:block;font-size:16px}.it small{display:block;font-size:14px;font-weight:500;color:#3d2c20}.it em{margin-left:auto;font-style:normal;font-size:14px;font-weight:700;color:#8a4b2a;white-space:nowrap}
+.dd{background:#b34d20;color:#fff;border-radius:10px;padding:6px 0;width:64px;text-align:center;font-size:14.5px;font-weight:900;flex:none}
+.big{font-size:46px;font-weight:900;line-height:1}.big small{font-size:18px}.pos{position:relative;padding-top:32px}
+.sg{display:flex;border-radius:9px;overflow:hidden;font-size:14px;font-weight:900;text-align:center}.sg div{padding:8px 0}
+.pin{position:absolute;top:0;transform:translateX(-50%);background:#c0392b;color:#fff;font-size:13px;font-weight:900;border-radius:99px;padding:3px 10px;white-space:nowrap}
+.ln{position:absolute;top:24px;height:46px;width:3px;margin-left:-1.5px;background:#c0392b}
+.tb{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:6px}.tb button{border:1.5px solid #a8937c;background:#fff;border-radius:99px;padding:0 14px;min-height:40px;font-size:14.5px;font-weight:700}.tb .on{background:#2a1810;color:#f9c53a;border-color:#2a1810}
+.u{width:100%;background:#fff;border:1px solid #d9cab7;border-radius:14px;padding:12px;margin-top:9px;display:flex;gap:11px;align-items:center;text-align:left}
+.u b{display:block;font-size:16px;line-height:1.35}.u small{font-size:14px;font-weight:500;color:#3d2c20}.u em{margin-left:auto;font-style:normal;text-align:center;font-size:13px;font-weight:700;white-space:nowrap}.u em strong{display:block;font-size:22px;line-height:1.15}
+.v{color:#fff;border-radius:9px;font-size:14.5px;font-weight:900;padding:6px 0;width:56px;text-align:center;flex:none}
+.a{background:#28783f}.s{background:#2f6b7a}.c{background:#a0530f}.h{background:#6b5748}.w{background:#fff;color:#3d2c20;box-shadow:inset 0 0 0 1.5px #a8937c;font-size:12.5px}
+.lv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.lv div{color:#fff;border-radius:9px;padding:7px 0;text-align:center;font-size:14.5px;font-weight:900}.lv small{display:block;font-size:12.5px;font-weight:700}
+.tag{display:inline-block;border-radius:8px;padding:3px 10px;font-size:14px;font-weight:700;background:#f1e9de;margin:0 5px 5px 0}.ex{background:#b3261e;color:#fff}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:11px}.cmp div{background:#f6f1ea;border-radius:12px;padding:11px;text-align:center;font-size:14.5px;font-weight:700}.cmp strong{display:block;font-size:32px;line-height:1.2}
+.res{border:1.5px solid;border-radius:14px;padding:12px;display:flex;gap:11px;align-items:center;font-weight:700;font-size:15.5px}
+table{width:100%;border-collapse:collapse;font-size:15px}td{border-top:1px solid #e3d7c7;padding:9px 2px}td:last-child{text-align:right;font-weight:900}
+.nt a{color:#8a4b2a;font-weight:700;text-decoration:underline}.qq{font-size:21px;font-weight:900;line-height:1.45;min-height:92px;margin:6px 0 10px}.tm{font-size:46px;font-weight:900;text-align:center;font-variant-numeric:tabular-nums;margin:4px 0 12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}.warn{background:#fff3cf;border:1.5px solid #c9962a;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:700;margin:13px 14px 0}
+.hero{height:176px;background:linear-gradient(135deg,#1f4a45,#2a1810)}textarea{font:inherit;color:inherit}
+.cnt{float:right;color:#8a4b2a;font-size:15px}.my{font-style:normal;font-size:13px;font-weight:900;color:#fff;background:#1f5f57;border-radius:7px;padding:1px 7px;margin-left:4px}
+.st{width:100%;background:none;border:0;border-top:1px solid #e3d7c7;text-align:left;display:flex;gap:11px;align-items:center;padding:11px 0}.st i,.td i{font-style:normal;font-weight:900;width:30px;height:30px;border-radius:50%;border:1.5px solid #a8937c;display:grid;place-items:center;flex:none}.st b{display:block}.st small{display:block;font-size:14px;color:#3d2c20;font-weight:500}.st em{margin-left:auto;font-style:normal;font-weight:700;font-size:14px;color:#8a4b2a;white-space:nowrap}
+.st.ok i,.td.on i{background:#1f5f57;color:#fff;border-color:#1f5f57}.st.now i{background:#f9c53a;border-color:#f9c53a}
+.pg{height:9px;border-radius:9px;background:#ebe2d6;overflow:hidden}.pg i{display:block;height:100%;background:#1f5f57}.pg+.qq{min-height:120px;margin-top:22px}
+.an{display:grid;gap:9px}.an button{min-height:54px;border:1.5px solid #a8937c;border-radius:13px;background:#fff;font-weight:700;font-size:16.5px}.an .on{background:#1f5f57;color:#fff;border-color:#1f5f57}
+.br{display:flex;gap:10px;align-items:center;margin:9px 0;font-weight:700;font-size:15px}.br span{width:68px;flex:none}.br div{flex:1;height:15px;border-radius:9px;background:#f1e9de;overflow:hidden}.br i{display:block;height:100%}
+.fl{background:#e8f0ee;border:1.5px solid #1f5f57;border-radius:14px;padding:13px;margin-bottom:6px}.fl b{font-size:19px;display:block}.fl small{font-size:14px;font-weight:700;color:#3d2c20}.fl p{margin:7px 0 9px;font-size:15px}.fl .tag{background:#fff}.fl .bt{margin-top:8px}
+h3{font-size:15px;margin:14px 0 4px;color:#1f5f57;font-weight:900}.td{width:100%;background:none;border:0;text-align:left;display:flex;gap:10px;align-items:center;padding:8px 0;min-height:44px;font-size:15.5px;font-weight:500}.td i{width:25px;height:25px;border-radius:7px;font-size:14px}
+.memo{display:block;width:100%;border:1.5px dashed #a8937c;border-radius:12px;padding:13px;min-height:110px;font-size:16px;background:#fff;resize:vertical}.memo::placeholder,.sq::placeholder{color:#5c4838;opacity:1}
+.code.sq{letter-spacing:0;font-size:17px;text-align:left;font-weight:700;text-transform:none}.tb+.tb{margin-top:9px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style></head><body><div class="app" id="app"></div>
+<script>
+const API="__UL_API__",$=s=>document.querySelector(s),E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const store=p=>({get(k,d){try{const v=JSON.parse(localStorage.getItem(p+k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(p+k,JSON.stringify(v))}catch(e){}}});
+/* 코드와 내신은 합격노트와 같이 써요 */
+const C=store("ulipsi-"),L=store("uljinro-");
+let DV="";function dev(){if(DV)return DV;try{DV=localStorage.getItem("fg-dev")||""}catch(e){}if(!DV){DV=Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2);try{localStorage.setItem("fg-dev",DV)}catch(e){}}return DV}
+const TP=["만들기","탐구하기","표현하기","돕기","이끌기","정리하기"];
+const TX=["손으로 만들고","끝까지 파고들고","나답게 표현하고","사람을 돕고","앞에서 이끌고","꼼꼼히 정리하고"],TZ=["손으로 만드는 걸","궁금한 걸 파고드는 걸","나답게 표현하는 걸","사람을 돕는 걸","앞에서 이끄는 걸","꼼꼼히 정리하는 걸"];
+const QS=["재료를 만지고 손으로 완성하는 시간이 좋다","궁금한 것이 생기면 끝까지 찾아본다","색이나 모양을 바꿔 가며 꾸미는 일이 재미있다","친구가 어려워하는 것을 알려 줄 때 기분이 좋다","새로운 일을 벌이고 사람을 모으는 게 즐겁다","할 일을 적어 두고 순서대로 하는 편이다","고장 난 물건을 보면 직접 고쳐 보고 싶다","어려운 문제를 오래 붙잡고 있어도 괜찮다","내 생각을 그림이나 글로 남기는 걸 좋아한다","다른 사람의 표정이나 기분을 잘 알아챈다","내 의견을 말해서 다른 사람을 움직여 본 적이 있다","숫자나 목록을 틀리지 않게 맞추는 게 편하다"];
+const AN=["전혀 아니에요","아닌 편이에요","그런 편이에요","정말 그래요"],GR=["인문사회","자연과학","공학","예체능","융합"];
+/* 계열: 이름, 큰 계열, 배우는 것, 설명, 관련 직업, 유형별 어울림(만들기·탐구·표현·돕기·이끌기·정리) */
+const FD=[["생활과학",1,"조리 · 제과제빵 · 식품영양 · 패션","먹고 입고 사는 일을 배우고 직접 만들어요.",["제과제빵사","조리사","영양사","메뉴 개발"],[3,1,3,1,1,0]],
+["간호",1,"간호학 · 건강 관리","아픈 사람을 돌보고 회복을 도와요.",["간호사","보건교사","산업체 건강관리"],[1,2,0,3,0,2]],
+["보건",1,"물리치료 · 치위생 · 임상병리 · 응급구조","검사와 치료로 사람의 건강을 지켜요.",["물리치료사","치과위생사","임상병리사","응급구조사"],[2,2,0,3,0,1]],
+["의·약학",1,"의학 · 치의학 · 한의학 · 약학 · 수의학","병의 원인을 찾고 치료하는 방법을 깊이 공부해요.",["의사","약사","한의사","수의사"],[1,3,0,3,0,1]],
+["생명·화학·환경",1,"생명과학 · 화학 · 환경","생명과 물질, 환경을 실험으로 알아봐요.",["연구원","품질관리","환경 분야 기술자"],[1,3,0,1,0,2]],
+["수학·물리·지구",1,"수학 · 통계 · 물리 · 천문 · 지구과학","수와 자연의 규칙을 찾아요.",["데이터 분석가","연구원","금융 분석"],[0,3,0,0,0,3]],
+["농림·수산",1,"농업 · 원예 · 산림 · 동물 · 수산","식물과 동물, 바다와 숲을 기르고 관리해요.",["농업 연구","조경 기술자","동물 관련 일"],[3,2,0,1,1,1]],
+["경영·경제",0,"경영 · 회계 · 무역 · 관광 · 호텔","회사와 돈이 움직이는 방법을 배워요.",["사무·기획","회계 담당","마케터","호텔·관광 일"],[0,1,1,1,3,3]],
+["사회·행정",0,"사회복지 · 심리 · 행정 · 미디어","사람과 사회를 이해하고 문제를 풀어요.",["사회복지사","상담사","공무원","기자"],[0,2,1,3,2,1]],
+["교육",0,"유아 · 초등 · 중등 · 특수교육","가르치는 방법과 배우는 사람을 공부해요.",["교사","유치원 교사","교육 기획"],[0,1,1,3,2,1]],
+["언어·문학",0,"국어 · 외국어 · 문예창작","말과 글을 깊이 읽고 새로 써요.",["번역가","작가","편집자","해외 영업"],[0,2,3,1,1,1]],
+["역사·철학",0,"역사 · 철학 · 종교 · 문화","사람이 살아온 길과 생각을 살펴요.",["학예사","기록 관리","콘텐츠 기획"],[0,3,2,1,0,1]],
+["법·경찰·국방",0,"법학 · 경찰 · 소방 · 군사","사회의 규칙과 안전을 지키는 일을 배워요.",["경찰","소방관","군 간부","법무 담당"],[1,1,0,2,3,2]],
+["컴퓨터·AI",2,"소프트웨어 · 인공지능 · 정보보안","컴퓨터로 문제를 푸는 방법을 배워요.",["개발자","데이터 분석가","보안 담당"],[2,3,1,0,0,2]],
+["전기·전자",2,"전기 · 전자 · 반도체 · 통신","전기와 신호로 움직이는 것을 만들어요.",["전기 기술자","반도체 기술자","설비 관리"],[3,3,0,0,0,1]],
+["기계·로봇",2,"기계 · 로봇 · 자동차","움직이는 장치를 설계하고 만들어요.",["기계 설계","자동차 정비","생산 기술"],[3,2,0,0,0,1]],
+["건축·토목",2,"건축 · 토목 · 도시","집과 도시, 길을 설계하고 지어요.",["건축 설계","현장 관리","도시 계획"],[3,1,2,0,1,1]],
+["화학공학·재료",2,"화공 · 신소재 · 에너지","재료와 에너지를 만들고 쓰는 방법을 배워요.",["공정 기술자","소재 연구","품질관리"],[2,3,0,0,0,2]],
+["산업·안전",2,"산업공학 · 안전 · 설비","일터를 안전하고 효율 있게 만들어요.",["안전 관리자","생산 관리","품질관리"],[2,1,0,1,1,3]],
+["교통·항공",2,"항공 · 철도 · 조선 · 해양","비행기와 배, 철도를 다루고 움직여요.",["항공 정비","철도 운영","항해사"],[3,1,0,1,1,2]],
+["응용예술",3,"디자인 · 영상 · 게임 · 뷰티","보기 좋고 쓰기 좋은 것을 만들어요.",["디자이너","영상 편집","게임 그래픽","미용사"],[3,0,3,0,1,0]],
+["미술",3,"회화 · 공예 · 조형","생각을 그림과 물건으로 나타내요.",["작가","공예가","미술 강사"],[3,0,3,0,0,0]],
+["음악",3,"연주 · 작곡 · 실용음악","소리로 마음을 전하고 음악을 만들어요.",["연주자","작곡가","음악 강사"],[1,0,3,1,1,0]],
+["연극·영화",3,"연기 · 연출 · 영화 · 방송","무대와 화면에서 이야기를 보여 줘요.",["배우","연출가","공연 기획"],[1,0,3,0,2,0]],
+["체육·무용",3,"체육 · 스포츠 · 무용","몸을 움직이고 다른 사람을 가르쳐요.",["체육 지도자","선수 트레이너","무용가"],[2,0,2,2,2,0]],
+["자유전공·융합",4,"자유전공 · 여러 전공 함께","먼저 두루 배우고 전공은 나중에 골라요.",["전공을 고른 뒤 정해요"],[1,2,1,1,1,1]]];
+const F=n=>FD.find(f=>f[0]===n);
+const DAYS=[["2027-01-04","2027-01-07","2027 정시 원서접수"],["2027-01-11","2027-01-17","정시 가군 전형"],["2027-01-18","2027-01-24","정시 나군 전형"],["2027-01-25","2027-01-31","정시 다군 전형"],["2027-02-05",null,"정시 합격자 발표 마감"],["2027-02-10","2027-02-12","정시 합격자 등록"],["2027-02-19","2027-02-26","추가모집"],["2027-09-20",null,"2028 수시 원서접수 시작"]];
+const JG=[["적정","a","여유 있게 지원할 수 있어요","#e9f4ec"],["소신","s","합격선과 비슷해요","#e8f1f3"],["도전","c","합격선보다 조금 부족해요","#fbefe3"],["어려움","h","합격선과 차이가 커요","#f1ece7"]];
+function judge(cut,g){if(cut==null||!g)return null;const d=Math.round((cut-g)*10)/10;return JG[d>=.3?0:d>=-.1?1:d>=-.5?2:3]}
+const N=x=>Number(x).toFixed(1),grade=()=>C.get("g",null),favs=()=>L.get("fav",[]),key=x=>x[0]+"|"+x[1];
+const YR=["중3","고1","고2","고3"],PH=[["이번 학기","방학 때","고1 되기 전"],["이번 학기","방학 때","고2 되기 전"],["이번 학기","방학 때","고3 되기 전"],["원서 쓰기 전","면접·실기 전","합격 발표 뒤"]];
+/* 학년별 할 일 — 앞의 숫자는 시기(0~2) */
+const TD=[[[0,"나를 알아보기를 하고 부모님과 이야기하기"],[0,"궁금한 계열 2개 골라 설명 읽기"],[0,"갈 수 있는 고등학교 종류 알아보기"],[1,"관심 분야 책이나 영상 3개 보기"],[2,"고등학교에서 고를 과목 미리 살펴보기"]],
+[[0,"나를 알아보기를 다시 해 보기"],[0,"첫 내신 등급 적어 두기"],[0,"2학년 선택 과목을 담임 선생님과 상의하기"],[1,"관심 계열 직업을 가진 사람 이야기 찾아보기"],[2,"관심 학과 3곳 담기"]],
+[[0,"관심 학과 3곳 담기"],[0,"담은 학과의 모집요강에서 전형 확인하기"],[0,"학교 선택 과목을 담임 선생님과 상의하기"],[1,"활동한 것을 사진과 글로 남기기"],[2,"내신 등급 다시 적고 학과 비교하기"],[2,"수시·정시 가운데 어디에 힘을 줄지 정하기"]],
+[[0,"담은 학과의 원서 접수 날짜 적어 두기"],[0,"내신 등급 다시 적고 학과 비교하기"],[0,"지원할 학과를 적정·소신·도전으로 나눠 보기"],[1,"지원한 이유를 1분 동안 말해 보기"],[1,"면접이나 실기 날짜와 준비물 확인하기"],[2,"등록 날짜와 낼 서류 확인하기"]]];
+const TF={"생활과학":["제과·제빵기능사나 조리기능사 알아보기","관심 있는 기능사 필기 준비 시작하기","만든 작품을 날짜와 함께 모아 두기","내가 만든 작품을 면접에서 말할 수 있게 정리하기"]},TG=["관심 주제로 책을 읽고 한 쪽 정리해 보기","과학·수학에서 궁금한 주제 하나 탐구해 보기","간단한 것을 직접 만들거나 프로그램 짜 보기","작품이나 연습 기록 모아 두기","서로 다른 분야 체험 두 가지 해 보기"];
+let OPEN=false,LIST=null,ERR="",G=-1,FF="",TY="",RG="",Q="",MAX=20;
+const bar=(t,r)=>`<header class="bar"><button type="button" data-back aria-label="뒤로">‹</button><b>${t}</b>${r||""}</header>`;
+const md=s=>{const a=s.split("-");return +a[1]+"월 "+ +a[2]+"일"};
+function day1(){const t=new Date();t.setHours(0,0,0,0);const x=DAYS.find(x=>new Date((x[1]||x[0])+"T00:00:00")>=t);if(!x)return"";const n=Math.round((new Date(x[0]+"T00:00:00")-t)/864e5);return `<div class="card"><div class="it"><span class="dd">${n>0?"D-"+n:n===0?"오늘":"진행 중"}</span><div><b>${x[2]}</b><small>${md(x[0])}${x[1]?" ~ "+md(x[1]):""}</small></div></div></div>`}
+function result(){const a=L.get("a",[]);if(a.filter(x=>x>=0).length<QS.length)return null;const s=TP.map((_,i)=>Math.round((a[i]+a[i+6])/6*100)),o=s.map((v,i)=>i).sort((x,y)=>s[y]-s[x]||x-y);
+ const m=s.reduce((x,y)=>x+y,0)/6,fs=FD.filter(f=>f[1]<4).map(f=>{const w=f[5],wm=w.reduce((x,y)=>x+y,0)/6;let u=0,p=0;w.forEach((v,i)=>{u+=(v-wm)*(s[i]-m);p+=(v-wm)**2});return[f,p?u/Math.sqrt(p):0]}).sort((x,y)=>y[1]-x[1]).map(x=>x[0]);
+ return{s,o,flat:s[o[0]]===s[o[5]],fs}}
+const todo=()=>{const y=L.get("y",2),f=F(L.get("f",""))||null,t=TD[y].map(x=>x.slice());t.push([1,f?(TF[f[0]]?TF[f[0]][y]:TG[f[1]]):"계열을 고르고 어울리는 할 일 받기"]);return{y,f,t:t.sort((a,b)=>a[0]-b[0])}};
+const doneSet=()=>L.get("t",[]);
+function uni(x){const j=judge(x[5],grade());return `<button type="button" class="u" data-u="${LIST.indexOf(x)}"><span class="v ${j?j[1]:"w"}">${j?j[0]:x[5]==null?"자료 없음":"성적 전"}</span><span><b>${E(x[0])}</b><small>${E(x[1])} · ${E(x[2])} ${E(x[3])}</small></span><em>합격선<strong>${x[5]==null?"–":N(x[5])}</strong></em></button>`}
+const near=["울산","부산","경남","경북","대구"],NI=r=>near.includes(r)?near.indexOf(r):9;
+function find(){const q=Q.toLowerCase().split(/\s+/).filter(Boolean);return LIST.filter(x=>(G<0||(F(x[4])||[0,-1])[1]===G)&&(!FF||x[4]===FF)&&(!TY||x[3]===TY)&&(!RG||(RG==="그 밖"?!near.includes(x[2]):x[2]===RG))&&q.every(w=>(x[0]+x[1]).replace(/\s/g,"").toLowerCase().includes(w))).map(x=>{const j=judge(x[5],grade());return[x,NI(x[2])*10+(j?JG.indexOf(j):9)]}).sort((a,b)=>a[1]-b[1]).map(x=>x[0])}
+const chip=(k,v,t,on)=>`<button type="button" data-${k}="${E(v)}" class="${on?"on":""}" aria-pressed="${on}">${E(t)}</button>`;
+function listHTML(){if(ERR)return `<p class="err">${ERR}</p><button type="button" class="bt l" data-retry>다시 불러오기</button>`;if(!LIST)return '<p class="nt" role="status">전국 학과를 불러오고 있어요. 몇 초 걸려요.</p>';
+ const l=find();return `<h2 style="margin-top:14px">학과 ${l.length.toLocaleString()}곳</h2>${l.slice(0,MAX).map(uni).join("")||'<p class="nt">맞는 학과가 없어요. 조건을 줄여 보세요.</p>'}${l.length>MAX?'<button type="button" class="bt l" style="margin-top:12px" data-more>더 보기</button>':""}`}
+const V={
+ lock(m){return bar("퍼스트 진로노트")+`<div class="hero"><h1>무엇을 좋아하는지부터<br><i>차근차근 적어 보는 노트</i></h1><p>퍼스트 울산점 수강생 전용</p></div>
+ <form class="card" id="cf"><h2><label for="cd">수강생 코드를 넣어 주세요</label></h2><input class="code" id="cd" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="코드 8자리"><button class="bt" id="cb">진로노트 열기</button><p class="err" id="ce" role="alert">${m||""}</p><p class="nt">코드 하나로 진로노트와 합격노트를 모두 열 수 있어요.</p></form>
+ <div class="card"><h2>코드를 넣으면</h2><div class="ck"><i>✓</i>나에게 어울리는 계열을 살펴봐요</div><div class="ck"><i>✓</i>전국 4년제·전문대 학과를 찾아봐요</div><div class="ck"><i>✓</i>학년별 할 일을 하나씩 체크해요</div></div>
+ <div class="out"><a class="bt l" href="tel:__UL_TELD__">코드가 없어요 · 학원에 전화</a></div>`},
+ home(){const r=result(),f=F(L.get("f","")),g=grade(),fv=favs().length,t=todo(),dn=t.t.filter(x=>doneSet().includes(t.y+x[1])).length,a=L.get("a",[]).filter(x=>x>=0).length;
+ const S=[["me","나를 알아보기",r?(r.flat?"골고루 좋아해요":TP[r.o[0]]+" · "+TP[r.o[1]]):a?a+" / 12 문장까지 했어요":"12문장에 답하면 돼요",!!r,r?"res":"q"],["f","계열 고르기",f?f[0]+" ("+f[2].split(" · ").slice(0,3).join("·")+")":"마음 가는 계열 하나 고르기",!!f,"field"],["g","내 성적 적기",g?"전 과목 평균 "+N(g)+"등급":"합격노트와 같이 써요",!!g,"grade"],["u","학과 찾기",fv?"관심 학과 "+fv+"곳 담음":"전국 4년제·전문대 모든 계열",fv>0,"find"],["t","학년별 할 일",dn?YR[t.y]+" · "+dn+" / "+t.t.length+" 했어요":"지금 학년에 맞춰 정리해요",dn>0,"todo"]],n=S.filter(x=>x[3]).length,cur=S.findIndex(x=>!x[3]);
+ return bar("퍼스트 진로노트")+`<div class="hero"><h1>무엇을 좋아하는지부터<br><i>차근차근 적어 보는 노트</i></h1><p>퍼스트 울산점 수강생 전용</p></div><div class="card"><h2>내 진로노트 <span class="cnt">${n} / 5 적음</span></h2>${S.map((x,i)=>`<button type="button" class="st ${x[3]?"ok":i===cur?"now":""}" data-go="${x[4]}"><i>${x[3]?"✓":i+1}</i><span><b>${x[1]}</b><small>${E(x[2])}</small></span><em>${x[3]?"보기":"적기"} ›</em></button>`).join("")}</div>${day1()}<div class="out"><a class="bt l" href="ipsimap.html">퍼스트 합격노트 열기 · 제과제빵·조리 합격선</a></div>`},
+ q(i){const a=L.get("a",[]);if(i==null||i===""){i=QS.findIndex((_,k)=>!(a[k]>=0));if(i<0)i=0}i=Math.min(QS.length-1,Math.max(0,+i||0));return bar("나를 알아보기")+`<div class="card"><h2>${i+1} / ${QS.length}</h2><div class="pg"><i style="width:${(i+1)/QS.length*100}%"></i></div><p class="qq">${QS[i]}</p><div class="an">${AN.map((t,v)=>`<button type="button" data-a="${i},${v}" class="${a[i]===v?"on":""}" aria-pressed="${a[i]===v}">${t}</button>`).join("")}</div><p class="nt">정답은 없어요. 고르면 바로 다음 문장으로 넘어가요.<br>답은 이 휴대폰에만 저장돼요.</p></div>${i?`<div class="out"><button type="button" class="bt l" data-rep="q/${i-1}">이전 문장</button></div>`:""}`},
+ res(){const r=result();if(!r)return V.q();const [a,b,c]=r.fs;return bar("내 결과")+`<div class="card"><h2 style="font-size:22px">${r.flat?"여러 가지를<br>골고루 좋아해요":TX[r.o[0]]+"<br>"+TZ[r.o[1]]+" 좋아해요"}</h2>${r.o.map((k,n)=>`<div class="br"><span>${TP[k]}</span><div role="img" aria-label="${r.s[k]}점"><i style="width:${r.s[k]}%;background:${n<2&&!r.flat?"#b34d20":"#a8937c"}"></i></div></div>`).join("")}<p class="nt">흥미를 살펴보는 참고 자료예요. 능력을 재는 검사가 아니에요.</p></div>
+ ${r.flat?`<div class="out"><button type="button" class="bt" data-go="field">계열 모두 살펴보기</button></div>`:`<div class="card"><h2>먼저 살펴볼 계열</h2>${V.fcard(a)}${[b,c].map(f=>`<button type="button" class="it" data-go="fd/${FD.indexOf(f)}"><span><b>${f[0]}</b><small>${f[2]}</small></span><em>살펴보기 ›</em></button>`).join("")}</div><div class="out"><button type="button" class="bt l" data-go="field">다른 계열도 보기</button></div>`}<div class="out"><button type="button" class="bt l" data-again>처음부터 다시 하기</button></div>`},
+ fcard(f){const on=L.get("f","")===f[0];return `<div class="fl"><b>${f[0]}</b><small>${f[2]}</small><p>${f[3]}</p>${f[4].map(t=>`<span class="tag">${t}</span>`).join("")}<button type="button" class="bt" data-pf="${FD.indexOf(f)}">이 계열 학과 보기</button><button type="button" class="bt l" data-sf="${FD.indexOf(f)}" aria-pressed="${on}">${on?"✓ 내 노트에 적었어요":"내 노트에 적기"}</button></div>`},
+ field(){return bar("계열 고르기")+GR.map((g,i)=>`<div class="card"><h2>${g}</h2>${FD.filter(f=>f[1]===i).map(f=>`<button type="button" class="it" data-go="fd/${FD.indexOf(f)}"><span><b>${f[0]}${L.get("f","")===f[0]?' <i class="my">내 계열</i>':""}</b><small>${f[2]}</small></span><em>보기 ›</em></button>`).join("")}</div>`).join("")},
+ fd(i){const f=FD[i];return f?bar("계열 살펴보기")+`<div class="card">${V.fcard(f)}</div>`:V.field()},
+ grade(){const g=grade();return bar("내 성적 적기")+`<form class="card" id="gf"><h2>전 과목 평균 등급</h2><div class="f"><label for="gi">5등급제로 적어 주세요</label><input class="in" id="gi" inputmode="decimal" autocomplete="off" maxlength="4" placeholder="1~5" value="${g?N(g):""}"></div><button class="bt">적고 학과 찾기</button><p class="err" id="ge" role="alert"></p><p class="nt">합격노트에 넣은 성적과 같이 써요. 이 휴대폰에만 저장돼요.</p></form>`},
+ find(){return bar("학과 찾기",'<button type="button" class="r" data-go="fav">★ 관심 학과</button>')+`<div class="card"><label class="sr" for="sq">대학이나 학과 이름</label><input class="code sq" id="sq" type="search" autocomplete="off" placeholder="대학이나 학과 이름" value="${E(Q)}"><div class="tb">${chip("g",-1,"모든 계열",G<0)}${GR.map((t,i)=>chip("g",i,t,G===i)).join("")}</div>${G>=0&&G<4?`<div class="tb">${FD.filter(f=>f[1]===G).map(f=>chip("ff",f[0],f[0],FF===f[0])).join("")}</div>`:""}<div class="tb">${[["","전문대+4년제"],["전문대","전문대"],["4년제","4년제"]].map(t=>chip("ty",t[0],t[1],TY===t[0])).join("")}</div><div class="tb">${[["","모든 지역"]].concat(near.concat("그 밖").map(r=>[r,r])).map(t=>chip("rg",t[0],t[1],RG===t[0])).join("")}</div><div id="ls">${listHTML()}</div><p class="nt">합격선은 공개된 지난 입시결과를 5등급제로 바꾼 참고값이에요. 4년제 합격선은 울산·부산·경남·경북·대구 대학부터 넣었어요.</p></div>`},
+ uni(k){if(!LIST)return bar("학과 상세")+'<div class="card">'+listHTML()+"</div>";const x=LIST[k];if(!x)return V.find();const g=grade(),j=judge(x[5],g),on=favs().includes(key(x)),f=F(x[4]),y4=x[3]==="4년제",rows=[[y4?"합격자 50% 자리 (9등급제)":"합격자 평균 (9등급제)",x[6]],[y4?"합격자 70% 자리 (9등급제)":"합격자 최저 (9등급제)",x[7]],["5등급제로 바꾼 합격선",x[5]]].filter(r=>r[1]!=null),far=y4&&!near.includes(x[2]);
+ return bar("학과 상세",`<button type="button" class="r" data-fav="${k}" aria-pressed="${on}">${on?"★ 담았어요":"☆ 관심 담기"}</button>`)+`<div class="card"><h2 style="font-size:23px;margin:0">${E(x[0])}</h2><div style="font-weight:700;margin-bottom:9px">${E(x[1])}</div>${[x[2],x[3],x[4]].filter(Boolean).map(t=>`<span class="tag">${E(t)}</span>`).join("")}</div>
+ <div class="card"><h2>내 성적과 비교</h2>${x[5]==null?`<p class="nt" style="margin:0">${far?"아직 합격선을 넣지 않은 대학이에요. 대입정보포털 어디가에서 지난 입시결과를 볼 수 있어요.":"공개된 지난 합격 성적이 없는 학과예요. 궁금하면 학원에 물어봐 주세요."}</p>`:`<div class="cmp"><div>내 등급<strong>${g?N(g):"–"}</strong></div><div>합격선<strong>${N(x[5])}</strong></div></div>${j?`<div class="res" style="background:${j[3]}"><span class="v ${j[1]}">${j[0]}</span>${j[2]}</div>`:'<button type="button" class="bt" data-go="grade">내신 적고 비교하기</button>'}`}</div>
+ ${rows.length?`<div class="card"><h2>지난 입시결과</h2><table>${rows.map(r=>`<tr><td>${r[0]}</td><td>${N(r[1])}</td></tr>`).join("")}</table><p class="nt"><b>출처</b> ${y4?"대입정보포털 어디가(한국대학교육협의회)":"전문대학포털(한국전문대학교육협의회)"} · 2026학년도 · ${E(x[8])}${y4?"<br>70% 자리는 합격자 100명을 내신 순서로 세웠을 때 70번째 학생의 등급이에요. 대학마다 내신 계산 방법이 달라서 다른 대학과 숫자만으로 비교하기는 어려워요.":""}<br>5등급 값은 학원에서 계산한 참고값이에요. 지원 전에 모집요강을 꼭 확인하세요.<br><a href="tel:__UL_TELD__">자료 수정·삭제 요청 __UL_TEL__</a></p></div>`:""}
+ ${f?`<div class="card"><h2>${f[0]} 계열</h2><p style="margin:0 0 9px">${f[3]}</p>${f[4].map(t=>`<span class="tag">${t}</span>`).join("")}</div>`:""}<div class="out"><a class="bt d" href="__UL_VISIT__" target="_blank" rel="noopener">학원에 진로 상담 신청</a></div>`},
+ fav(){if(!LIST)return bar("관심 학과")+'<div class="card">'+listHTML()+"</div>";const s=favs(),l=LIST.filter(x=>s.includes(key(x)));return bar("관심 학과")+`<div class="card"><h2>담아 둔 학과 ${l.length}곳</h2>${l.map(uni).join("")||'<p class="nt">학과를 누르고 ☆ 관심 담기를 눌러 보세요.</p>'}</div>`},
+ todo(){const {y,f,t}=todo(),s=doneSet(),n=t.filter(x=>s.includes(y+x[1])).length;return bar("학년별 할 일")+`<div class="card"><div class="tb">${YR.map((v,i)=>chip("y",i,v,i===y)).join("")}</div><h2 style="margin-top:14px">${YR[y]}${f?" · "+f[0]:""} <span class="cnt">${n} / ${t.length}</span></h2>${PH[y].map((p,k)=>{const h=t.filter(x=>x[0]===k);return h.length?`<h3>${p}</h3>`+h.map(x=>{const on=s.includes(y+x[1]);return `<button type="button" class="td ${on?"on":""}" role="checkbox" aria-checked="${on}" data-t="${E(y+x[1])}"><i>${on?"✓":""}</i>${x[1]}</button>`}).join(""):""}).join("")}${f?"":'<button type="button" class="bt l" style="margin-top:10px" data-go="field">계열 고르기</button>'}</div>
+ <div class="card"><h2><label for="mm">내 노트</label></h2><textarea class="memo" id="mm" maxlength="1000" placeholder="상담 때 물어볼 것을 적어 보세요">${E(L.get("m",""))}</textarea><p class="nt">이 휴대폰에만 저장돼요.</p></div><div class="out"><a class="bt d" href="__UL_VISIT__" target="_blank" rel="noopener">학원에 진로 상담 신청</a></div>`}
+};
+const PG=["q","res","field","fd","grade","find","uni","fav","todo"];
+function draw(keep){if(!OPEN)return;const y=scrollY,h=location.hash.slice(1).split("/"),k=PG.includes(h[0])?h[0]:"home";$("#app").innerHTML=V[k](h[1]);scrollTo(0,keep===true?y:0);if(["find","uni","fav"].includes(k)&&!LIST&&!ERR)load()}
+const go=h=>{if(location.hash==="#"+h||(!h&&!location.hash))draw();else location.hash=h},rep=h=>location.replace("#"+h);
+const WHY={code:"코드가 맞지 않아요. 다시 확인해 주세요.",stop:"지금은 쓸 수 없는 코드예요. 학원에 문의해 주세요.",end:"이용 기간이 끝난 코드예요. 학원에 문의해 주세요.",device:"다른 휴대폰에서 쓰고 있는 코드예요. 휴대폰을 바꿨다면 학원에 알려 주세요.",busy:"지금 접속이 많아요. 잠시 뒤 다시 눌러 주세요.",net:"연결이 안 됐어요. 인터넷을 확인하고 다시 눌러 주세요."};
+const ask=async(c,a)=>{try{return await(await fetch(API+"?a="+a+"&cd="+encodeURIComponent(c)+"&d="+encodeURIComponent(dev()))).json()}catch(e){return{ok:false,why:"net"}}};
+let LD=false;async function load(){if(LD)return;LD=true;const r=await ask(C.get("c",""),"iml");LD=false;if(!r.ok){ERR=WHY[r.why]||WHY.net}else if(!(r.list||[]).length)ERR="학과 자료를 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.";else{LIST=r.list.sort((a,b)=>NI(a[2])-NI(b[2])||(a[5]==null)-(b[5]==null));ERR=""}const l=$("#ls");if(l)l.innerHTML=listHTML();else draw()}
+function lock(m,c){OPEN=false;$("#app").innerHTML=V.lock(m);if(c)$("#cd").value=c}
+async function enter(c){c=String(c||"").toUpperCase().replace(/[^A-Z0-9]/g,"");if(c.length!==8){$("#ce").textContent="코드 8자리를 모두 넣어 주세요.";return}const b=$("#cb");b.disabled=true;b.textContent="확인하고 있어요…";$("#ce").textContent="";const r=await ask(c,"imj");
+ if(!r.ok){if(!["net","busy"].includes(r.why))C.set("c",null);lock(WHY[r.why]||WHY.code,c);return}C.set("c",c);OPEN=true;draw()}
+document.addEventListener("submit",e=>{e.preventDefault();if(e.target.id==="cf")enter($("#cd").value);if(e.target.id==="gf"){const g=Math.round(parseFloat($("#gi").value.replace(",","."))*10)/10;if(!(g>=1&&g<=5)){$("#ge").textContent="1.0부터 5.0 사이로 넣어 주세요.";return}C.set("g",g);go("find")}});
+document.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)return;const d=t.dataset;
+ if("back" in d){if(OPEN&&location.hash.length>1){if(history.length>1)history.back();else go("")}else location.href="index.html";return}
+ if(d.go!=null){go(d.go);return}if(d.rep){rep(d.rep);return}if(d.u){go("uni/"+d.u);return}
+ if(d.a){const [i,v]=d.a.split(",").map(Number),a=L.get("a",[]);for(let k=0;k<QS.length;k++)if(!(a[k]>=0))a[k]=-1;a[i]=v;L.set("a",a);const n=a.findIndex(x=>x<0);rep(i<QS.length-1?"q/"+(i+1):n>=0?"q/"+n:"res");return}
+ if("again" in d){L.set("a",[]);rep("q/0");return}
+ if(d.sf){L.set("f",FD[d.sf][0]);draw(true);return}if(d.pf){const f=FD[d.pf];L.set("f",f[0]);G=f[1];FF=f[1]===4?"":f[0];TY=RG=Q="";MAX=20;go("find");return}
+ if(d.g!=null){G=+d.g;FF="";MAX=20;draw(true);return}if(d.ff!=null){FF=FF===d.ff?"":d.ff;MAX=20;draw(true);return}if(d.ty!=null){TY=d.ty;MAX=20;draw(true);return}if(d.rg!=null){RG=d.rg;MAX=20;draw(true);return}
+ if("more" in d){MAX+=20;$("#ls").innerHTML=listHTML();return}if("retry" in d){ERR="";draw(true);return}
+ if(d.fav){const k=key(LIST[d.fav]),f=favs();L.set("fav",f.includes(k)?f.filter(x=>x!==k):f.concat(k));draw(true);return}
+ if(d.y!=null){L.set("y",+d.y);draw(true);return}if(d.t){const s=doneSet();L.set("t",s.includes(d.t)?s.filter(x=>x!==d.t):s.concat(d.t));draw(true)}});
+let QT=0;document.addEventListener("input",e=>{const m=e.target.form&&e.target.form.querySelector(".err");if(m)m.textContent="";if(e.target.id==="mm")L.set("m",e.target.value);if(e.target.id==="sq"){Q=e.target.value;MAX=20;clearTimeout(QT);QT=setTimeout(()=>{const l=$("#ls");if(l)l.innerHTML=listHTML()},150)}});
+addEventListener("hashchange",()=>draw());
+(()=>{const u=new URLSearchParams(location.search).get("c");if(u)history.replaceState(null,"",location.pathname+location.hash);const c=u||C.get("c","");lock("",c||"");if(c)enter(c)})();
+</script></body></html>
