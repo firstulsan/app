@@ -152,10 +152,15 @@ function draw(keep){if(!OPEN)return;const y=scrollY,h=location.hash.slice(1).spl
 const go=h=>{if(location.hash==="#"+h||(!h&&!location.hash))draw();else location.hash=h},rep=h=>location.replace("#"+h);
 const WHY={code:"코드가 맞지 않아요. 다시 확인해 주세요.",stop:"지금은 쓸 수 없는 코드예요. 학원에 문의해 주세요.",end:"이용 기간이 끝난 코드예요. 학원에 문의해 주세요.",device:"다른 휴대폰에서 쓰고 있는 코드예요. 휴대폰을 바꿨다면 학원에 알려 주세요.",busy:"지금 접속이 많아요. 잠시 뒤 다시 눌러 주세요.",net:"연결이 안 됐어요. 인터넷을 확인하고 다시 눌러 주세요."};
 const ask=async(c,a)=>{try{return await(await fetch(API+"?a="+a+"&cd="+encodeURIComponent(c)+"&d="+encodeURIComponent(dev()))).json()}catch(e){return{ok:false,why:"net"}}};
-let LD=false;async function load(){if(LD)return;LD=true;const r=await ask(C.get("c",""),"iml");LD=false;if(!r.ok){ERR=WHY[r.why]||WHY.net}else if(!(r.list||[]).length)ERR="학과 자료를 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.";else{LIST=r.list.sort((a,b)=>NI(a[2])-NI(b[2])||(a[5]==null)-(b[5]==null));ERR=""}const l=$("#ls");if(l)l.innerHTML=listHTML();else draw()}
+/* 전국 학과는 첫 화면이 열릴 때 뒤에서 미리 받아 둬요. 받은 자료는 화면을 닫으면 사라져요(휴대폰에 저장하지 않음) */
+let LD=false;const needs=()=>OPEN&&["find","uni","fav"].includes(location.hash.slice(1).split("/")[0]);
+async function load(){if(LD||LIST)return;LD=true;const r=await ask(C.get("c",""),"iml");LD=false;
+ if(r.ok&&(r.list||[]).length){LIST=r.list.sort((a,b)=>NI(a[2])-NI(b[2])||(a[5]==null)-(b[5]==null));ERR=""}
+ else if(needs())ERR=r.ok?"학과 자료를 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.":WHY[r.why]||WHY.net;
+ if(needs()){const l=$("#ls");if(l)l.innerHTML=listHTML();else draw(true)}}
 function lock(m,c){OPEN=false;$("#app").innerHTML=V.lock(m);if(c)$("#cd").value=c}
-async function enter(c){c=String(c||"").toUpperCase().replace(/[^A-Z0-9]/g,"");if(c.length!==8){$("#ce").textContent="코드 8자리를 모두 넣어 주세요.";return}const b=$("#cb");b.disabled=true;b.textContent="확인하고 있어요…";$("#ce").textContent="";const r=await ask(c,"imj");
- if(!r.ok){if(!["net","busy"].includes(r.why))C.set("c",null);lock(WHY[r.why]||WHY.code,c);return}C.set("c",c);OPEN=true;draw()}
+async function enter(c){c=String(c||"").toUpperCase().replace(/[^A-Z0-9]/g,"");if(c.length!==8){$("#ce").textContent="코드 8자리를 모두 넣어 주세요.";return}const b=$("#cb");b.disabled=true;b.textContent="확인하고 있어요…";$("#ce").textContent="";const p=ask(c,"imj");if(C.get("c","")===c)load();const r=await p;
+ if(!r.ok){if(!["net","busy"].includes(r.why))C.set("c",null);lock(WHY[r.why]||WHY.code,c);return}C.set("c",c);OPEN=true;draw();load()}
 document.addEventListener("submit",e=>{e.preventDefault();if(e.target.id==="cf")enter($("#cd").value);if(e.target.id==="gf"){const g=Math.round(parseFloat($("#gi").value.replace(",","."))*10)/10;if(!(g>=1&&g<=5)){$("#ge").textContent="1.0부터 5.0 사이로 넣어 주세요.";return}C.set("g",g);go("find")}});
 document.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)return;const d=t.dataset;
  if("back" in d){if(OPEN&&location.hash.length>1){if(history.length>1)history.back();else go("")}else location.href="index.html";return}
