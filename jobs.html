@@ -6,73 +6,76 @@
 <script src="demo.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a1810">
+<meta name="theme-color" content="#10264a">
 <title>구인·지원 관리</title>
 <link rel="icon" href="icon-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f6efe6;font-family:'Noto Sans KR',sans-serif;color:#2a1810}
+body{margin:0;background:#ecf1f6;font-family:'Pretendard Variable',sans-serif;color:#10264a}
 .wrap{max-width:560px;margin:0 auto;padding:16px 16px 60px}
 h1{font-size:20px;margin:4px 0 4px}
-.sub{font-size:13px;color:#7a6555;margin:0 0 12px;line-height:1.55}
-.back{display:inline-block;margin-bottom:10px;color:#7a6555;text-decoration:none;font-size:14px}
+.sub{font-size:13px;color:#425265;margin:0 0 12px;line-height:1.55}
+.back{display:inline-block;margin-bottom:10px;color:#425265;text-decoration:none;font-size:14px}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
-.tabs button{border:1.5px solid #e6d8c6;background:#fff;border-radius:99px;padding:7px 13px;font:inherit;font-size:13px;font-weight:700;color:#5a4636;cursor:pointer}
-.tabs button.on{background:#2a1810;color:#fff;border-color:#2a1810}
+.tabs button{border:1.5px solid #cfdbe9;background:#fff;border-radius:99px;padding:7px 13px;font:inherit;font-size:13px;font-weight:700;color:#3c4b5c;cursor:pointer}
+.tabs button.on{background:#10264a;color:#fff;border-color:#10264a}
 .srch{display:flex;gap:6px;margin-bottom:10px}
-.srch input{flex:1;border:1.5px solid #e6d8c6;border-radius:12px;padding:10px 12px;font:inherit;font-size:15px;background:#fff}
-.btn{border:0;border-radius:12px;padding:10px 14px;font:inherit;font-weight:900;font-size:14px;cursor:pointer;background:#2a1810;color:#fff}
-.btn.y{background:#f9c53a;color:#2a1810}.btn.g{background:#fff;color:#2a1810;border:1.5px solid #e6d8c6}
-.it{background:#fff;border-radius:16px;padding:13px 14px;margin-bottom:10px;border:1.5px solid #e6d8c6}
+.srch input{flex:1;border:1.5px solid #cfdbe9;border-radius:6px;padding:10px 12px;font:inherit;font-size:15px;background:#fff}
+.btn{border:0;border-radius:6px;padding:10px 14px;font:inherit;font-weight:900;font-size:14px;cursor:pointer;background:#10264a;color:#fff}
+.btn.y{background:#cfe0e8;color:#10264a}.btn.g{background:#fff;color:#10264a;border:1.5px solid #cfdbe9}
+.it{background:#fff;border-radius:6px;padding:13px 14px;margin-bottom:10px;border:1.5px solid #cfdbe9}
 .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .hd b{font-size:17px}
-.meta{font-size:13px;color:#7a6555;margin-top:3px;line-height:1.55}
-.pill{font-size:12px;font-weight:900;padding:3px 9px;border-radius:99px;background:#eee3d6;color:#5a4636;white-space:nowrap}
-.p-wait{background:#e7c46a;color:#4a3300}.p-plan{background:#3d5fb8;color:#fff}.p-done{background:#256b3a;color:#fff}.p-no{background:#ddd;color:#666}
-.memo{font-size:13px;background:#f8f2ea;border-radius:10px;padding:8px 10px;margin-top:8px;line-height:1.55;white-space:pre-wrap;word-break:break-all}
-.memo small{color:#7a6555}
+.meta{font-size:13px;color:#425265;margin-top:3px;line-height:1.55}
+.pill{font-size:12px;font-weight:900;padding:3px 9px;border-radius:99px;background:#dde6f0;color:#3c4b5c;white-space:nowrap}
+.p-wait{background:#b7cadf;color:#1a385b}.p-plan{background:#3d5fb8;color:#fff}.p-done{background:#256b3a;color:#fff}.p-no{background:#ddd;color:#666}
+.memo{font-size:13px;background:#eff3f8;border-radius:6px;padding:8px 10px;margin-top:8px;line-height:1.55;white-space:pre-wrap;word-break:break-all}
+.memo small{color:#425265}
 .acts{display:flex;gap:6px;margin-top:10px}
-.acts a,.acts button{flex:1;text-align:center;text-decoration:none;border-radius:10px;padding:9px 0;font-size:13px;font-weight:900;border:1.5px solid #e6d8c6;background:#fff;color:#2a1810;font-family:inherit;cursor:pointer}
-.acts .e{background:#2a1810;color:#fff;border-color:#2a1810}
-form.ed{margin-top:10px;border-top:1px dashed #e6d8c6;padding-top:10px;display:none}
+.acts a,.acts button{flex:1;text-align:center;text-decoration:none;border-radius:6px;padding:9px 0;font-size:13px;font-weight:900;border:1.5px solid #cfdbe9;background:#fff;color:#10264a;font-family:inherit;cursor:pointer}
+.acts .e{background:#10264a;color:#fff;border-color:#10264a}
+form.ed{margin-top:10px;border-top:1px dashed #cfdbe9;padding-top:10px;display:none}
 form.ed.on{display:block}
 label{display:block;font-size:13px;font-weight:700;margin:8px 0 4px}
-select,input[type=date],input[type=text],input[type=tel],textarea{width:100%;border:1.5px solid #e6d8c6;border-radius:10px;padding:9px 10px;font:inherit;font-size:15px;background:#fff}
+select,input[type=date],input[type=text],input[type=tel],textarea{width:100%;border:1.5px solid #cfdbe9;border-radius:6px;padding:9px 10px;font:inherit;font-size:15px;background:#fff}
 textarea{min-height:70px;resize:vertical}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .chips{display:flex;gap:5px;flex-wrap:wrap}
-.chips button{border:1.5px solid #e6d8c6;background:#fff;border-radius:99px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
-.chips button.on{background:#f9c53a;border-color:#f9c53a;font-weight:900}
-#msg{font-size:14px;color:#7a6555;margin:10px 0}
-.note{font-size:12px;color:#7a6555;background:#fff8e1;border-radius:10px;padding:8px 10px;margin:0 0 10px;line-height:1.6}
-.newbox{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;border:2px solid #f9c53a;display:none}
+.chips button{border:1.5px solid #cfdbe9;background:#fff;border-radius:99px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+.chips button.on{background:#cfe0e8;border-color:#cfe0e8;font-weight:900}
+#msg{font-size:14px;color:#425265;margin:10px 0}
+.note{font-size:12px;color:#425265;background:#f6f8fb;border-radius:6px;padding:8px 10px;margin:0 0 10px;line-height:1.6}
+.newbox{background:#fff;border-radius:6px;padding:14px;margin-bottom:12px;border:2px solid #cfe0e8;display:none}
 .newbox.on{display:block}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2a1810;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;display:none;z-index:9}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#10264a;color:#fff;padding:10px 16px;border-radius:6px;font-size:14px;display:none;z-index:9}
 </style>
 <style>
 .stat{display:flex;gap:8px;margin:0 0 10px}
-.stat div{flex:1;background:#fff;border:1.5px solid #e6d8c6;border-radius:14px;padding:10px 12px}
-.stat small{display:block;font-size:12px;color:#7a6555}.stat b{font-size:20px}
-.ck{display:flex;gap:10px;align-items:flex-start;background:#fff8ec;border:1.5px solid #f3c56b;border-radius:10px;padding:10px;margin-top:10px;font-weight:400;cursor:pointer}
+.stat div{flex:1;background:#fff;border:1.5px solid #cfdbe9;border-radius:6px;padding:10px 12px}
+.stat small{display:block;font-size:12px;color:#425265}.stat b{font-size:20px}
+.ck{display:flex;gap:10px;align-items:flex-start;background:#f7f9fb;border:1.5px solid #bccde1;border-radius:6px;padding:10px;margin-top:10px;font-weight:400;cursor:pointer}
 .ck input{width:20px;height:20px;flex:none;margin:1px 0 0}
 .req{color:#a32d2d}
-.p-hold{background:#ddd;color:#555}.p-sent{background:#3d5fb8;color:#fff}.p-int{background:#c45a2a;color:#fff}.p-hire{background:#256b3a;color:#fff}.p-rej{background:#eee3d6;color:#7a6555}
-#nb input::placeholder,#nb textarea::placeholder{color:#b8a898;opacity:1}#nb input:focus::placeholder,#nb textarea:focus::placeholder{color:transparent}
+.p-hold{background:#ddd;color:#555}.p-sent{background:#3d5fb8;color:#fff}.p-int{background:#2f608f;color:#fff}.p-hire{background:#256b3a;color:#fff}.p-rej{background:#dde6f0;color:#425265}
+#nb input::placeholder,#nb textarea::placeholder{color:#425265;opacity:1}#nb input:focus::placeholder,#nb textarea:focus::placeholder{color:transparent}
 .minor{display:inline-block;font-size:11px;font-weight:900;background:#fcebeb;color:#a32d2d;border-radius:99px;padding:2px 8px;margin-left:4px}
+</style>
+<style id="navy">
+body{letter-spacing:-.015em}
 </style>
 </head>
 <body>
 <div class="wrap">
 <a class="back" href="./#student">‹ 학원 앱으로</a>
-<h1>💼 구인·지원 관리</h1>
+<h1>구인·지원 관리</h1>
 <p class="sub">구인 의뢰를 받으면 여기서 의뢰서를 올려요. 취업 과정 수강생에게 공고가 보이고, 지원이 들어오면 확인 후 업체에 전달해요. 업체가 메일의 결과 버튼을 누르면 결과가 자동으로 기록돼요.</p>
 <div class="stat"><div><small>누적 취업</small><b id="sTot">-</b></div><div><small>모집 중 공고</small><b id="sOpen">-</b></div><div><small>확인할 지원</small><b id="sWait">-</b></div></div>
 <p class="note" id="mailNote">업체에 전달하면 담당자 메일로 지원자 정보와 결과 버튼이 가요. 업체가 버튼을 누르면 결과가 자동으로 기록되고 학생과 원장님께 알림이 가요.</p>
 <div class="tabs" id="tabs">
 <button data-f="apps" class="on">지원현황</button>
 <button data-f="jobs">공고 목록</button>
-<button data-new="1" style="margin-left:auto;background:#f9c53a;border-color:#f9c53a;color:#2a1810">＋ 구인의뢰서</button>
+<button data-new="1" style="margin-left:auto;background:#cfe0e8;border-color:#cfe0e8;color:#10264a">＋ 구인의뢰서</button>
 </div>
 
 <form class="newbox" id="nb">
@@ -86,9 +89,9 @@ textarea{min-height:70px;resize:vertical}
 <div class="row2"><div><label>모집 인원</label><input type="text" name="need" inputmode="numeric" placeholder="1"></div><div><label>마감일</label><input type="date" name="dl"></div></div>
 <label>하는 일 · 우대 사항</label><textarea name="desc" placeholder="예: 빵 성형·굽기, 제과제빵기능사 우대"></textarea>
 <div class="row2"><div><label>담당자 <span class="req">*</span></label><input type="text" name="mgr" required></div><div><label>담당자 연락처 <span class="req">*</span></label><input type="tel" name="mtel" placeholder="010-0000-0000" required></div></div>
-<label>담당자 메일 <span class="req">*</span> <small style="font-weight:400;color:#7a6555">(지원자 정보와 결과 버튼이 여기로 가요)</small></label><input type="text" name="mail" inputmode="email" placeholder="name@example.com" required>
-<label class="ck"><input type="checkbox" name="review" checked><span><b>원장 확인 후 업체에 전달</b><br><small style="color:#5a3d00">체크를 풀면 학생이 지원하는 즉시 업체에 메일이 가요.</small></span></label>
-<label class="ck"><input type="checkbox" name="notify" checked><span><b>올리면 취업 과정 수강생에게 알림</b><br><small style="color:#5a3d00">08~22시에만 보내요. 밤에 올리면 아침 8시에 보내요.</small></span></label>
+<label>담당자 메일 <span class="req">*</span> <small style="font-weight:400;color:#425265">(지원자 정보와 결과 버튼이 여기로 가요)</small></label><input type="text" name="mail" inputmode="email" placeholder="name@example.com" required>
+<label class="ck"><input type="checkbox" name="review" checked><span><b>원장 확인 후 업체에 전달</b><br><small style="color:#20446d">체크를 풀면 학생이 지원하는 즉시 업체에 메일이 가요.</small></span></label>
+<label class="ck"><input type="checkbox" name="notify" checked><span><b>올리면 취업 과정 수강생에게 알림</b><br><small style="color:#20446d">08~22시에만 보내요. 밤에 올리면 아침 8시에 보내요.</small></span></label>
 <div class="acts"><button type="button" data-cancel="1">취소</button><button type="submit" class="e">공고 올리기</button></div>
 </form>
 
@@ -108,13 +111,13 @@ const md=s=>{const m=String(s||"").match(/(\d{4})-(\d{2})-(\d{2})(?: (\d{2}:\d{2
 const pc=s=>/대기|준비/.test(s)?"p-wait":s==="보류"?"p-hold":/전달|응답/.test(s)?"p-sent":s==="면접 요청"?"p-int":s==="채용"?"p-hire":s==="불합격"?"p-rej":"";
 const CAN_SEND=s=>/원장 확인 대기|보류|업체 전달 준비/.test(s);
 function appCard(a){const tel=String(a.tel||"");
- return `<div class="it"><div class="hd"><div><b>${esc(a.name)}</b>${a.minor?'<span class="minor">만 18세 미만</span>':""} <span style="font-size:13px;color:#7a6555">→ ${esc(a.co)}</span>
+ return `<div class="it"><div class="hd"><div><b>${esc(a.name)}</b>${a.minor?'<span class="minor">만 18세 미만</span>':""} <span style="font-size:13px;color:#425265">→ ${esc(a.co)}</span>
  <div class="meta">${esc(md(a.at))} 지원 · ${esc(a.crs||"")}${a.cert?"<br>자격증: "+esc(a.cert):""}${a.sentAt?"<br>업체 전달 "+esc(md(a.sentAt)):""}${a.resAt?" · 결과 "+esc(md(a.resAt)):""}</div></div>
  <span class="pill ${pc(a.st)}">${esc(a.st||"-")}</span></div>
  ${a.msg?`<div class="memo"><small>학생 한마디</small><br>${esc(a.msg)}</div>`:""}
- <div class="acts"><a href="tel:${esc(tel)}">📞 학생에게 전화</a>${CAN_SEND(a.st)?`<button type="button" data-hold="${esc(a.id)}">보류</button><button type="button" class="e" data-send="${esc(a.id)}">업체에 전달</button>`:""}</div></div>`}
+ <div class="acts"><a href="tel:${esc(tel)}">학생에게 전화</a>${CAN_SEND(a.st)?`<button type="button" data-hold="${esc(a.id)}">보류</button><button type="button" class="e" data-send="${esc(a.id)}">업체에 전달</button>`:""}</div></div>`}
 function jobCard(j){
- return `<div class="it"><div class="hd"><div><b>${esc(j.co)}</b> <span style="font-size:13px;color:#7a6555">${esc(j.cat)} · ${esc(j.type||"")}</span>
+ return `<div class="it"><div class="hd"><div><b>${esc(j.co)}</b> <span style="font-size:13px;color:#425265">${esc(j.cat)} · ${esc(j.type||"")}</span>
  <div class="meta">${esc(j.loc)} · ${esc(j.hours)} · ${esc(j.pay)}${j.need?" · "+esc(j.need)+"명":""}${j.dl?"<br>마감 "+esc(md(j.dl)):""}<br>담당 ${esc(j.mgr)} ${esc(j.mtel)} · ${esc(j.mail)}<br>지원 ${j.apps}명 · 채용 ${j.hires}명 · ${j.review?"원장 확인 후 전달":"바로 전달"}</div></div>
  <span class="pill ${j.open?"p-done":"p-no"}">${j.open?"모집 중":"마감"}</span></div>
  ${j.desc?`<div class="memo">${esc(j.desc)}</div>`:""}

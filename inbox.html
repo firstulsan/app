@@ -6,33 +6,36 @@
 <script src="demo.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a1810">
+<meta name="theme-color" content="#10264a">
 <title>도착한 입학원서</title>
 <link rel="icon" href="icon-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f6efe6;font-family:'Noto Sans KR',sans-serif;color:#2a1810}
+*{box-sizing:border-box}body{margin:0;background:#ecf1f6;font-family:'Pretendard Variable',sans-serif;color:#10264a}
 .wrap{max-width:560px;margin:0 auto;padding:16px 16px 70px}h1{font-size:21px;margin:4px 0}
-.sub{font-size:13px;color:#7a6555;margin:0 0 12px;line-height:1.6}.back{display:inline-block;margin-bottom:10px;color:#7a6555;text-decoration:none;font-size:14px}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tabs button{border:1.5px solid #e6d8c6;background:#fff;color:#2a1810;border-radius:99px;padding:7px 13px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}.tabs button.on{background:#2a1810;border-color:#2a1810;color:#fff}
-.it{background:#fff;border-radius:18px;padding:14px;margin-bottom:12px;border:1.5px solid #e6d8c6}
+.sub{font-size:13px;color:#425265;margin:0 0 12px;line-height:1.6}.back{display:inline-block;margin-bottom:10px;color:#425265;text-decoration:none;font-size:14px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tabs button{border:1.5px solid #cfdbe9;background:#fff;color:#10264a;border-radius:99px;padding:7px 13px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}.tabs button.on{background:#10264a;border-color:#10264a;color:#fff}
+.it{background:#fff;border-radius:6px;padding:14px;margin-bottom:12px;border:1.5px solid #cfdbe9}
 .hd{display:flex;justify-content:space-between;align-items:center;gap:8px}.hd b{font-size:18px}
-.tg{font-size:12px;font-weight:900;border-radius:99px;padding:4px 10px;white-space:nowrap}.tg.c{background:#fff1ec;color:#9a3a10}.tg.b{background:#fff4dc;color:#5a3d00}.tg.ok{background:#e9f6ec;color:#1d5c30}.tg.w{background:#e6f0ff;color:#14305c}
-.ln{font-size:13.5px;color:#7a6555;margin:4px 0;line-height:1.55}.amt{font-size:17px;font-weight:900;margin:6px 0 2px}.amt small{font-size:12.5px;font-weight:500;color:#7a6555}
-.nt{background:#fbf6ef;border-radius:10px;padding:7px 10px;font-size:12.5px;color:#7a6555;margin-top:8px;line-height:1.55}
-.bt{display:flex;gap:8px;margin-top:10px}.bt a,.bt button{flex:1;text-align:center;border:1.5px solid #e6d8c6;background:#fff;border-radius:12px;padding:10px;font:inherit;font-size:14px;font-weight:700;color:#2a1810;text-decoration:none;cursor:pointer}
-.bt .y{background:#f3b43c;border-color:#f3b43c}.bt .g{color:#7a6555;font-weight:500}
+.tg{font-size:12px;font-weight:900;border-radius:99px;padding:4px 10px;white-space:nowrap}.tg.c{background:#f0f4f8;color:#365b85}.tg.b{background:#f2f5f9;color:#20446d}.tg.ok{background:#e9f6ec;color:#1d5c30}.tg.w{background:#e6f0ff;color:#14305c}
+.ln{font-size:13.5px;color:#425265;margin:4px 0;line-height:1.55}.amt{font-size:17px;font-weight:900;margin:6px 0 2px}.amt small{font-size:12.5px;font-weight:500;color:#425265}
+.nt{background:#f4f7fa;border-radius:6px;padding:7px 10px;font-size:12.5px;color:#425265;margin-top:8px;line-height:1.55}
+.bt{display:flex;gap:8px;margin-top:10px}.bt a,.bt button{flex:1;text-align:center;border:1.5px solid #cfdbe9;background:#fff;border-radius:6px;padding:10px;font:inherit;font-size:14px;font-weight:700;color:#10264a;text-decoration:none;cursor:pointer}
+.bt .y{background:#cfe0e8;border-color:#cfe0e8}.bt .g{color:#425265;font-weight:500}
 .bt{gap:6px}.bt a,.bt button{white-space:nowrap;padding:10px 4px;font-size:13.5px;min-width:0}.bt button.g{font-size:13.5px}.bt button.x{flex:0 0 52px}
-.msg{text-align:center;color:#7a6555;padding:30px 0}#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2a1810;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;display:none;z-index:9;max-width:90%}
-.bt .x{flex:0 0 74px;color:#b3361b;border-color:#f2cdbf;background:#fff8f5}.tg.cx{background:#f1ece6;color:#7a6555}.it.cxd{opacity:.8}
-.sh{position:fixed;inset:0;background:rgba(42,24,16,.45);display:flex;align-items:flex-end;justify-content:center;z-index:20}.sh>div{background:#fff;border-radius:22px 22px 0 0;padding:20px 18px 26px;width:100%;max-width:560px}.sh h3{margin:0 0 6px;font-size:19px}.sh p{margin:0 0 10px;font-size:14px;color:#7a6555;line-height:1.6}.sh ul{margin:0 0 14px;padding-left:18px;font-size:14px;line-height:1.75}.sh .bt button{padding:13px}.sh .r{background:#b3361b;border-color:#b3361b;color:#fff}
-.tg.stf{background:#fff4dc;color:#7a5200;border:1px solid #e7c46a;font-size:11.5px;padding:1px 7px;border-radius:8px;margin-left:4px}.stp{display:flex;gap:6px;margin:0 0 10px}.stp button{flex:1;border:1.5px solid #e6dccf;background:#fff;border-radius:20px;padding:8px;font:inherit;font-size:14px;color:#2a1810}.stp .on{background:#2a1810;color:#fff;border-color:#2a1810}.stm{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.stm div{background:#fff;border-radius:14px;padding:12px;text-align:center}.stm b{display:block;font-size:22px;margin:2px 0}.stm small{color:#8a7768;font-size:12.5px}.stt{width:100%;border-collapse:collapse;font-size:13.5px}.stt th,.stt td{padding:7px 4px;text-align:right;border-bottom:1px solid #f0e8de}.stt th{color:#8a7768;font-weight:500;font-size:12.5px}.stt th:first-child,.stt td:first-child{text-align:left}.str{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed #eee3d6;font-size:13.5px}.str em{font-style:normal;font-weight:700;white-space:nowrap}
+.msg{text-align:center;color:#425265;padding:30px 0}#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#10264a;color:#fff;padding:10px 16px;border-radius:6px;font-size:14px;display:none;z-index:9;max-width:90%}
+.bt .x{flex:0 0 74px;color:#b3361b;border-color:#c8d6e6;background:#f8fafc}.tg.cx{background:#e7edf4;color:#425265}.it.cxd{opacity:.8}
+.sh{position:fixed;inset:0;background:rgba(16,38,74,.45);display:flex;align-items:flex-end;justify-content:center;z-index:20}.sh>div{background:#fff;border-radius:14px 14px 0 0;padding:20px 18px 26px;width:100%;max-width:560px}.sh h3{margin:0 0 6px;font-size:19px}.sh p{margin:0 0 10px;font-size:14px;color:#425265;line-height:1.6}.sh ul{margin:0 0 14px;padding-left:18px;font-size:14px;line-height:1.75}.sh .bt button{padding:13px}.sh .r{background:#b3361b;border-color:#b3361b;color:#fff}
+.tg.stf{background:#f2f5f9;color:#375c86;border:1px solid #b7cadf;font-size:11.5px;padding:1px 7px;border-radius:8px;margin-left:4px}.stp{display:flex;gap:6px;margin:0 0 10px}.stp button{flex:1;border:1.5px solid #d3dfeb;background:#fff;border-radius:6px;padding:8px;font:inherit;font-size:14px;color:#10264a}.stp .on{background:#10264a;color:#fff;border-color:#10264a}.stm{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.stm div{background:#fff;border-radius:6px;padding:12px;text-align:center}.stm b{display:block;font-size:22px;margin:2px 0}.stm small{color:#425265;font-size:12.5px}.stt{width:100%;border-collapse:collapse;font-size:13.5px}.stt th,.stt td{padding:7px 4px;text-align:right;border-bottom:1px solid #e3eaf2}.stt th{color:#425265;font-weight:500;font-size:12.5px}.stt th:first-child,.stt td:first-child{text-align:left}.str{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed #dde6f0;font-size:13.5px}.str em{font-style:normal;font-weight:700;white-space:nowrap}
+</style>
+<style id="navy">
+body{letter-spacing:-.015em}
 </style>
 </head>
 <body>
 <div class="wrap">
 <a class="back" href="./#student">‹ 관리자 화면</a>
-<h1>📝 도착한 입학원서</h1>
+<h1>도착한 입학원서</h1>
 <p class="sub">제출된 원서는 매출현황·수강등록에 이미 들어가 있어요. 결제를 확인하면 버튼을 눌러 '완료'로 옮겨 주세요.</p>
 <div class="tabs" id="tabs"></div>
 <div id="list"><p class="msg">불러오는 중…</p></div>
@@ -58,12 +61,12 @@ function card(p,i){
  const disc=[p.today?(/강사/.test(p.today)?p.today:"당일 "+p.today):"",p.extra?"추가 "+String(p.extra).replace(/^(\d+)원$/,(m,n)=>(+n).toLocaleString()+"원"):""].filter(Boolean).join(" · ");
  const wish=[p.days,p.times].filter(Boolean).join(" / ");
  return`<div class="it${p.cx?" cxd":""}"><div class="hd"><b>${esc(p.name)}</b>${badge(p)}</div>
- <div class="ln">${esc(p.course)} · ${esc(md(p.at))} 제출${p.stf?` <span class="tg stf">👩‍🏫 강사 ${esc(p.stf)}</span>`:""}</div>
+ <div class="ln">${esc(p.course)} · ${esc(md(p.at))} 제출${p.stf?` <span class="tg stf">강사 ${esc(p.stf)}</span>`:""}</div>
  <div class="amt">${esc(won(p.amt))} <small>${esc(p.pay)}${disc?" · "+esc(disc):""}</small></div>
  <div class="ln">${wish?"희망 "+esc(wish):""}${p.ch?(wish?" · ":"")+"알게 된 경로 "+esc(p.ch):""}${p.guard?"<br>보호자 "+esc(p.guard):""}</div>
  ${p.note?`<div class="nt">매출현황 메모: ${esc(p.note)}</div>`:""}
  ${p.done?`<div class="nt">${esc(p.done)}${p.rcpt?" · 영수증 "+esc(p.rcpt):""}</div>`:""}${p.cx?`<div class="nt">${esc(p.cx)} · 매출현황 등록결과 '취소' · 매출에서 빠짐</div>`:""}
- <div class="bt">${tel?`<a href="tel:${tel}">📞 전화</a>`:""}${tel&&p.done&&!p.cx?`<a href="${regSms(p,tel)}">💬 문자</a>`:""}${p.cx?`<button class="g" data-uncx="${i}">취소 되돌리기</button>`:p.done?`<button class="g" data-undo="${i}">되돌리기</button>`:`<button class="y" data-ok="${i}">${p.pay==="카드"?"결제 완료 표시":"입금 확인 표시"}</button>`}${p.cx?"":`<button class="x" data-cx="${i}">취소</button>`}</div></div>`}
+ <div class="bt">${tel?`<a href="tel:${tel}">전화</a>`:""}${tel&&p.done&&!p.cx?`<a href="${regSms(p,tel)}">문자</a>`:""}${p.cx?`<button class="g" data-uncx="${i}">취소 되돌리기</button>`:p.done?`<button class="g" data-undo="${i}">되돌리기</button>`:`<button class="y" data-ok="${i}">${p.pay==="카드"?"결제 완료 표시":"입금 확인 표시"}</button>`}${p.cx?"":`<button class="x" data-cx="${i}">취소</button>`}</div></div>`}
 /* 등록 완료 안내 문자 (2026-12-10): 완료한 원서에서 바로 보내요 */
 function regSms(p,tel){const c=String(p.course||"").split(/[,\n]/)[0].trim(),sj=c?(/과정$/.test(c)?c:c+" 과정"):"과정";
  const body="안녕하세요, "+String(p.name||"").trim()+"님.\n퍼스트바리스타제과제빵학원 울산점입니다.\n\n"+sj+" 등록해 주셔서 감사합니다.\n첫 수업에서 반갑게 뵙겠습니다.\n\n학원 앱에서 휴대폰 번호를 넣으시면\n내 수업 일정·자리 확인, 결석 알리기,\n휴학 신청까지 모두 하실 수 있어요.\n\n▶ 내 수업 확인하기\nhttps://__UL_DOMAIN__/#student\n\n☎ __UL_TEL__";
@@ -78,7 +81,7 @@ function stDraw(){const ymd=new Date(Date.now()+9*3600e3).toISOString().slice(0,
  const ml=+mon.slice(5)+"월";
  $("list").innerHTML=`<div class="stp">${[["d","오늘"],["m","이번 달"],["p","지난달"]].map(t=>`<button data-stp="${t[0]}" class="${STP===t[0]?"on":""}">${t[1]}</button>`).join("")}</div>
  <div class="stm"><div><small>오늘 등록</small><b>${td.length}건</b><small>${won(sum(td))||"0원"}</small></div><div><small>${ml} 누적</small><b>${mo.length}건</b><small>${won(sum(mo))||"0원"}</small></div></div>
- <div class="it"><table class="stt"><tr><th>강사</th><th>오늘</th><th>${ml} 누적</th><th>누적 금액</th></tr>${who.length?who.map(w=>{const a=mo.filter(x=>x.who===w),b=td.filter(x=>x.who===w);return`<tr><td>${esc(w)}</td><td>${b.length}건</td><td>${a.length}건</td><td>${won(sum(a))||"0원"}</td></tr>`}).join(""):`<tr><td colspan="4" style="text-align:center;color:#8a7768">아직 확인된 등록이 없어요</td></tr>`}</table></div>
+ <div class="it"><table class="stt"><tr><th>강사</th><th>오늘</th><th>${ml} 누적</th><th>누적 금액</th></tr>${who.length?who.map(w=>{const a=mo.filter(x=>x.who===w),b=td.filter(x=>x.who===w);return`<tr><td>${esc(w)}</td><td>${b.length}건</td><td>${a.length}건</td><td>${won(sum(a))||"0원"}</td></tr>`}).join(""):`<tr><td colspan="4" style="text-align:center;color:#425265">아직 확인된 등록이 없어요</td></tr>`}</table></div>
  <div class="it"><b>${STP==="d"?"오늘":STP==="m"?"이번 달":"지난달"} 확인된 원서 ${sel.length}건</b>${sel.length?sel.sort((a,b)=>String(b.p.at).localeCompare(String(a.p.at))).map(x=>`<div class="str"><span>${esc(md(x.p.at))} 접수 · ${esc(x.who)}<br><b>${esc(x.p.name)}</b> · ${esc(x.p.course)}</span><em>${esc(won(x.amt))}</em></div>`).join(""):`<p class="msg" style="margin:8px 0 0">없어요.</p>`}<p class="nt" style="margin-top:8px">강사가 받은 원서 중 입금(결제) 확인을 누른 것만, 확인한 날 기준으로 세요. 원장님이 직접 받은 원서는 빠져요. 시간은 원서 접수 시각이에요.</p></div>`;
  document.querySelectorAll("[data-stp]").forEach(b=>b.onclick=()=>{STP=b.dataset.stp;stDraw()})}
 function draw(){

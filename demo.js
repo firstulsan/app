@@ -131,17 +131,17 @@
 
   /* ── 화면: 위쪽 체험 바 · 끝난 화면 ── */
   var css = 'html.gjdm body{padding-top:54px!important}' +
-    '#gjdmBar{position:fixed;left:0;right:0;top:0;z-index:2147483000;background:#2a1810;color:#fff;font:600 13px/1.3 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:7px 8px calc(7px) 10px;padding-top:calc(7px + env(safe-area-inset-top));display:flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,.25)}' +
-    '#gjdmBar .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#gjdmBar .t b{color:#f9c53a}' +
-    '#gjdmBar button{border:0;border-radius:9px;padding:7px 9px;font:700 12.5px/1 inherit;font-family:inherit;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;white-space:nowrap}#gjdmBar button.on{background:#f9c53a;color:#2a1810}' +
-    '#gjdmEnd{position:fixed;inset:0;z-index:2147483600;background:#2a1810;color:#fff;display:flex;align-items:center;justify-content:center;padding:28px;text-align:center;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}' +
-    '#gjdmEnd b{display:block;font-size:22px;margin:10px 0 12px}#gjdmEnd p{margin:0 0 8px;line-height:1.6;color:rgba(255,255,255,.85);font-size:15px}#gjdmEnd a{display:inline-block;margin-top:14px;background:#f9c53a;color:#2a1810;border-radius:12px;padding:12px 18px;font-weight:800;text-decoration:none}' +
+    '#gjdmBar{position:fixed;left:0;right:0;top:0;z-index:2147483000;background:#10264a;color:#fff;font:600 13px/1.3 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;padding:7px 8px calc(7px) 10px;padding-top:calc(7px + env(safe-area-inset-top));display:flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,.25)}' +
+    '#gjdmBar .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#gjdmBar .t b{color:#cfe0e8}' +
+    '#gjdmBar button{border:0;border-radius:9px;padding:7px 9px;font:700 12.5px/1 inherit;font-family:inherit;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;white-space:nowrap}#gjdmBar button.on{background:#cfe0e8;color:#10264a}' +
+    '#gjdmEnd{position:fixed;inset:0;z-index:2147483600;background:#10264a;color:#fff;display:flex;align-items:center;justify-content:center;padding:28px;text-align:center;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}' +
+    '#gjdmEnd b{display:block;font-size:22px;margin:10px 0 12px}#gjdmEnd p{margin:0 0 8px;line-height:1.6;color:rgba(255,255,255,.85);font-size:15px}#gjdmEnd a{display:inline-block;margin-top:14px;background:#cfe0e8;color:#10264a;border-radius:12px;padding:12px 18px;font-weight:800;text-decoration:none}' +
     'html.gjdm [data-dmopen]{display:none!important}' +
-    '#gjdmBar .g{background:#f9c53a;color:#2a1810}' +
+    '#gjdmBar .g{background:#cfe0e8;color:#10264a}' +
     'html.gjdm,html.gjdm *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}html.gjdm input,html.gjdm textarea{-webkit-user-select:text!important;user-select:text!important}' +
     '#gjdmWm{position:fixed;inset:0;z-index:2147482990;pointer-events:none;overflow:hidden;opacity:.09}#gjdmWm div{position:absolute;left:-30%;width:160%;transform:rotate(-24deg);white-space:nowrap;font:800 15px/1 -apple-system,"Noto Sans KR",sans-serif;color:#000;letter-spacing:1px}' +
     '@media print{body *{display:none!important}body:after{content:"체험 화면은 인쇄할 수 없어요.";display:block!important;font-size:20px;padding:40px}}' +
-    '#gjdmToast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:2147483500;background:rgba(42,24,16,.94);color:#fff;border-radius:12px;padding:11px 16px;font:600 14px/1.4 -apple-system,"Noto Sans KR",sans-serif;max-width:86%;text-align:center}';
+    '#gjdmToast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:2147483500;background:rgba(16,38,74,.94);color:#fff;border-radius:12px;padding:11px 16px;font:600 14px/1.4 -apple-system,"Noto Sans KR",sans-serif;max-width:86%;text-align:center}';
   function addCss() { if (document.getElementById('gjdmCss')) return; var s = document.createElement('style'); s.id = 'gjdmCss'; s.textContent = css; (document.head || document.documentElement).appendChild(s); }
   function toast(m) { var t = document.getElementById('gjdmToast'); if (!t) { t = document.createElement('div'); t.id = 'gjdmToast'; document.body.appendChild(t); } t.textContent = m; t.hidden = false; clearTimeout(toast.k); toast.k = setTimeout(function () { t.hidden = true; }, 2600); }
   window.gjdmToast = toast;
@@ -210,7 +210,7 @@
   }
   /* 첫 확인 전에는 화면을 가려요 */
   var ok0 = st.end && left() > 0;
-  function cover() { if (ok0 || (st.end && left() > 0) || document.getElementById('gjdmWait')) return; addCss(); var c = document.createElement('div'); c.id = 'gjdmWait'; c.style.cssText = 'position:fixed;inset:0;z-index:2147483400;background:#f7f1ea;display:flex;align-items:center;justify-content:center;font:700 16px -apple-system,"Noto Sans KR",sans-serif;color:#5a3a1a'; c.textContent = '체험 링크를 확인하고 있어요…'; document.body.appendChild(c); }
+  function cover() { if (ok0 || (st.end && left() > 0) || document.getElementById('gjdmWait')) return; addCss(); var c = document.createElement('div'); c.id = 'gjdmWait'; c.style.cssText = 'position:fixed;inset:0;z-index:2147483400;background:#eef2f7;display:flex;align-items:center;justify-content:center;font:700 16px -apple-system,"Noto Sans KR",sans-serif;color:#1f426b'; c.textContent = '체험 링크를 확인하고 있어요…'; document.body.appendChild(c); }
   if (st.used) { endScreen('none'); return; }
   document.addEventListener('DOMContentLoaded', function () {
     cover(); if (ok0 || (st.end && left() > 0)) bar();

@@ -6,35 +6,38 @@
 <script src="demo.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a1810">
+<meta name="theme-color" content="#10264a">
 <title>강사 급여 관리</title>
 <link rel="icon" href="icon-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f6efe6;font-family:'Noto Sans KR',sans-serif;color:#2a1810}
+*{box-sizing:border-box}body{margin:0;background:#ecf1f6;font-family:'Pretendard Variable',sans-serif;color:#10264a}
 .wrap{max-width:560px;margin:0 auto;padding:16px 16px 70px}h1{font-size:21px;margin:4px 0}
-.sub{font-size:13px;color:#7a6555;margin:0 0 12px;line-height:1.6}.back{display:inline-block;margin-bottom:10px;color:#7a6555;text-decoration:none;font-size:14px}
+.sub{font-size:13px;color:#425265;margin:0 0 12px;line-height:1.6}.back{display:inline-block;margin-bottom:10px;color:#425265;text-decoration:none;font-size:14px}
 .ym{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
-.ym div{background:#fff;border:1.5px solid #e6d8c6;border-radius:12px;padding:8px 12px}.ym small{display:block;font-size:12px;color:#7a6555}.ym select,.ym b{font:inherit;font-weight:900;font-size:16px;border:0;background:none;padding:0;width:100%;color:#2a1810}
-.it{background:#fff;border-radius:18px;padding:15px;margin-bottom:12px;border:1.5px solid #e6d8c6}
-.hd{display:flex;justify-content:space-between;align-items:center}.hd b{font-size:18px}.tg{font-size:12px;font-weight:900;border-radius:99px;padding:4px 10px;background:#f3ead9;color:#7a5a10}.tg.b{background:#e6f0ff;color:#14305c}
-label{display:block;font-size:12.5px;font-weight:700;color:#6b5646;margin:10px 0 4px}
-input,select{width:100%;border:1.5px solid #e6d8c6;border-radius:10px;padding:10px;font:inherit;font-size:16px;background:#fff}
+.ym div{background:#fff;border:1.5px solid #cfdbe9;border-radius:6px;padding:8px 12px}.ym small{display:block;font-size:12px;color:#425265}.ym select,.ym b{font:inherit;font-weight:900;font-size:16px;border:0;background:none;padding:0;width:100%;color:#10264a}
+.it{background:#fff;border-radius:6px;padding:15px;margin-bottom:12px;border:1.5px solid #cfdbe9}
+.hd{display:flex;justify-content:space-between;align-items:center}.hd b{font-size:18px}.tg{font-size:12px;font-weight:900;border-radius:99px;padding:4px 10px;background:#e5ecf3;color:#3a618e}.tg.b{background:#e6f0ff;color:#14305c}
+label{display:block;font-size:12.5px;font-weight:700;color:#425265;margin:10px 0 4px}
+input,select{width:100%;border:1.5px solid #cfdbe9;border-radius:6px;padding:10px;font:inherit;font-size:16px;background:#fff}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.res{background:#fbf6ef;border-radius:12px;padding:10px 12px;margin-top:12px;font-size:13.5px}.res div{display:flex;justify-content:space-between;padding:2px 0}.res b{font-weight:700}
-.res .sum{border-top:1px solid #eadfd2;margin-top:6px;padding-top:6px}.res .net{font-weight:900;font-size:17px}
-.warn{background:#fff1e6;color:#9a3a10;border-radius:10px;padding:8px 10px;font-size:13px;margin-top:8px;line-height:1.5}.ok{background:#e9f6ec;color:#1d5c30;border-radius:10px;padding:8px 10px;font-size:13px;margin-top:8px}
-.btn{display:block;width:100%;border:0;border-radius:12px;padding:13px;font:inherit;font-weight:900;font-size:15px;margin-top:10px;cursor:pointer;background:#f3b43c;color:#2a1810}
-.btn.g{background:#fff;border:1.5px solid #e6d8c6;font-size:14px;padding:10px}
-details{margin-top:10px;border-top:1px dashed #e6d8c6;padding-top:8px}summary{font-size:13px;font-weight:700;color:#7a6555;cursor:pointer}
-.note{font-size:12px;color:#8a7766;line-height:1.55;margin-top:6px}
-.msg{text-align:center;color:#7a6555;padding:30px 0}#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2a1810;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;display:none;z-index:9;max-width:90%}
+.res{background:#f4f7fa;border-radius:6px;padding:10px 12px;margin-top:12px;font-size:13.5px}.res div{display:flex;justify-content:space-between;padding:2px 0}.res b{font-weight:700}
+.res .sum{border-top:1px solid #d8e2ed;margin-top:6px;padding-top:6px}.res .net{font-weight:900;font-size:17px}
+.warn{background:#f0f4f8;color:#365b85;border-radius:6px;padding:8px 10px;font-size:13px;margin-top:8px;line-height:1.5}.ok{background:#e9f6ec;color:#1d5c30;border-radius:6px;padding:8px 10px;font-size:13px;margin-top:8px}
+.btn{display:block;width:100%;border:0;border-radius:6px;padding:13px;font:inherit;font-weight:900;font-size:15px;margin-top:10px;cursor:pointer;background:#cfe0e8;color:#10264a}
+.btn.g{background:#fff;border:1.5px solid #cfdbe9;font-size:14px;padding:10px}
+details{margin-top:10px;border-top:1px dashed #cfdbe9;padding-top:8px}summary{font-size:13px;font-weight:700;color:#425265;cursor:pointer}
+.note{font-size:12px;color:#425265;line-height:1.55;margin-top:6px}
+.msg{text-align:center;color:#425265;padding:30px 0}#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#10264a;color:#fff;padding:10px 16px;border-radius:6px;font-size:14px;display:none;z-index:9;max-width:90%}
 .add{margin-top:6px}
+</style>
+<style id="navy">
+body{letter-spacing:-.015em}
 </style>
 </head>
 <body><div class="wrap">
 <a class="back" href="./#student">‹ 관리자 화면</a>
-<h1>💰 강사 급여 관리</h1>
+<h1>강사 급여 관리</h1>
 <p class="sub">이번 달 <b>지급 총액</b>과 <b>실수령액</b>만 적으면 나머지는 자동으로 채워져요. 계산이 실수령액과 다르면 차이를 ‘정산 조정’으로 맞춰요.</p>
 <div class="ym"><div><small>귀속 월</small><select id="ym"></select></div><div><small>지급일 (말일)</small><b id="pd"></b></div></div>
 <div id="list"><p class="msg">불러오는 중…</p></div>
@@ -73,9 +76,9 @@ function card(p,i){const r=calc(p,num(p.total)),isB=p.type==="사업소득",want
  ${num(p.total)?`<div class="res">${isB?line("지급액",r.g):line("기본급",r.base)+line("식대 (비과세)",r.meal)}
  ${isB?"":line("국민연금",r.pen)+line("건강보험",r.hlt)+line("고용보험",r.emp)+line("장기요양보험",r.ltc)}${line("소득세",r.tax)+line("지방소득세",r.loc)}
  ${adj?line("정산 조정",adj):""}<div class="sum"><span>공제 합계</span><b>${won(r.ded+adj)}</b></div><div class="net"><span>실수령액</span><span>${won(r.net-adj)}</span></div></div>
- ${want?(adj?`<div class="warn">계산한 실수령액은 ${won(r.net)}이에요. 적어 주신 금액과 ${won(Math.abs(adj))} 차이가 나서 ‘정산 조정’으로 맞췄어요.</div>`:`<div class="ok">✅ 적어 주신 실수령액과 원 단위까지 같아요.</div>`):""}
+ ${want?(adj?`<div class="warn">계산한 실수령액은 ${won(r.net)}이에요. 적어 주신 금액과 ${won(Math.abs(adj))} 차이가 나서 ‘정산 조정’으로 맞췄어요.</div>`:`<div class="ok">적어 주신 실수령액과 원 단위까지 같아요.</div>`):""}
  ${r.man?`<div class="warn">월 600만 원 이상은 간이세액표 범위를 넘어서 ‘기본 설정’의 소득세 칸에 직접 적어 주세요.</div>`:""}
- <button class="btn" type="button" data-send="${i}">🧾 명세서 그림 만들기 · 카톡 보내기</button>`:""}
+ <button class="btn" type="button" data-send="${i}">명세서 그림 만들기 · 카톡 보내기</button>`:""}
  <details><summary>기본 설정 (처음 한 번 · 바뀔 때만)</summary>
  <label>구분</label><select data-k="type"><option${isB?"":" selected"}>정규직</option><option${isB?" selected":""}>사업소득</option></select>
  ${isB?"":`<div class="g2"><div><label>식대 (비과세)</label><input inputmode="numeric" data-k="meal" value="${num(p.meal).toLocaleString()}"></div><div><label>공제대상 가족 수</label><select data-k="fam">${[1,2,3,4].map(n=>`<option value="${n}"${(num(p.fam)||1)===n?" selected":""}>${n}명</option>`).join("")}</select></div></div>
@@ -94,20 +97,20 @@ $("addBtn").onclick=()=>{const n=prompt("이름을 적어 주세요");if(!n||!n.
 function slip(p,r,adj){const W=1080,P=64,isB=p.type==="사업소득",ded=[];
  if(!isB)ded.push(["국민연금",r.pen],["건강보험",r.hlt],["고용보험",r.emp],["장기요양보험",r.ltc]);ded.push(["소득세",r.tax],["지방소득세",r.loc]);if(adj)ded.push(["정산 조정",adj]);
  const pay=isB?[["사업소득 지급액",r.g]]:[["기본급",r.base],["식대 (비과세)",r.meal]];
- const H=1110+(pay.length+ded.length)*56,cv=document.createElement("canvas");cv.width=W;cv.height=H;const x=cv.getContext("2d"),F="'Noto Sans KR',sans-serif";
+ const H=1110+(pay.length+ded.length)*56,cv=document.createElement("canvas");cv.width=W;cv.height=H;const x=cv.getContext("2d"),F="'Pretendard Variable',sans-serif";
  const rr=(a,b,c,d,e)=>{x.beginPath();x.roundRect?x.roundRect(a,b,c,d,e):x.rect(a,b,c,d);x.fill()};
- x.fillStyle="#f6efe6";x.fillRect(0,0,W,H);x.fillStyle="#fff";rr(32,32,W-64,H-64,36);x.fillStyle="#2a1810";rr(32,32,W-64,250,36);x.fillRect(32,200,W-64,82);
- x.fillStyle="#f3b43c";x.font=`700 34px ${F}`;x.fillText("퍼스트바리스타제과제빵학원 울산점",P+16,110);
+ x.fillStyle="#ecf1f6";x.fillRect(0,0,W,H);x.fillStyle="#fff";rr(32,32,W-64,H-64,36);x.fillStyle="#10264a";rr(32,32,W-64,250,36);x.fillRect(32,200,W-64,82);
+ x.fillStyle="#cfe0e8";x.font=`700 34px ${F}`;x.fillText("퍼스트바리스타제과제빵학원 울산점",P+16,110);
  x.fillStyle="#fff";x.font=`800 60px ${F}`;x.fillText(`${pmTxt(ymNow())}분 ${isB?"지급명세서":"급여명세서"}`,P+16,200);
- x.fillStyle="#d9c8b4";x.font=`500 30px ${F}`;x.fillText(`귀속 ${ymTxt(ymNow())}  |  지급일 ${pdOf(ymNow())}`,P+16,256);
- let y=350;x.fillStyle="#7a6656";x.font=`500 30px ${F}`;x.fillText("성명",P+16,y);x.fillStyle="#2a1810";x.font=`800 44px ${F}`;x.fillText(`${p.name} 님`,P+130,y+4);
- x.fillStyle="#7a6656";x.font=`500 28px ${F}`;x.textAlign="right";x.fillText(isB?"사업소득 (3.3%)":"정규직",W-P-16,y);x.textAlign="left";
- const line=yy=>{x.fillStyle="#eadfd2";x.fillRect(P+16,yy,W-2*P-32,2)},sec=(t,yy)=>{x.fillStyle="#c45a2a";x.font=`800 32px ${F}`;x.fillText(t,P+16,yy)};
- const item=(k,v,yy,b)=>{x.fillStyle=b?"#2a1810":"#5b4636";x.font=`${b?800:500} ${b?34:31}px ${F}`;x.fillText(k,P+16,yy);x.textAlign="right";x.fillText(won(v),W-P-16,yy);x.textAlign="left"};
+ x.fillStyle="#bbcce0";x.font=`500 30px ${F}`;x.fillText(`귀속 ${ymTxt(ymNow())}  |  지급일 ${pdOf(ymNow())}`,P+16,256);
+ let y=350;x.fillStyle="#425265";x.font=`500 30px ${F}`;x.fillText("성명",P+16,y);x.fillStyle="#10264a";x.font=`800 44px ${F}`;x.fillText(`${p.name} 님`,P+130,y+4);
+ x.fillStyle="#425265";x.font=`500 28px ${F}`;x.textAlign="right";x.fillText(isB?"사업소득 (3.3%)":"정규직",W-P-16,y);x.textAlign="left";
+ const line=yy=>{x.fillStyle="#d8e2ed";x.fillRect(P+16,yy,W-2*P-32,2)},sec=(t,yy)=>{x.fillStyle="#2f608f";x.font=`800 32px ${F}`;x.fillText(t,P+16,yy)};
+ const item=(k,v,yy,b)=>{x.fillStyle=b?"#10264a":"#3d4c5d";x.font=`${b?800:500} ${b?34:31}px ${F}`;x.fillText(k,P+16,yy);x.textAlign="right";x.fillText(won(v),W-P-16,yy);x.textAlign="left"};
  y+=70;line(y);y+=70;sec("지급 내역",y);y+=64;for(const [k,v] of pay){item(k,v,y);y+=56}y-=30;line(y);y+=56;item("지급 합계",r.g,y,1);
  y+=70;sec("공제 내역",y);y+=64;for(const [k,v] of ded){item(k,v,y);y+=56}y-=30;line(y);y+=56;item("공제 합계",r.ded+adj,y,1);
- y+=60;x.fillStyle="#fff4dc";rr(P+16,y,W-2*P-32,150,26);x.fillStyle="#7a5a10";x.font=`700 32px ${F}`;x.fillText("실수령액",P+56,y+90);x.fillStyle="#2a1810";x.font=`900 60px ${F}`;x.textAlign="right";x.fillText(won(r.net-adj),W-P-56,y+98);x.textAlign="left";
- x.fillStyle="#b8a594";x.textAlign="center";x.font=`600 24px ${F}`;x.fillText("퍼스트바리스타제과제빵학원 울산점 · 대표 __UL_CEO__",W/2,H-70);x.textAlign="left";return cv}
+ y+=60;x.fillStyle="#f2f5f9";rr(P+16,y,W-2*P-32,150,26);x.fillStyle="#3a618e";x.font=`700 32px ${F}`;x.fillText("실수령액",P+56,y+90);x.fillStyle="#10264a";x.font=`900 60px ${F}`;x.textAlign="right";x.fillText(won(r.net-adj),W-P-56,y+98);x.textAlign="left";
+ x.fillStyle="#425265";x.textAlign="center";x.font=`600 24px ${F}`;x.fillText("퍼스트바리스타제과제빵학원 울산점 · 대표 __UL_CEO__",W/2,H-70);x.textAlign="left";return cv}
 async function send(p,b){const r=calc(p,num(p.total)),want=num(p.want),adj=want?r.net-want:0;b.disabled=true;
  try{await document.fonts.ready}catch(_){}
  const cv=slip(p,r,adj),blob=await new Promise(res=>cv.toBlob(res,"image/png")),fn=`${p.name}_${ymNow()}_명세서.png`;

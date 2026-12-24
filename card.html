@@ -6,35 +6,38 @@
 <script src="demo.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a1810">
+<meta name="theme-color" content="#10264a">
 <title>체험 확정 카드</title>
 <link rel="icon" href="icon-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f6efe6;font-family:'Noto Sans KR',sans-serif;color:#2a1810}
+body{margin:0;background:#ecf1f6;font-family:'Pretendard Variable',sans-serif;color:#10264a}
 .wrap{max-width:480px;margin:0 auto;padding:16px 16px 40px}
 h1{font-size:20px;margin:4px 0 12px}
-.f{background:#fff;border-radius:16px;padding:14px;box-shadow:0 2px 8px rgba(42,24,16,.06)}
+.f{background:#fff;border-radius:6px;padding:14px;box-shadow:0 2px 8px rgba(16,38,74,.06)}
 label{display:block;font-size:12.5px;font-weight:700;margin:10px 0 5px}
 label:first-child{margin-top:0}
-input,select{width:100%;padding:11px;border-radius:10px;border:1.5px solid #e6d8c6;font-family:inherit;font-size:15px;background:#fffdf9}
+input,select{width:100%;padding:11px;border-radius:6px;border:1.5px solid #cfdbe9;font-family:inherit;font-size:15px;background:#fdfdfe}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
-.chips button{padding:8px 12px;border-radius:18px;border:1.5px solid #e6d8c6;background:#fff;font-family:inherit;font-size:13.5px;color:#2a1810}
-.chips button.on{background:#f9c53a;border-color:#f9c53a;font-weight:900}
-canvas{width:100%;height:auto;border-radius:14px;margin:14px 0;box-shadow:0 4px 16px rgba(42,24,16,.12);background:#fff}
-.btn{display:block;width:100%;text-align:center;padding:14px;border-radius:14px;border:0;font-family:inherit;font-weight:900;font-size:16px;background:#f9c53a;color:#2a1810;text-decoration:none;cursor:pointer}
-.btn.g{background:#fff;border:1.5px solid #e6d8c6;margin-top:8px}
+.chips button{padding:8px 12px;border-radius:6px;border:1.5px solid #cfdbe9;background:#fff;font-family:inherit;font-size:13.5px;color:#10264a}
+.chips button.on{background:#cfe0e8;border-color:#cfe0e8;font-weight:900}
+canvas{width:100%;height:auto;border-radius:6px;margin:14px 0;box-shadow:0 4px 16px rgba(16,38,74,.12);background:#fff}
+.btn{display:block;width:100%;text-align:center;padding:14px;border-radius:6px;border:0;font-family:inherit;font-weight:900;font-size:16px;background:#cfe0e8;color:#10264a;text-decoration:none;cursor:pointer}
+.btn.g{background:#fff;border:1.5px solid #cfdbe9;margin-top:8px}
 .tq{margin:0 0 12px}.tq h2{font-size:15px;margin:0 0 8px}
-.tq .it{display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:6px;border:1.5px solid #e6d8c6;cursor:pointer}
-.tq .it.on{border-color:#f9c53a;background:#fffbe9}.tq .it b{font-size:15px}.tq .it small{display:block;color:#7a6555;font-size:12px;margin-top:2px}
-.tq .it a{font-size:20px;text-decoration:none}.tq .em{font-size:13px;color:#7a6555;background:#fff;border-radius:12px;padding:12px;margin:0}
-#done{display:none;background:#2a1810;color:#fff;border:0}
+.tq .it{display:flex;align-items:center;gap:10px;background:#fff;border-radius:6px;padding:10px 12px;margin-bottom:6px;border:1.5px solid #cfdbe9;cursor:pointer}
+.tq .it.on{border-color:#cfe0e8;background:#f9fbfc}.tq .it b{font-size:15px}.tq .it small{display:block;color:#425265;font-size:12px;margin-top:2px}
+.tq .it a{font-size:20px;text-decoration:none}.tq .em{font-size:13px;color:#425265;background:#fff;border-radius:6px;padding:12px;margin:0}
+#done{display:none;background:#10264a;color:#fff;border:0}
 .step{margin:18px 0 8px;font-weight:900;font-size:14px}
-textarea{width:100%;padding:11px;border-radius:12px;border:1.5px solid #e6d8c6;font-family:inherit;font-size:13.5px;line-height:1.55;background:#fff;margin-bottom:8px;resize:vertical}
-#msg{text-align:center;font-size:13px;color:#7a6555;margin:10px 0 0;min-height:18px}
-.rs{margin-top:16px;background:#fff;border:1.5px solid #e6d8c6;border-radius:14px;padding:12px 14px}.rs summary{font-weight:900;font-size:15px;cursor:pointer;list-style:none}.rs summary::-webkit-details-marker{display:none}.rs summary b:after{content:"  ›";color:#b9a58f}.rs[open] summary b:after{content:"  ⌄"}.rs summary small{display:block;font-weight:500;font-size:12.5px;color:#7a6555;margin-top:2px}.rs textarea{margin-top:10px}
+textarea{width:100%;padding:11px;border-radius:6px;border:1.5px solid #cfdbe9;font-family:inherit;font-size:13.5px;line-height:1.55;background:#fff;margin-bottom:8px;resize:vertical}
+#msg{text-align:center;font-size:13px;color:#425265;margin:10px 0 0;min-height:18px}
+.rs{margin-top:16px;background:#fff;border:1.5px solid #cfdbe9;border-radius:6px;padding:12px 14px}.rs summary{font-weight:900;font-size:15px;cursor:pointer;list-style:none}.rs summary::-webkit-details-marker{display:none}.rs summary b:after{content:"  ›";color:#425265}.rs[open] summary b:after{content:"  ⌄"}.rs summary small{display:block;font-weight:500;font-size:12.5px;color:#425265;margin-top:2px}.rs textarea{margin-top:10px}
+</style>
+<style id="navy">
+body{letter-spacing:-.015em}
 </style>
 </head>
 <body>
@@ -49,17 +52,17 @@ textarea{width:100%;padding:11px;border-radius:12px;border:1.5px solid #e6d8c6;f
 </div>
 <canvas id="cv" width="1080" height="1450"></canvas>
 <p class="step">① 카드 이미지 보내기</p>
-<button class="btn" id="share">📤 카드 보내기 (카톡·문자)</button>
-<button class="btn g" id="done">✅ 발송 완료로 표시</button>
-<a class="btn g" id="save" download="체험확정카드.png">⬇️ 이미지 저장</a>
+<button class="btn" id="share">카드 보내기 (카톡·문자)</button>
+<button class="btn g" id="done">발송 완료로 표시</button>
+<a class="btn g" id="save" download="체험확정카드.png">이미지 저장</a>
 <p class="step">② 확정 문자 보내기</p>
 <textarea id="sms" rows="12" readonly></textarea>
-<button class="btn" id="smsGo">💬 문자로 확정 안내 보내기</button>
-<button class="btn g" id="copy">📋 문구 복사 (카톡에 붙여넣기)</button>
-<details class="rs"><summary><b>📅 일정 재안내 문자</b><small>신청한 일정에 체험이 없을 때 · 눌러서 열기</small></summary>
+<button class="btn" id="smsGo">문자로 확정 안내 보내기</button>
+<button class="btn g" id="copy">문구 복사 (카톡에 붙여넣기)</button>
+<details class="rs"><summary><b>일정 재안내 문자</b><small>신청한 일정에 체험이 없을 때 · 눌러서 열기</small></summary>
 <textarea id="sms2" rows="14" readonly></textarea>
-<button class="btn" id="sms2Go">💬 문자로 일정 재안내 보내기</button>
-<button class="btn g" id="copy2">📋 문구 복사 (카톡에 붙여넣기)</button>
+<button class="btn" id="sms2Go">문자로 일정 재안내 보내기</button>
+<button class="btn g" id="copy2">문구 복사 (카톡에 붙여넣기)</button>
 </details>
 <p id="msg"></p>
 </div>
@@ -77,35 +80,35 @@ const sv=q.get('s');if(sv)document.querySelectorAll('#sub button').forEach(b=>b.
 document.getElementById('sub').addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;document.querySelectorAll('#sub button').forEach(b=>b.classList.toggle('on',b===e.target));draw()});
 ['n','d','t'].forEach(id=>$(id).addEventListener('input',draw));
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
-const F=(w,s)=>w+' '+s+'px "Noto Sans KR", sans-serif';
+const F=(w,s)=>w+' '+s+'px "Pretendard Variable", sans-serif';
 function draw(){const c=$('cv').getContext('2d');if(!P.icon)return;
  const name=$('n').value.trim()||'고객',sub=document.querySelector('#sub .on').dataset.v,iso=$('d').value,time=$('t').value;
  let date='날짜 미정';if(iso){const d=new Date(iso+'T00:00:00');date=(d.getMonth()+1)+'월 '+d.getDate()+'일 ('+'일월화수목금토'[d.getDay()]+')'}
- c.fillStyle='#f6efe6';c.fillRect(0,0,1080,1450);
+ c.fillStyle='#ecf1f6';c.fillRect(0,0,1080,1450);
  // 상단 사진
  c.save();c.beginPath();c.rect(0,0,1080,430);c.clip();if(sub==='바리스타'&&P.hc&&P.hc.width){const hh=1080*P.hc.height/P.hc.width;c.drawImage(P.hc,0,(430-hh)/2+40,1080,hh)}else{const hero=sub==='제빵'?P.hp:P.hb;c.drawImage(hero,0,(430-806)/2+60,1080,806)}
- const g=c.createLinearGradient(0,0,0,430);g.addColorStop(0,'rgba(42,24,16,.25)');g.addColorStop(1,'rgba(42,24,16,.9)');c.fillStyle=g;c.fillRect(0,0,1080,430);c.restore();
+ const g=c.createLinearGradient(0,0,0,430);g.addColorStop(0,'rgba(16,38,74,.25)');g.addColorStop(1,'rgba(16,38,74,.9)');c.fillStyle=g;c.fillRect(0,0,1080,430);c.restore();
  c.save();rr(c,60,50,76,76,18);c.clip();c.drawImage(P.icon,60,50,76,76);c.restore();
  c.fillStyle='#fff';c.font=F(700,32);c.textBaseline='alphabetic';c.fillText('퍼스트바리스타제과제빵학원',154,84);
- c.fillStyle='#f3d39a';c.font=F(500,24);c.fillText('울산점',154,120);
- c.font=F(900,28);const tag='무료 체험 예약 확정',tw=c.measureText(tag).width+44;c.fillStyle='#f9c53a';rr(c,60,196,tw,54,27);c.fill();c.fillStyle='#2a1810';c.fillText(tag,82,233);
+ c.fillStyle='#cbd9e8';c.font=F(500,24);c.fillText('울산점',154,120);
+ c.font=F(900,28);const tag='무료 체험 예약 확정',tw=c.measureText(tag).width+44;c.fillStyle='#cfe0e8';rr(c,60,196,tw,54,27);c.fill();c.fillStyle='#10264a';c.fillText(tag,82,233);
  c.fillStyle='#fff';c.font=F(900,76);c.fillText(sub+' 체험',60,355);
  // 카드
- c.save();c.shadowColor='rgba(42,24,16,.12)';c.shadowBlur=30;c.shadowOffsetY=8;c.fillStyle='#fff';rr(c,50,400,980,524,36);c.fill();c.restore();
- c.font=F(700,40);c.fillStyle='#c45a2a';c.fillText(name,106,495);const nw=c.measureText(name).width;c.fillStyle='#2a1810';c.fillText('님, 예약이 확정됐어요',106+nw,495);
+ c.save();c.shadowColor='rgba(16,38,74,.12)';c.shadowBlur=30;c.shadowOffsetY=8;c.fillStyle='#fff';rr(c,50,400,980,524,36);c.fill();c.restore();
+ c.font=F(700,40);c.fillStyle='#2f608f';c.fillText(name,106,495);const nw=c.measureText(name).width;c.fillStyle='#10264a';c.fillText('님, 예약이 확정됐어요',106+nw,495);
  const rows=[['날짜',date],['시간',time],['장소',"__UL_ADDR__",'']];let y=538;
- rows.forEach((r,i)=>{c.fillStyle='#f0e6da';c.fillRect(106,y,868,2);c.fillStyle='#9a8574';c.font=F(500,30);c.fillText(r[0],106,y+62);c.fillStyle='#2a1810';c.font=F(900,36);c.fillText(r[1],286,y+70);if(r[2])c.fillText(r[2],286,y+124);y+=i<2?104:0});
+ rows.forEach((r,i)=>{c.fillStyle='#e0e8f1';c.fillRect(106,y,868,2);c.fillStyle='#425265';c.font=F(500,30);c.fillText(r[0],106,y+62);c.fillStyle='#10264a';c.font=F(900,36);c.fillText(r[1],286,y+70);if(r[2])c.fillText(r[2],286,y+124);y+=i<2?104:0});
  // 당일 등록 혜택
- {const by=956,bh=200;c.save();c.shadowColor='rgba(196,90,42,.35)';c.shadowBlur=28;c.shadowOffsetY=10;const bg=c.createLinearGradient(50,by,1030,by+bh);bg.addColorStop(0,'#d9622c');bg.addColorStop(1,'#8f3214');c.fillStyle=bg;rr(c,50,by,980,bh,32);c.fill();c.restore();
+ {const by=956,bh=200;c.save();c.shadowColor='rgba(47,96,143,.35)';c.shadowBlur=28;c.shadowOffsetY=10;const bg=c.createLinearGradient(50,by,1030,by+bh);bg.addColorStop(0,'#5b89bc');bg.addColorStop(1,'#315379');c.fillStyle=bg;rr(c,50,by,980,bh,32);c.fill();c.restore();
   c.save();rr(c,50,by,980,bh,32);c.clip();c.globalAlpha=.12;c.fillStyle='#fff';c.beginPath();c.arc(990,by+20,130,0,Math.PI*2);c.fill();c.restore();
-  c.font=F(900,26);const pt='★ 체험 당일 한정 혜택',pw2=c.measureText(pt).width+40;c.fillStyle='#f9c53a';rr(c,90,by+28,pw2,46,23);c.fill();c.fillStyle='#2a1810';c.fillText(pt,110,by+60);
-  c.font=F(900,54);let x=90;[['당일 등록하면 수강료 ','#fff'],['최대 50%','#f9c53a'],[' 할인','#fff']].forEach(([t,col])=>{c.fillStyle=col;c.fillText(t,x,by+134);x+=c.measureText(t).width});
+  c.font=F(900,26);const pt='★ 체험 당일 한정 혜택',pw2=c.measureText(pt).width+40;c.fillStyle='#cfe0e8';rr(c,90,by+28,pw2,46,23);c.fill();c.fillStyle='#10264a';c.fillText(pt,110,by+60);
+  c.font=F(900,54);let x=90;[['당일 등록하면 수강료 ','#fff'],['최대 50%','#cfe0e8'],[' 할인','#fff']].forEach(([t,col])=>{c.fillStyle=col;c.fillText(t,x,by+134);x+=c.measureText(t).width});
   c.fillStyle='rgba(255,255,255,.88)';c.font=F(500,27);c.fillText('체험 끝나고 그 자리에서 등록하실 때만 드리는 혜택이에요',90,by+178)}
  // 안내
- c.fillStyle='#6e5a4b';c.font=F(400,27);['· 재료와 도구는 모두 준비돼 있어요. 편한 복장으로 오세요.','· 일정 변경이 필요하면 미리 연락 주세요.','· 무료 체험은 1인 1회만 가능해요.'].forEach((s,i)=>c.fillText(s,50,1206+i*43));
+ c.fillStyle='#425265';c.font=F(400,27);['· 재료와 도구는 모두 준비돼 있어요. 편한 복장으로 오세요.','· 일정 변경이 필요하면 미리 연락 주세요.','· 무료 체험은 1인 1회만 가능해요.'].forEach((s,i)=>c.fillText(s,50,1206+i*43));
  // 하단
- c.fillStyle='#2a1810';c.fillRect(0,1330,1080,120);c.fillStyle='#fff';c.font=F(400,28);c.fillText('퍼스트바리스타제과제빵학원 울산점',60,1400);
- c.font=F(700,30);c.fillStyle='#f9c53a';const ph='__UL_TEL__',pw=c.measureText(ph).width;c.fillText(ph,1020-pw,1400);c.font=F(400,28);c.fillText('📞',1020-pw-44,1400);
+ c.fillStyle='#10264a';c.fillRect(0,1330,1080,120);c.fillStyle='#fff';c.font=F(400,28);c.fillText('퍼스트바리스타제과제빵학원 울산점',60,1400);
+ c.font=F(700,30);c.fillStyle='#cfe0e8';const ph='__UL_TEL__',pw=c.measureText(ph).width;c.fillText(ph,1020-pw,1400);c.font=F(400,28);c.fillText('📞',1020-pw-44,1400);
  $('save').href=$('cv').toDataURL('image/png');mkSms();
 }
 const isIOS=/iP(hone|ad|od)/.test(navigator.userAgent);
@@ -141,7 +144,7 @@ async function loadTQ(){if(!TK){drawTQ();return}
 $('done').onclick=async()=>{const m=$('msg'),it=TQ.find(x=>x.r===CUR);if(!it||!TK)return;m.textContent='처리 중이에요...';
  try{const j=await post({a:'td',k:TK,r:it.r,n:it.n});if(j.ok){TQ=TQ.filter(x=>x!==it);CUR=0;$('done').style.display='none';drawTQ();m.textContent='발송 완료로 표시했어요.';if(TQ.length)setTimeout(()=>{pick(TQ[0],false);$('tq').scrollIntoView({behavior:'smooth'})},700)}
  else m.textContent='처리하지 못했어요. 목록을 새로 열어 다시 해 주세요.'}catch(_){m.textContent='인터넷 연결을 확인해 주세요.'}};
-(async()=>{try{await Promise.all([document.fonts.load(F(900,40)),document.fonts.load(F(700,40)),document.fonts.load(F(500,30)),document.fonts.load(F(400,27))])}catch(_){}
+(async()=>{try{await Promise.all([document.fonts.load(F(900,40),document.body.textContent),document.fonts.load(F(700,40)),document.fonts.load(F(500,30)),document.fonts.load(F(400,27))])}catch(_){}
  const [icon,hb,hp,hc]=await Promise.all([L(IMG.icon),L(IMG.hb),L(IMG.hp),L(IMG.hc)]);P={icon,hb,hp,hc};draw();loadTQ()})();
 </script>
 </body>

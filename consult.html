@@ -6,64 +6,67 @@
 <script src="demo.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a1810">
+<meta name="theme-color" content="#10264a">
 <title>상담 관리</title>
 <link rel="icon" href="icon-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f6efe6;font-family:'Noto Sans KR',sans-serif;color:#2a1810}
+body{margin:0;background:#ecf1f6;font-family:'Pretendard Variable',sans-serif;color:#10264a}
 .wrap{max-width:560px;margin:0 auto;padding:16px 16px 60px}
 h1{font-size:20px;margin:4px 0 4px}
-.sub{font-size:13px;color:#7a6555;margin:0 0 12px;line-height:1.55}
-.back{display:inline-block;margin-bottom:10px;color:#7a6555;text-decoration:none;font-size:14px}
+.sub{font-size:13px;color:#425265;margin:0 0 12px;line-height:1.55}
+.back{display:inline-block;margin-bottom:10px;color:#425265;text-decoration:none;font-size:14px}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
-.tabs button{border:1.5px solid #e6d8c6;background:#fff;border-radius:99px;padding:7px 13px;font:inherit;font-size:13px;font-weight:700;color:#5a4636;cursor:pointer}
-.tabs button.on{background:#2a1810;color:#fff;border-color:#2a1810}
+.tabs button{border:1.5px solid #cfdbe9;background:#fff;border-radius:99px;padding:7px 13px;font:inherit;font-size:13px;font-weight:700;color:#3c4b5c;cursor:pointer}
+.tabs button.on{background:#10264a;color:#fff;border-color:#10264a}
 .srch{display:flex;gap:6px;margin-bottom:10px}
-.srch input{flex:1;border:1.5px solid #e6d8c6;border-radius:12px;padding:10px 12px;font:inherit;font-size:15px;background:#fff}
-.btn{border:0;border-radius:12px;padding:10px 14px;font:inherit;font-weight:900;font-size:14px;cursor:pointer;background:#2a1810;color:#fff}
-.btn.y{background:#f9c53a;color:#2a1810}.btn.g{background:#fff;color:#2a1810;border:1.5px solid #e6d8c6}
-.it{background:#fff;border-radius:16px;padding:13px 14px;margin-bottom:10px;border:1.5px solid #e6d8c6}
+.srch input{flex:1;border:1.5px solid #cfdbe9;border-radius:6px;padding:10px 12px;font:inherit;font-size:15px;background:#fff}
+.btn{border:0;border-radius:6px;padding:10px 14px;font:inherit;font-weight:900;font-size:14px;cursor:pointer;background:#10264a;color:#fff}
+.btn.y{background:#cfe0e8;color:#10264a}.btn.g{background:#fff;color:#10264a;border:1.5px solid #cfdbe9}
+.it{background:#fff;border-radius:6px;padding:13px 14px;margin-bottom:10px;border:1.5px solid #cfdbe9}
 .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .hd b{font-size:17px}
-.meta{font-size:13px;color:#7a6555;margin-top:3px;line-height:1.55}
-.pill{font-size:12px;font-weight:900;padding:3px 9px;border-radius:99px;background:#eee3d6;color:#5a4636;white-space:nowrap}
-.p-wait{background:#e7c46a;color:#4a3300}.p-plan{background:#3d5fb8;color:#fff}.p-done{background:#256b3a;color:#fff}.p-no{background:#ddd;color:#666}
-.memo{font-size:13px;background:#f8f2ea;border-radius:10px;padding:8px 10px;margin-top:8px;line-height:1.55;white-space:pre-wrap;word-break:break-all}
-.memo small{color:#7a6555}
+.meta{font-size:13px;color:#425265;margin-top:3px;line-height:1.55}
+.pill{font-size:12px;font-weight:900;padding:3px 9px;border-radius:99px;background:#dde6f0;color:#3c4b5c;white-space:nowrap}
+.p-wait{background:#b7cadf;color:#1a385b}.p-plan{background:#3d5fb8;color:#fff}.p-done{background:#256b3a;color:#fff}.p-no{background:#ddd;color:#666}
+.memo{font-size:13px;background:#eff3f8;border-radius:6px;padding:8px 10px;margin-top:8px;line-height:1.55;white-space:pre-wrap;word-break:break-all}
+.memo small{color:#425265}
 .acts{display:flex;gap:6px;margin-top:10px}
-.acts a,.acts button{flex:1;text-align:center;text-decoration:none;border-radius:10px;padding:9px 0;font-size:13px;font-weight:900;border:1.5px solid #e6d8c6;background:#fff;color:#2a1810;font-family:inherit;cursor:pointer}
-.acts .e{background:#2a1810;color:#fff;border-color:#2a1810}
-form.ed{margin-top:10px;border-top:1px dashed #e6d8c6;padding-top:10px;display:none}
+.acts a,.acts button{flex:1;text-align:center;text-decoration:none;border-radius:6px;padding:9px 0;font-size:13px;font-weight:900;border:1.5px solid #cfdbe9;background:#fff;color:#10264a;font-family:inherit;cursor:pointer}
+.acts .e{background:#10264a;color:#fff;border-color:#10264a}
+form.ed{margin-top:10px;border-top:1px dashed #cfdbe9;padding-top:10px;display:none}
 form.ed.on{display:block}
 label{display:block;font-size:13px;font-weight:700;margin:8px 0 4px}
-select,input[type=date],input[type=text],input[type=tel],textarea{width:100%;border:1.5px solid #e6d8c6;border-radius:10px;padding:9px 10px;font:inherit;font-size:15px;background:#fff}
+select,input[type=date],input[type=text],input[type=tel],textarea{width:100%;border:1.5px solid #cfdbe9;border-radius:6px;padding:9px 10px;font:inherit;font-size:15px;background:#fff}
 textarea{min-height:70px;resize:vertical}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .chips{display:flex;gap:5px;flex-wrap:wrap}
-.chips button{border:1.5px solid #e6d8c6;background:#fff;border-radius:99px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
-.chips button.on{background:#f9c53a;border-color:#f9c53a;font-weight:900}
-#msg{font-size:14px;color:#7a6555;margin:10px 0}
-.note{font-size:12px;color:#7a6555;background:#fff8e1;border-radius:10px;padding:8px 10px;margin:0 0 10px;line-height:1.6}
-.newbox{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;border:2px solid #f9c53a;display:none}
+.chips button{border:1.5px solid #cfdbe9;background:#fff;border-radius:99px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+.chips button.on{background:#cfe0e8;border-color:#cfe0e8;font-weight:900}
+#msg{font-size:14px;color:#425265;margin:10px 0}
+.note{font-size:12px;color:#425265;background:#f6f8fb;border-radius:6px;padding:8px 10px;margin:0 0 10px;line-height:1.6}
+.newbox{background:#fff;border-radius:6px;padding:14px;margin-bottom:12px;border:2px solid #cfe0e8;display:none}
 .newbox.on{display:block}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2a1810;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;display:none;z-index:9}
-.sh{position:fixed;inset:0;background:rgba(42,24,16,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50}.sh>div{background:#fff;border-radius:22px 22px 0 0;padding:20px 18px 26px;width:100%;max-width:560px}.sh h3{margin:0 0 4px;font-size:19px}.sh p{margin:0 0 12px;font-size:14px;color:#7a6555}.sh .o{display:block;width:100%;text-align:left;border:1.5px solid #e6d8c6;background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:8px;font:inherit;font-size:15.5px;font-weight:800;color:#2a1810;cursor:pointer}.sh .o small{display:block;font-size:12.5px;font-weight:500;color:#7a6555;margin-top:2px}.sh .o.c{border-color:#d7d3cc;background:#f6f4f0}.sh .x{width:100%;border:0;background:none;color:#7a6555;font:inherit;font-size:14px;padding:8px;cursor:pointer}.sh .dt{display:none;gap:8px;margin:-2px 0 10px}.sh .dt.on{display:flex}.sh .dt input,.sh .dt select{flex:1;border:1.5px solid #e6d8c6;border-radius:12px;padding:10px;font:inherit;font-size:15px}.sh .dt button{border:0;background:#2a1810;color:#fff;border-radius:12px;padding:0 16px;font:inherit;font-weight:800}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#10264a;color:#fff;padding:10px 16px;border-radius:6px;font-size:14px;display:none;z-index:9}
+.sh{position:fixed;inset:0;background:rgba(16,38,74,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50}.sh>div{background:#fff;border-radius:14px 14px 0 0;padding:20px 18px 26px;width:100%;max-width:560px}.sh h3{margin:0 0 4px;font-size:19px}.sh p{margin:0 0 12px;font-size:14px;color:#425265}.sh .o{display:block;width:100%;text-align:left;border:1.5px solid #cfdbe9;background:#fff;border-radius:6px;padding:12px 14px;margin-bottom:8px;font:inherit;font-size:15.5px;font-weight:800;color:#10264a;cursor:pointer}.sh .o small{display:block;font-size:12.5px;font-weight:500;color:#425265;margin-top:2px}.sh .o.c{border-color:#c7d5e6;background:#f1f5f9}.sh .x{width:100%;border:0;background:none;color:#425265;font:inherit;font-size:14px;padding:8px;cursor:pointer}.sh .dt{display:none;gap:8px;margin:-2px 0 10px}.sh .dt.on{display:flex}.sh .dt input,.sh .dt select{flex:1;border:1.5px solid #cfdbe9;border-radius:6px;padding:10px;font:inherit;font-size:15px}.sh .dt button{border:0;background:#10264a;color:#fff;border-radius:6px;padding:0 16px;font:inherit;font-weight:800}
+</style>
+<style id="navy">
+body{letter-spacing:-.015em}
 </style>
 </head>
 <body>
 <div class="wrap">
 <a class="back" href="./#student">‹ 학원 앱으로</a>
-<h1>📋 상담 관리</h1>
+<h1>상담 관리</h1>
 <p class="sub">문의마다 진행상태·상담 날짜·메모를 여기서 기록해요. 저장하면 재연락 문자 대상과 상담예정 목록에도 바로 반영돼요.</p>
 <p class="note">본사 전산(FMS)이 열려 있는 동안은 FMS에도 똑같이 적어 주세요. FMS가 멈추면 이 화면의 기록이 원본이 돼요.</p>
 <div class="tabs" id="tabs">
 <button data-f="todo" class="on">처리할 문의</button>
 <button data-f="soon">오늘·내일 상담 및 등록</button>
-<button data-f="chk">⚠️ 꼭 확인</button>
+<button data-f="chk">꼭 확인</button>
 <button data-f="all">전체 최근</button>
-<button data-new="1" style="margin-left:auto;background:#f9c53a;border-color:#f9c53a;color:#2a1810">＋ 새 문의</button>
+<button data-new="1" style="margin-left:auto;background:#cfe0e8;border-color:#cfe0e8;color:#10264a">＋ 새 문의</button>
 </div>
 <div class="srch"><input id="q" placeholder="이름 또는 전화번호 뒤 4자리" inputmode="search"><button class="btn g" id="qb">찾기</button></div>
 
@@ -76,7 +79,7 @@ textarea{min-height:70px;resize:vertical}
 <div class="row2"><div><label>진행상태</label><select name="st"></select></div><div><label>상담 날짜</label><input type="date" name="d"></div></div>
 <label>상담 시간</label><select name="t"></select>
 <label>메모</label><textarea name="memo"></textarea>
-<label style="display:flex;gap:10px;align-items:flex-start;background:#fff4dc;border:1.5px solid #f3b43c;border-radius:10px;padding:10px;margin-top:10px;font-weight:400;cursor:pointer"><input type="checkbox" name="priv" style="width:20px;height:20px;flex:none;margin:1px 0 0"><span><b>📌 관리자 체크만 (시트에 올리지 않음)</b><br><small style="color:#5a3d00">기존 수강생 통화처럼 나만 챙길 일정이에요. 상담문의DB·재연락·상담예정에 안 들어가고 자동 문자도 나가지 않아요.</small></span></label>
+<label style="display:flex;gap:10px;align-items:flex-start;background:#f2f5f9;border:1.5px solid #cfe0e8;border-radius:6px;padding:10px;margin-top:10px;font-weight:400;cursor:pointer"><input type="checkbox" name="priv" style="width:20px;height:20px;flex:none;margin:1px 0 0"><span><b>관리자 체크만 (시트에 올리지 않음)</b><br><small style="color:#20446d">기존 수강생 통화처럼 나만 챙길 일정이에요. 상담문의DB·재연락·상담예정에 안 들어가고 자동 문자도 나가지 않아요.</small></span></label>
 <div class="acts"><button type="button" data-cancel="1">취소</button><button type="submit" class="e">등록</button></div>
 </form>
 
@@ -108,11 +111,11 @@ function smsHref(it){const tel=String(it.tel||"").replace(/[^\d]/g,"");if(F!=="s
 async function saveSt(it,o){const q=Object.assign({a:"css",id:it.id,d:"",t:"",memo:""},o);if(it.noRec)Object.assign(q,{a:"csn",priv:0,n:it.n,tel:it.tel,subj:"무료 체험",src:"무료 체험"});return post(q)}
 function endSheet(i){const it=L[i];if(!it)return;const d=document.createElement("div");d.className="sh";
  d.innerHTML=`<div><h3>${esc(it.n)} 님 정리하기</h3><p>어떻게 정리할지 골라 주세요.</p>
- <button class="o" data-k="done">✅ 등록완료<small>등록이 끝났어요 — 지금처럼 등록완료로 기록</small></button>
- <button class="o" data-k="plan">💳 등록예정<small>날짜를 고르면 그날 '오늘·내일 상담 및 등록'에 다시 나와요</small></button>
+ <button class="o" data-k="done">등록완료<small>등록이 끝났어요 — 지금처럼 등록완료로 기록</small></button>
+ <button class="o" data-k="plan">등록예정<small>날짜를 고르면 그날 '오늘·내일 상담 및 등록'에 다시 나와요</small></button>
  <div class="dt"><input type="date" value="${esc(String(it.d||"").slice(0,10))}"><select>${opt(TM,"")}</select><button data-k="planok">저장</button></div>
- <button class="o" data-k="re">🔁 재연락<small>재연락 문자 발송 대상으로 돌려요</small></button>
- <button class="o c" data-k="end">⛔ 취소<small>지금처럼 회색으로 종료 · 재연락 문자도 멈춰요</small></button>
+ <button class="o" data-k="re">재연락<small>재연락 문자 발송 대상으로 돌려요</small></button>
+ <button class="o c" data-k="end">취소<small>지금처럼 회색으로 종료 · 재연락 문자도 멈춰요</small></button>
  <button class="x" data-k="x">닫기</button></div>`;
  document.body.appendChild(d);
  d.onclick=async e=>{if(e.target===d){d.remove();return}const b=e.target.closest("[data-k]");if(!b)return;const k=b.dataset.k;
@@ -149,7 +152,7 @@ function smBody(k,it){const sj=it.subj?String(it.subj).split(/[,\n]/)[0].trim().
  miss:hi+when+" "+kind+(isT?" 수업":"")+" 시간에\n뵙지 못해 혹시나 하는 마음에 연락드려요.\n갑자기 일이 생기셨다면 괜찮습니다.\n\n편하신 날짜와 시간을 답장으로 알려 주시거나\n아래 링크에서 바로 다시 예약해 주세요.\n\n▶ 방문 상담 예약\n__UL_VISIT__"+end,
  reg:hi+sj+" 등록해 주셔서 감사합니다.\n첫 수업에서 반갑게 뵙겠습니다.\n\n학원 앱에서 휴대폰 번호를 넣으시면\n내 수업 일정·자리 확인, 결석 알리기,\n휴학 신청까지 모두 하실 수 있어요.\n\n▶ 내 수업 확인하기\nhttps://__UL_DOMAIN__/#student\n\n☎ __UL_TEL__",
  cancel:hi+when+"\n"+kind+" 일정이 취소되었어요.\n\n다시 날짜를 잡고 싶으시면\n이 문자로 편하게 답장 주세요."+end}[k]}
-(function(){const st=document.createElement("style");st.textContent='#gjSms{position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.45);display:flex;align-items:flex-end}#gjSms>div{background:#fff;width:100%;max-width:560px;margin:0 auto;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto;color:#2a1d14}#gjSms h4{margin:0 0 2px;font-size:17px}#gjSms .sb{font-size:12.5px;color:#8a7768;margin:0 0 10px}#gjSms .au{background:#fff6dc;border-radius:12px;padding:9px 12px;font-size:12.5px;color:#7a5a10;margin-bottom:10px}#gjSms .au b{color:#2a1810}#gjSms .ch{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}#gjSms .ch button{border:1.5px solid #e6dacb;background:#faf6f1;border-radius:20px;padding:8px 11px;font:inherit;font-weight:700;font-size:12.5px;color:#2a1d14;cursor:pointer}#gjSms .ch button.on{background:#2a1810;color:#fff;border-color:#2a1810}#gjSms textarea{width:100%;min-height:250px;border:1.5px solid #e6dacb;border-radius:14px;padding:12px;font:inherit;font-size:16px;line-height:1.6;background:#fdfbf8;color:#2a1d14;resize:vertical;box-sizing:border-box}#gjSms .ht{font-size:11.5px;color:#a08f80;margin:6px 2px 12px}#gjSms .go{display:flex;gap:6px}#gjSms .go button{flex:1;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:800;font-size:14.5px;background:#f3ebe1;color:#2a1d14;cursor:pointer}#gjSms .go button.p{background:#f9c53a;flex:2}';document.head.appendChild(st)})();
+(function(){const st=document.createElement("style");st.textContent='#gjSms{position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.45);display:flex;align-items:flex-end}#gjSms>div{background:#fff;width:100%;max-width:560px;margin:0 auto;border-radius:14px 14px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto;color:#10264a}#gjSms h4{margin:0 0 2px;font-size:17px}#gjSms .sb{font-size:12.5px;color:#425265;margin:0 0 10px}#gjSms .au{background:#f4f7fa;border-radius:6px;padding:9px 12px;font-size:12.5px;color:#3a618e;margin-bottom:10px}#gjSms .au b{color:#10264a}#gjSms .ch{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}#gjSms .ch button{border:1.5px solid #d1ddea;background:#f4f7fa;border-radius:6px;padding:8px 11px;font:inherit;font-weight:700;font-size:12.5px;color:#10264a;cursor:pointer}#gjSms .ch button.on{background:#10264a;color:#fff;border-color:#10264a}#gjSms textarea{width:100%;min-height:250px;border:1.5px solid #d1ddea;border-radius:6px;padding:12px;font:inherit;font-size:16px;line-height:1.6;background:#fafbfd;color:#10264a;resize:vertical;box-sizing:border-box}#gjSms .ht{font-size:11.5px;color:#425265;margin:6px 2px 12px}#gjSms .go{display:flex;gap:6px}#gjSms .go button{flex:1;border:0;border-radius:6px;padding:14px;font:inherit;font-weight:800;font-size:14.5px;background:#e7edf4;color:#10264a;cursor:pointer}#gjSms .go button.p{background:#cfe0e8;flex:2}';document.head.appendChild(st)})();
 function smOpen(it){const old=document.getElementById("gjSms");if(old)old.remove();const tel=String(it.tel||"").replace(/[^\d]/g,"");let k=smPick(it);const s=document.createElement("div");s.id="gjSms";
  s.innerHTML='<div><h4></h4><p class="sb"></p><div class="au">지금 상태 <b></b>에 맞는 문자를 골라 놨어요</div><div class="ch">'+SMK.map(x=>'<button type="button" data-gk="'+x[0]+'">'+x[1]+'</button>').join("")+'</div><textarea aria-label="문자 내용"></textarea><p class="ht">이름·과정·일정·학원 앱 주소가 자동으로 들어갔어요. 보내기 전에 고칠 수 있어요.</p><div class="go"><button type="button" data-gx="1">닫기</button><button type="button" class="p" data-gs="1">문자 앱으로 보내기</button></div></div>';
  s.querySelector("h4").textContent=it.n+"님께 문자";s.querySelector(".sb").textContent=[it.tel,it.subj&&String(it.subj).slice(0,30)].filter(Boolean).join(" · ");s.querySelector(".au b").textContent="'"+(it.ended?"종료":(it.trial&&it.st==="무료 체험"?"무료 체험":it.st)||"문의")+"'";
@@ -163,13 +166,13 @@ function card(it,i){
  if(it.trial&&!it.trial.d)it.trial.d=it.d;
  const app=(it.app||[]).slice().reverse().map(h=>`<div>· ${esc(md(h.at))} ${esc(h.at.slice(11))} <b>${esc(h.st)}</b>${h.d?" ("+esc(md(h.d))+(h.t?" "+esc(h.t):"")+")":""} ${esc(h.memo)}</div>`).join("");
  const tel=String(it.tel||"");
- return `<div class="it" data-i="${i}"${it.trial?' style="border-color:#f3d48a;background:#fffaf0"':""}>
- <div class="hd"><div><b>${esc(it.n)}</b>${it.priv?` <span style="background:#faeeda;color:#633806;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:700">📌 시트 미반영</span>`:""} <span style="font-size:13px;color:#7a6555">${esc(tel)}</span>
- <div class="meta">${it.at?`접수 ${esc(md(it.at))} ${esc(String(it.at).slice(11))} · ${esc(it.src||it.acc||"")}`:""}${it.subj?"<br>관심: "+esc(String(it.subj).slice(0,60)):""}${it.st==="상담예정"&&it.d?"<br>📅 상담 "+esc(md(it.d))+(it.t?" "+esc(it.t):""):""}${it.st==="등록예정"&&it.d?"<br>💳 등록 예정 "+esc(md(it.d))+(it.t?" "+esc(it.t):""):""}${it.trial?`${it.at?"<br>":""}<span style="color:#5a3d00;font-weight:700">🧁 무료 체험 ${esc(md(it.trial.d))} ${esc(it.trial.time||it.t||"")}${it.trial.room?" · "+esc(it.trial.room):""}</span>${it.trial.memo?" · "+esc(String(it.trial.memo).slice(0,60)):""}`:""}${it.why?`<br><b style="color:#a32d2d">⚠️ ${esc(it.why)}</b>`:""}</div></div>
- ${it.ended?`<span class="pill" style="background:#f1efe8;color:#444441">⛔ 종료</span>`:it.trial&&it.st==="무료 체험"?`<span class="pill" style="background:#fff4dc;color:#5a3d00">🧁 무료 체험</span>`:`<span class="pill ${pc(it.st)}">${esc(it.st||"-")}</span>`}</div>${it.ended?`<div style="font-size:12px;color:#5f5e5a;margin-top:4px">${esc(it.ended)}</div>`:""}
+ return `<div class="it" data-i="${i}"${it.trial?' style="border-color:#cbd9e8;background:#f9fbfc"':""}>
+ <div class="hd"><div><b>${esc(it.n)}</b>${it.priv?` <span style="background:#ebf0f6;color:#20446d;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:700">시트 미반영</span>`:""} <span style="font-size:13px;color:#425265">${esc(tel)}</span>
+ <div class="meta">${it.at?`접수 ${esc(md(it.at))} ${esc(String(it.at).slice(11))} · ${esc(it.src||it.acc||"")}`:""}${it.subj?"<br>관심: "+esc(String(it.subj).slice(0,60)):""}${it.st==="상담예정"&&it.d?"<br>상담 "+esc(md(it.d))+(it.t?" "+esc(it.t):""):""}${it.st==="등록예정"&&it.d?"<br>등록 예정 "+esc(md(it.d))+(it.t?" "+esc(it.t):""):""}${it.trial?`${it.at?"<br>":""}<span style="color:#20446d;font-weight:700">무료 체험 ${esc(md(it.trial.d))} ${esc(it.trial.time||it.t||"")}${it.trial.room?" · "+esc(it.trial.room):""}</span>${it.trial.memo?" · "+esc(String(it.trial.memo).slice(0,60)):""}`:""}${it.why?`<br><b style="color:#a32d2d">${esc(it.why)}</b>`:""}</div></div>
+ ${it.ended?`<span class="pill" style="background:#eaf0f6;color:#444441">종료</span>`:it.trial&&it.st==="무료 체험"?`<span class="pill" style="background:#f2f5f9;color:#20446d">무료 체험</span>`:`<span class="pill ${pc(it.st)}">${esc(it.st||"-")}</span>`}</div>${it.ended?`<div style="font-size:12px;color:#5f5e5a;margin-top:4px">${esc(it.ended)}</div>`:""}
  ${it.memoF?`<div class="memo"><small>${it.fms?"FMS":"접수"} 메모 ${esc(md(it.memoAt))}</small><br>${esc(String(it.memoF).slice(0,300))}</div>`:""}
  ${app?`<div class="memo"><small>앱에 기록한 내용</small>${app}</div>`:""}
- <div class="acts"><a href="tel:${esc(tel)}">📞 전화</a><a href="${esc(smsHref(it))}" data-sm="${i}">💬 문자</a><button type="button" class="e" data-ed="${i}">기록하기</button>${it.ended?"":`<button type="button" data-end="${i}" style="background:#5f5e5a;border-color:#5f5e5a;color:#fff">⛔ 종료</button>`}</div>
+ <div class="acts"><a href="tel:${esc(tel)}">전화</a><a href="${esc(smsHref(it))}" data-sm="${i}">문자</a><button type="button" class="e" data-ed="${i}">기록하기</button>${it.ended?"":`<button type="button" data-end="${i}" style="background:#5f5e5a;border-color:#5f5e5a;color:#fff">종료</button>`}</div>
  <form class="ed" data-f="${i}">
  <div class="row2"><div><label>진행상태</label><select name="st">${opt(ST,ST.indexOf(it.st)>-1?it.st:"")}</select></div><div><label>상담 날짜</label><input type="date" name="d" value="${esc(it.d||"")}"></div></div>
  <label>상담 시간</label><select name="t">${opt(TM,String(it.t||"").slice(0,5))}</select>
@@ -177,7 +180,7 @@ function card(it,i){
  <div class="acts"><button type="button" data-x="${i}">닫기</button><button type="submit" class="e">저장</button></div>
  </form></div>`}
 const GRP=["","상담 날짜가 지났는데 결과 미입력","등록예정인데 날짜가 지났거나 없음","앱·폼 신청 아직 미처리","상담완료 후 등록 안 함 (3~14일)","📌 관리자 체크"];
-function draw(){let h="",g=-1;L.forEach((it,i)=>{if(F==="chk"&&it.grp!==g){g=it.grp;const n=L.filter(x=>x.grp===g).length;h+=`<div style="font-weight:800;color:#993c1d;margin:14px 2px 6px">${esc(GRP[g]||"")} · ${n}</div>`}h+=card(it,i)});$("list").innerHTML=h;
+function draw(){let h="",g=-1;L.forEach((it,i)=>{if(F==="chk"&&it.grp!==g){g=it.grp;const n=L.filter(x=>x.grp===g).length;h+=`<div style="font-weight:800;color:#375c86;margin:14px 2px 6px">${esc(GRP[g]||"")} · ${n}</div>`}h+=card(it,i)});$("list").innerHTML=h;
  $("msg").textContent=L.length?L.length+"건":(F==="todo"?"처리할 문의가 없어요 👍":F==="chk"?"지금 꼭 확인할 사람이 없어요 👍":"해당하는 문의가 없어요")}
 /* 빠른 표시 (2026-12-08): 탭별 마지막 목록을 휴대폰에 저장해 두고 먼저 보여준 뒤, 뒤에서 새 목록으로 바꿈 */
 const CK=f=>"gjcs_"+f;

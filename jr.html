@@ -5,19 +5,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a1810">
+<meta name="theme-color" content="#10264a">
 <title>지원 결과 알리기 · 퍼스트 울산</title>
 <link rel="icon" href="icon-192.png">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f6efe6;font-family:'Noto Sans KR',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#2a1810}
-.box{max-width:420px;margin:48px auto;padding:26px 22px;background:#fff;border-radius:20px;border:1.5px solid #e6d8c6;text-align:center}
+body{margin:0;background:#ecf1f6;font-family:'Pretendard Variable',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#10264a}
+.box{max-width:420px;margin:48px auto;padding:26px 22px;background:#fff;border-radius:6px;border:1.5px solid #cfdbe9;text-align:center}
 h1{font-size:20px;margin:0 0 10px;line-height:1.4}
-p{font-size:15px;color:#6b5e58;line-height:1.65;margin:0}
+p{font-size:15px;color:#425265;line-height:1.65;margin:0}
 .pill{display:inline-block;margin:6px 0 16px;padding:6px 14px;border-radius:99px;font-weight:900;font-size:16px;color:#fff}
-button{width:100%;border:0;border-radius:14px;padding:15px 0;font:inherit;font-size:16px;font-weight:900;color:#fff;cursor:pointer;margin-top:18px}
+button{width:100%;border:0;border-radius:6px;padding:15px 0;font:inherit;font-size:16px;font-weight:900;color:#fff;cursor:pointer;margin-top:18px}
 button:disabled{opacity:.6}
-.foot{margin-top:22px;font-size:13px;color:#8a6a55}
+.foot{margin-top:22px;font-size:13px;color:#425265}
+</style>
+<style id="navy">
+body{letter-spacing:-.015em}
 </style>
 </head>
 <body>
@@ -32,7 +35,7 @@ button:disabled{opacity:.6}
 <script>
 const API="__UL_API__";
 const q=new URLSearchParams(location.search),t=q.get("t")||"",r=q.get("r")||"";
-const L={interview:["면접 요청","#c45a2a"],hire:["채용","#2f6b4a"],reject:["이번엔 어려워요","#7a6a5f"]}[r];
+const L={interview:["면접 요청","#2f608f"],hire:["채용","#2f6b4a"],reject:["이번엔 어려워요","#425265"]}[r];
 const box=document.getElementById("box"),go=document.getElementById("go");
 const done=(h,s)=>{box.innerHTML=`<h1></h1><p></p><p class="foot">퍼스트바리스타제과제빵학원 울산점 · __UL_TEL__</p>`;box.querySelector("h1").textContent=h;box.querySelector("p").textContent=s};
 if(!L||!/^[0-9a-f]{32}$/.test(t))done("링크를 확인해 주세요","메일에 있는 버튼을 다시 눌러 주세요.");

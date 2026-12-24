@@ -2,51 +2,64 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#2a1810">
+<meta name="theme-color" content="#10264a">
 <title>퍼스트 합격노트 · 울산점</title>
 <script src="ulsan_info.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <style>
 :root{color-scheme:light}*{box-sizing:border-box;min-width:0}
-body{margin:0;background:#e9e1d6;font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;color:#1d130d;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:0;background:#dae3ee;font:16px/1.55 "Pretendard Variable",system-ui,sans-serif;color:#0f1d33;word-break:keep-all;overflow-wrap:anywhere}
 button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid #c45a2a;outline-offset:2px}
-.app{max-width:480px;margin:0 auto;min-height:100vh;background:#f6f1ea;padding-bottom:28px}
-.bar{position:sticky;top:0;z-index:5;background:#2a1810;color:#fff;display:flex;align-items:center;gap:4px;padding:6px 14px 6px 6px;min-height:54px}
+:focus-visible{outline:3px solid #2f608f;outline-offset:2px}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:#f3f6f8;padding-bottom:28px}
+.bar{position:sticky;top:0;z-index:5;background:#10264a;color:#fff;display:flex;align-items:center;gap:4px;padding:6px 14px 6px 6px;min-height:54px}
 .bar button{background:none;border:0;color:#fff;min-width:44px;min-height:44px;font-size:24px;line-height:1}
-.bar b{font-size:17px;font-weight:900}.bar .r{margin-left:auto;color:#f9c53a;font-size:14px;font-weight:700;min-width:0;padding:0 4px}
-.hero{height:210px;background:linear-gradient(180deg,rgba(42,24,16,.25),rgba(42,24,16,.94)),url(im-ipsi.webp) center/cover #2a1810;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:0 18px 18px}
-.hero h1{margin:0 0 4px;font-size:26px;line-height:1.3;font-weight:900}.hero i{font-style:normal;color:#f9c53a}.hero p{margin:0;font-size:15px}
-.card{background:#fff;border:1px solid #ebe2d6;border-radius:18px;margin:13px 14px;padding:16px}
+.bar b{font-size:17px;font-weight:900}.bar .r{margin-left:auto;color:#cfe0e8;font-size:14px;font-weight:700;min-width:0;padding:0 4px}
+.hero{height:210px;background:linear-gradient(180deg,rgba(16,38,74,.25),rgba(16,38,74,.94)),url(im-ipsi.webp) center/cover #10264a;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:0 18px 18px}
+.hero h1{margin:0 0 4px;font-size:26px;line-height:1.3;font-weight:900}.hero i{font-style:normal;color:#cfe0e8}.hero p{margin:0;font-size:15px}
+.card{background:#fff;border:1px solid #dbe4ef;border-radius:6px;margin:13px 14px;padding:16px}
 h2{margin:0 0 10px;font-size:18px;font-weight:900}
-.bt{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border-radius:13px;border:0;padding:10px;font-size:16px;font-weight:900;background:#f9c53a;color:#2a1810;text-align:center}
-.bt.d{background:#2a1810;color:#fff}.bt.l{background:#fff;border:1.5px solid #2a1810}.bt:disabled{opacity:.6}.out{margin:13px 14px}
-.code{width:100%;border:2px solid #2a1810;border-radius:13px;padding:12px;text-align:center;font-size:22px;font-weight:900;letter-spacing:4px;margin-bottom:10px;background:#fff;text-transform:uppercase}
-.nt{font-size:14px;font-weight:500;color:#3d2c20;margin:10px 0 0;line-height:1.6}.err{color:#b3261e;font-weight:700;font-size:14.5px;margin:10px 0 0}.err:empty{display:none}
+.bt{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border-radius:6px;border:0;padding:10px;font-size:16px;font-weight:900;background:#cfe0e8;color:#10264a;text-align:center}
+.bt.d{background:#10264a;color:#fff}.bt.l{background:#fff;border:1.5px solid #10264a}.bt:disabled{opacity:.6}.out{margin:13px 14px}
+.code{width:100%;border:2px solid #10264a;border-radius:6px;padding:12px;text-align:center;font-size:22px;font-weight:900;letter-spacing:4px;margin-bottom:10px;background:#fff;text-transform:uppercase}
+.nt{font-size:14px;font-weight:500;color:#17314e;margin:10px 0 0;line-height:1.6}.err{color:#b3261e;font-weight:700;font-size:14.5px;margin:10px 0 0}.err:empty{display:none}
 .ck{display:flex;gap:9px;font-size:15px;margin:8px 0}.ck i{font-style:normal;width:21px;height:21px;border-radius:6px;background:#2f8a4c;color:#fff;text-align:center;line-height:21px;font-size:13px;font-weight:900;flex:none}
 .f{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:15px;font-weight:700;margin-bottom:12px}
-.in{width:92px;border:1.5px solid #a8937c;border-radius:11px;padding:8px;font-size:20px;font-weight:900;text-align:center;background:#fff}
-.g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.g button,.g a{background:#f6f1ea;border:0;border-radius:13px;text-align:center;padding:10px 2px;font-size:14px;font-weight:700}.g i{display:block;font-style:normal;font-size:23px}
-.it{display:flex;align-items:center;gap:11px;padding:11px 0;border:0;border-top:1px solid #e3d7c7;background:none;width:100%;text-align:left}.it:first-of-type{border-top:0}
-.it b{display:block;font-size:16px}.it small{display:block;font-size:14px;font-weight:500;color:#3d2c20}.it em{margin-left:auto;font-style:normal;font-size:14px;font-weight:700;color:#8a4b2a;white-space:nowrap}
-.dd{background:#b34d20;color:#fff;border-radius:10px;padding:6px 0;width:64px;text-align:center;font-size:14.5px;font-weight:900;flex:none}
+.in{width:92px;border:1.5px solid #425265;border-radius:6px;padding:8px;font-size:20px;font-weight:900;text-align:center;background:#fff}
+.g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.g button,.g a{background:#f3f6f8;border:0;border-radius:6px;text-align:center;padding:10px 2px;font-size:14px;font-weight:700}.g i{display:block;font-style:normal;font-size:23px}
+.it{display:flex;align-items:center;gap:11px;padding:11px 0;border:0;border-top:1px solid #cddae9;background:none;width:100%;text-align:left}.it:first-of-type{border-top:0}
+.it b{display:block;font-size:16px}.it small{display:block;font-size:14px;font-weight:500;color:#17314e}.it em{margin-left:auto;font-style:normal;font-size:14px;font-weight:700;color:#385e89;white-space:nowrap}
+.dd{background:#426ea1;color:#fff;border-radius:6px;padding:6px 0;width:64px;text-align:center;font-size:14.5px;font-weight:900;flex:none}
 .big{font-size:46px;font-weight:900;line-height:1}.big small{font-size:18px}.pos{position:relative;padding-top:32px}
 .sg{display:flex;border-radius:9px;overflow:hidden;font-size:14px;font-weight:900;text-align:center}.sg div{padding:8px 0}
 .pin{position:absolute;top:0;transform:translateX(-50%);background:#c0392b;color:#fff;font-size:13px;font-weight:900;border-radius:99px;padding:3px 10px;white-space:nowrap}
 .ln{position:absolute;top:24px;height:46px;width:3px;margin-left:-1.5px;background:#c0392b}
-.tb{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:6px}.tb button{border:1.5px solid #a8937c;background:#fff;border-radius:99px;padding:0 14px;min-height:40px;font-size:14.5px;font-weight:700}.tb .on{background:#2a1810;color:#f9c53a;border-color:#2a1810}
-.u{width:100%;background:#fff;border:1px solid #d9cab7;border-radius:14px;padding:12px;margin-top:9px;display:flex;gap:11px;align-items:center;text-align:left}
-.u b{display:block;font-size:16px;line-height:1.35}.u small{font-size:14px;font-weight:500;color:#3d2c20}.u em{margin-left:auto;font-style:normal;text-align:center;font-size:13px;font-weight:700;white-space:nowrap}.u em strong{display:block;font-size:22px;line-height:1.15}
+.tb{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:6px}.tb button{border:1.5px solid #425265;background:#fff;border-radius:99px;padding:0 14px;min-height:40px;font-size:14.5px;font-weight:700}.tb .on{background:#10264a;color:#cfe0e8;border-color:#10264a}
+.u{width:100%;background:#fff;border:1px solid #bdcee1;border-radius:6px;padding:12px;margin-top:9px;display:flex;gap:11px;align-items:center;text-align:left}
+.u b{display:block;font-size:16px;line-height:1.35}.u small{font-size:14px;font-weight:500;color:#17314e}.u em{margin-left:auto;font-style:normal;text-align:center;font-size:13px;font-weight:700;white-space:nowrap}.u em strong{display:block;font-size:22px;line-height:1.15}
 .v{color:#fff;border-radius:9px;font-size:14.5px;font-weight:900;padding:6px 0;width:56px;text-align:center;flex:none}
-.a{background:#28783f}.s{background:#2f6b7a}.c{background:#a0530f}.h{background:#6b5748}.w{background:#fff;color:#3d2c20;box-shadow:inset 0 0 0 1.5px #a8937c;font-size:12.5px}
+.a{background:#28783f}.s{background:#3d6594}.c{background:#3f6a9b}.h{background:#425265}.w{background:#fff;color:#17314e;box-shadow:inset 0 0 0 1.5px #425265;font-size:12.5px}
 .lv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.lv div{color:#fff;border-radius:9px;padding:7px 0;text-align:center;font-size:14.5px;font-weight:900}.lv small{display:block;font-size:12.5px;font-weight:700}
-.tag{display:inline-block;border-radius:8px;padding:3px 10px;font-size:14px;font-weight:700;background:#f1e9de;margin:0 5px 5px 0}.ex{background:#b3261e;color:#fff}
-.cmp{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:11px}.cmp div{background:#f6f1ea;border-radius:12px;padding:11px;text-align:center;font-size:14.5px;font-weight:700}.cmp strong{display:block;font-size:32px;line-height:1.2}
-.res{border:1.5px solid;border-radius:14px;padding:12px;display:flex;gap:11px;align-items:center;font-weight:700;font-size:15.5px}
-table{width:100%;border-collapse:collapse;font-size:15px}td{border-top:1px solid #e3d7c7;padding:9px 2px}td:last-child{text-align:right;font-weight:900}
-.nt a{color:#8a4b2a;font-weight:700;text-decoration:underline}.qq{font-size:21px;font-weight:900;line-height:1.45;min-height:92px;margin:6px 0 10px}.tm{font-size:46px;font-weight:900;text-align:center;font-variant-numeric:tabular-nums;margin:4px 0 12px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}.warn{background:#fff3cf;border:1.5px solid #c9962a;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:700;margin:13px 14px 0}
-</style></head><body><div class="app" id="app"></div>
+.tag{display:inline-block;border-radius:8px;padding:3px 10px;font-size:14px;font-weight:700;background:#e4ebf3;margin:0 5px 5px 0}.ex{background:#b3261e;color:#fff}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:11px}.cmp div{background:#f3f6f8;border-radius:6px;padding:11px;text-align:center;font-size:14.5px;font-weight:700}.cmp strong{display:block;font-size:32px;line-height:1.2}
+.res{border:1.5px solid;border-radius:6px;padding:12px;display:flex;gap:11px;align-items:center;font-weight:700;font-size:15.5px}
+table{width:100%;border-collapse:collapse;font-size:15px}td{border-top:1px solid #cddae9;padding:9px 2px}td:last-child{text-align:right;font-weight:900}
+.nt a{color:#385e89;font-weight:700;text-decoration:underline}.qq{font-size:21px;font-weight:900;line-height:1.45;min-height:92px;margin:6px 0 10px}.tm{font-size:46px;font-weight:900;text-align:center;font-variant-numeric:tabular-nums;margin:4px 0 12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}.warn{background:#f0f4f8;border:1.5px solid #81a1c6;border-radius:6px;padding:10px 12px;font-size:14px;font-weight:700;margin:13px 14px 0}
+</style><style id="navy">
+/* 네이비 개편 (2026-12-25) */
+body{background:#e4e8ec;letter-spacing:-.015em}.app{background:#fff}
+.bar{background:#fff;color:#0f1d33;border-bottom:2px solid #10264a}.bar button{color:#0f1d33}.bar b{font-weight:800}.bar .r{color:#2f608f}
+.hero{height:auto;background:#fff;color:#0f1d33;padding:0 18px 4px}.hero h1{font-weight:800;letter-spacing:-.04em;margin-top:18px}.hero i{color:#2f608f}.hero p{color:#435066}
+.card{border:0;border-top:1px solid #dbe2e9;border-radius:0;margin:0 18px;padding:20px 0}h2{font-weight:800;font-size:19px;letter-spacing:-.03em}
+.bt,.bt.d{background:#10264a;color:#fff;font-weight:700}.bt.l{background:#fff;color:#10264a}
+.code{border-width:1.5px}.tb .on{background:#10264a;color:#fff;border-color:#10264a}
+.g button,.g a{background:#eef3f6}.g i{height:32px;color:#2f608f}.g svg{display:inline-block}
+.a{background:#10264a}.s{background:#2f608f}.c,.lv div.c{background:#cfe0e8;color:#10264a}.h,.lv div.h{background:#fff;color:#0f1d33;box-shadow:inset 0 0 0 1.5px #7d8da0}
+.ck i{background:#10264a}.warn{background:#eef3f6;border-color:#6f9cbd}.res{border-color:#c3d6e2}
+.hero::before{content:"";height:180px;margin:0 -18px;background:url(im-ipsi.webp) center/cover;filter:saturate(.62) brightness(1.04)}
+</style>
+</head><body><div class="app" id="app"></div>
 <script>
 const API="__UL_API__",$=s=>document.querySelector(s),E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const L={get(k,d){try{const v=JSON.parse(localStorage.getItem("ulipsi-"+k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem("ulipsi-"+k,JSON.stringify(v))}catch(e){}}};
@@ -57,7 +70,7 @@ let LIST=[],RG="전체",TY="전체",MAX=20,OPEN=false,TI=null;
 /* 학원 앱 입시 일정과 같은 날짜 */
 const DAYS=[["2027-01-04","2027-01-07","2027 정시 원서접수"],["2027-01-11","2027-01-17","정시 가군 전형"],["2027-01-18","2027-01-24","정시 나군 전형"],["2027-01-25","2027-01-31","정시 다군 전형"],["2027-02-05",null,"정시 합격자 발표 마감"],["2027-02-10","2027-02-12","정시 합격자 등록"],["2027-02-19","2027-02-26","추가모집"],["2027-09-20",null,"2028 수시 원서접수 시작"]];
 const QS=["자기소개를 1분 안에 해 주세요.","이 학과에 지원한 이유를 말해 주세요.","제과제빵이나 조리에 관심을 갖게 된 계기는 무엇인가요?","이 학과에 들어오려고 지금까지 무엇을 준비했나요?","고등학교 생활에서 가장 열심히 한 일은 무엇인가요?","본인의 장점과 고치고 싶은 점을 한 가지씩 말해 주세요.","여러 사람과 함께 일할 때 본인은 어떤 역할을 하나요?","함께하는 사람과 의견이 달랐을 때 어떻게 풀었나요?","힘든 일을 끝까지 해낸 경험을 말해 주세요.","본인이 성실하다는 것을 보여 줄 수 있는 일은 무엇인가요?","직접 만들어 본 것 중 가장 기억에 남는 것은 무엇인가요?","가장 자신 있게 만드는 것을 하나 고르고, 만드는 순서를 설명해 주세요.","만들다가 실패한 경험과 다시 해 본 방법을 말해 주세요.","만든 빵이나 음식이 평소와 다르게 나왔다면 무엇부터 확인할 건가요?","빵과 과자는 어떤 점이 다르다고 생각하나요?","주방에서 위생이 중요한 이유는 무엇이라고 생각하나요?","만드는 기술 말고 제과제빵사나 조리사에게 꼭 필요한 것은 무엇일까요?","대학에 들어오면 가장 배우고 싶은 것은 무엇인가요?","졸업 후 어떤 일을 하고 싶나요?","나중에 내 가게를 연다면 무엇부터 준비할 건가요?"];
-const JG=[["적정","a","여유 있음","여유 있게 지원할 수 있어요","#e9f4ec"],["소신","s","비슷함","합격선과 비슷해요","#e8f1f3"],["도전","c","조금 부족","합격선보다 조금 부족해요","#fbefe3"],["어려움","h","많이 부족","합격선과 차이가 커요","#f1ece7"]];
+const JG=[["적정","a","여유 있음","여유 있게 지원할 수 있어요","#e8eef5"],["소신","s","비슷함","합격선과 비슷해요","#eef3f8"],["도전","c","조금 부족","합격선보다 조금 부족해요","#f3f6f8"],["어려움","h","많이 부족","합격선과 차이가 커요","#f3f6f8"]];
 function judge(cut,g){if(cut==null||!g)return null;const d=Math.round((cut-g)*10)/10;return JG[d>=.3?0:d>=-.1?1:d>=-.5?2:3]}
 function pct(g){const B=[5,22,50,78,95],i=Math.min(3,Math.floor(g)-1);return Math.round(B[i]+(B[i+1]-B[i])*(g-1-i))}
 const N=x=>Number(x).toFixed(1),grade=()=>L.get("g",null),favs=()=>L.get("fav",[]),key=x=>x.u+"|"+x.d;
@@ -74,12 +87,12 @@ const V={
  <div class="card"><h2>코드를 넣으면</h2><div class="ck"><i>✓</i>학과별 합격선을 볼 수 있어요</div><div class="ck"><i>✓</i>내 성적으로 적정·소신·도전을 알려 줘요</div><div class="ck"><i>✓</i>진로노트도 함께 쓸 수 있어요</div></div>
  <div class="out"><a class="bt l" href="tel:__UL_TELD__">코드가 없어요 · 학원에 전화</a></div>`},
  home(){const d=days()[0],near=LIST.filter(x=>!x.ex&&/울산|부산/.test(x.rg)).sort((a,b)=>(b.rg==="울산")-(a.rg==="울산")).slice(0,3);
- return bar("퍼스트 합격노트",`<button type="button" class="r" data-go="fav">★ 관심 학과</button>`)+exNote()+`<form class="card" id="gf"><h2>내신만 넣으면 바로 나와요</h2><div class="f"><label for="gi">전 과목 평균 등급 (5등급제)</label><input class="in" id="gi" inputmode="decimal" autocomplete="off" maxlength="4" placeholder="1~5" value="${grade()?N(grade()):""}"></div><button class="bt">갈 수 있는 학과 보기</button><p class="err" id="ge" role="alert"></p></form>
- <div class="card"><div class="g"><button type="button" data-go="result"><i>🏫</i>학과 찾기</button><button type="button" data-go="days"><i>📅</i>입시 일정</button><button type="button" data-go="talk"><i>🎤</i>면접 연습</button><a href="index.html#student"><i>🥐</i>기능사</a></div></div>
+ return bar("퍼스트 합격노트",`<button type="button" class="r" data-go="fav">관심 학과</button>`)+exNote()+`<form class="card" id="gf"><h2>내신만 넣으면 바로 나와요</h2><div class="f"><label for="gi">전 과목 평균 등급 (5등급제)</label><input class="in" id="gi" inputmode="decimal" autocomplete="off" maxlength="4" placeholder="1~5" value="${grade()?N(grade()):""}"></div><button class="bt">갈 수 있는 학과 보기</button><p class="err" id="ge" role="alert"></p></form>
+ <div class="card"><div class="g"><button type="button" data-go="result"><i><svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 10l9-5 9 5-9 5zM7 12v5c3 3 7 3 10 0v-5"/></svg></i>학과 찾기</button><button type="button" data-go="days"><i><svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg></i>입시 일정</button><button type="button" data-go="talk"><i><svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 5a3 3 0 016 0v6a3 3 0 01-6 0zM6 11c0 8 12 8 12 0M12 17v4"/></svg></i>면접 연습</button><a href="index.html#student"><i><svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19l1-5L16 4l4 4L10 18z"/></svg></i>기능사</a></div></div>
  ${d?`<div class="card">${dayRow(d)}</div>`:""}${near.length?`<div class="card"><h2>울산에서 가까운 학과</h2>${near.map(x=>`<button type="button" class="it" data-u="${LIST.indexOf(x)}"><span><b>${E(x.u)}</b><small>${E(x.d)} · ${E(x.rg)} ${E(x.ty)}</small></span><em>자세히 ›</em></button>`).join("")}</div>`:""}<div class="out"><a class="bt l" href="jinronote.html">퍼스트 진로노트 열기 · 적성과 전국 학과</a></div>`},
  result(){const g=grade(),rs=["전체"].concat(NEAR.filter(r=>LIST.some(x=>x.rg===r)),LIST.some(x=>!NEAR.includes(x.rg))?["그 밖"]:[]),l=sorted(LIST.filter(x=>inRg(x)&&inTy(x))),ok=l.filter(x=>{const j=judge(x.cut,g);return j&&JG.indexOf(j)<2}).length;
  let left=0;if(g)left=Math.min(88,Math.max(12,pct(g)));
- return bar(g?"진단 결과":"학과 찾기",`<button type="button" class="r" data-go="fav">★ 관심 학과</button>`)+exNote()+(g?`<div class="card"><div class="big">${N(g)}<small> 등급</small></div><div class="pos"><span class="pin" style="left:${left}%">상위 약 ${pct(g)}%</span><span class="ln" style="left:${pct(g)}%"></span><div class="sg"><div style="width:10%;background:#f9c53a">1</div><div style="width:24%;background:#f7dd94">2</div><div style="width:32%;background:#e6d3bd">3</div><div style="width:24%;background:#cbb097">4</div><div style="width:10%;background:#7a6050;color:#fff">5</div></div></div></div>`:`<div class="out"><button type="button" class="bt" data-go="home">내신 넣고 판정 보기</button></div>`)+
+ return bar(g?"진단 결과":"학과 찾기",`<button type="button" class="r" data-go="fav">관심 학과</button>`)+exNote()+(g?`<div class="card"><div class="big">${N(g)}<small> 등급</small></div><div class="pos"><span class="pin" style="left:${left}%">상위 약 ${pct(g)}%</span><span class="ln" style="left:${pct(g)}%"></span><div class="sg"><div style="width:10%;background:#cfe0e8">1</div><div style="width:24%;background:#d5e0ec">2</div><div style="width:32%;background:#cad7e7">3</div><div style="width:24%;background:#9eb7d4">4</div><div style="width:10%;background:#425265;color:#fff">5</div></div></div></div>`:`<div class="out"><button type="button" class="bt" data-go="home">내신 넣고 판정 보기</button></div>`)+
  `<div class="card"><h2>${g?`내 성적으로 본 학과 · 적정·소신 ${ok}곳`:"학과 "+l.length+"곳"}</h2><div class="tb">${["전체","전문대","4년제"].map(r=>`<button type="button" data-ty="${r}" class="${r===TY?"on":""}" aria-pressed="${r===TY}">${r==="전체"?"전문대+4년제":r}</button>`).join("")}</div><div class="tb">${rs.map(r=>`<button type="button" data-rg="${E(r)}" class="${r===RG?"on":""}" aria-pressed="${r===RG}">${r==="전체"?"모든 지역":E(r)}</button>`).join("")}</div>${l.slice(0,MAX).map(uni).join("")||'<p class="nt">아직 등록된 학과가 없어요.</p>'}${l.length>MAX?`<button type="button" class="bt l" style="margin-top:12px" data-more>학과 ${l.length-MAX}곳 더 보기</button>`:""}<p class="nt">합격선은 5등급제로 바꾼 참고값이에요. 전문대와 4년제는 계산 기준이 달라요. 자세한 기준은 학과를 눌러 확인하세요.</p></div>
  <div class="card"><h2>판정 뜻</h2><div class="lv">${JG.map(j=>`<div class="${j[1]}">${j[0]}<small>${j[2]}</small></div>`).join("")}</div></div>`},
  uni(i){const x=LIST[i];if(!x)return V.home();const g=grade(),j=judge(x.cut,g),on=favs().includes(key(x));
