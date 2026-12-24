@@ -1070,8 +1070,8 @@ function cafeClose(){const o=document.getElementById("cafeOv");if(o)o.hidden=tru
 function ccCalc(){const g=id=>{const e=document.getElementById(id);return e?Math.max(0,+e.value||0):0};const p=g("cP"),cs=[0,1,2,3].map(i=>g("c"+i)),c=cs.reduce((x,y)=>x+y,0),w=n=>Math.round(n).toLocaleString("ko-KR")+"원";
  const r=document.getElementById("rC");if(!r)return;r.textContent=w(c);document.getElementById("rM").textContent=w(p-c);document.getElementById("rR").textContent=p?Math.round(c/p*100)+"%":"-";xput("cost",{p,c:cs})}
 function gdev(){let d="";try{d=localStorage.getItem("fg-dev")||""}catch(e){}if(!d){d=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2));try{localStorage.setItem("fg-dev",d)}catch(e){}}return d}
-function mcCard(){return"";/* 울산판 입시맵·진로맵이 생기면 이 return을 지움 (2026-12-13) */const c=window.MC;if(!c)return"";const a=XA.ipsi,q="?c="+encodeURIComponent(c)+"&d="+encodeURIComponent(gdev());
- return `<div class="card" style="--acc:${a}">${xh(a,"map","입시맵 · 진로맵 내 코드")}<div style="display:flex;align-items:center;gap:10px;margin:2px 0 12px"><b style="font-size:24px;letter-spacing:3px;font-family:ui-monospace,Menlo,monospace">${c}</b><button type="button" class="btn ghost" style="width:auto;padding:6px 12px;margin:0 0 0 auto;font-size:13px" onclick="mcCopy(this)">복사</button></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><a class="btn" href="https://firstgj.github.io/ipsimap/${q}" style="margin:0">입시맵 열기 ›</a><a class="btn ghost" href="https://firstgj.github.io/jinromap/${q}" style="margin:0">진로맵 열기 ›</a></div><p class="note">버튼을 누르면 코드가 자동으로 입력돼요. 코드는 이 휴대폰 1대에서만 쓸 수 있으니 다른 사람에게 알려 주지 마세요.</p></div>`}
+function mcCard(){const c=window.MC;if(!c)return"";const a=XA.ipsi,q="?c="+encodeURIComponent(c);
+ return `<div class="card" style="--acc:${a}">${xh(a,"map","입시맵 내 코드")}<div style="display:flex;align-items:center;gap:10px;margin:2px 0 12px"><b style="font-size:24px;letter-spacing:3px;font-family:ui-monospace,Menlo,monospace">${c}</b><button type="button" class="btn ghost" style="width:auto;padding:6px 12px;margin:0 0 0 auto;font-size:13px" onclick="mcCopy(this)">복사</button></div><a class="btn" href="ipsimap.html${q}" style="margin:0">입시맵 열기 ›</a><p class="note">버튼을 누르면 코드가 자동으로 입력돼요. 코드는 이 휴대폰 1대에서만 쓸 수 있으니 다른 사람에게 알려 주지 마세요.</p></div>`}
 function mcCopy(b){const c=window.MC||"";const ok=()=>{b.textContent="복사됨";setTimeout(()=>b.textContent="복사",1500)};try{navigator.clipboard.writeText(c).then(ok,ok)}catch(e){ok()}}
 function stuBlock(crs){const s=(crs||[]).concat(window.REG||[]).join(" ");let h="";XM="";
  h+=(typeof exEntry==="function"?exEntry():"");
@@ -1911,6 +1911,7 @@ function uPage(k){const u=UC[k];
  <div class="card" style="background:${u.acc};color:#fff;border:0"><small style="display:block;font-size:12.5px;font-weight:800;opacity:.85;margin-bottom:4px">이 과정의 핵심</small><p style="margin:0;font-size:16px;font-weight:700;line-height:1.5">${u.point}</p></div>
  ${u.gov?`<div class="ucmp" style="margin:0 0 14px"><div class="g"><b>국비지원 과정</b><small>내일배움카드로 수강<br>자격증 중심 · 1~3개월<br>지원 유형별 본인부담</small></div><div><b>일반 정규과정</b><small>국비 자격 없이 수강<br>과목·패키지로 깊게<br>취업·창업까지</small></div></div>`:""}
  ${uCards(k)}
+ ${k==="u_diploma"?`<a class="card smpl" href="ipsimap.html"><span class="ico" aria-hidden="true">${XI.map||XI.user}</span><span class="tx"><small>🔒 수강생 코드로 열어요</small><b>퍼스트 입시맵</b><em>내신으로 보는 제과제빵·조리 학과 합격선</em></span><span class="go">열기 ›</span></a>`:""}
  <div class="card trial"><h3>수강료 조회 · 상담 신청</h3><p>수강료가 궁금하거나 상담이 필요하시면 신청서를 남겨 주세요. 확인 후 바로 연락드려요.</p>
   <a class="btn" href="ask.html?t=fee&from=course&cs=${encodeURIComponent(u.title)}" style="background:#f9c53a;color:#2a1810;margin:0 0 8px">💰 수강료 조회 ›</a>
   <a class="btn" href="ask.html?t=online&from=course&cs=${encodeURIComponent(u.title)}" style="background:#2a1810;color:#fff">💬 온라인 상담</a>
@@ -2100,7 +2101,7 @@ function cAsk(det){try{if(cAskIO){cAskIO.disconnect();cAskIO=null}
 addEventListener("hashchange",render);
 try{if("serviceWorker" in navigator&&location.protocol==="https:"&&window===window.top&&!location.hostname.endsWith("claude.ai")&&!location.hostname.includes("claudeusercontent"))navigator.serviceWorker.register("sw.js")}catch(e){}
 /* 새 버전 자동 적용 (2026-12-05 수정): sw.js의 버전 번호를 확인해서 다를 때만 한 번 새로 불러와요. */
-try{if(location.protocol==="https:"){const APPV="gjapp-v217";let need=false;
+try{if(location.protocol==="https:"){const APPV="gjapp-v218";let need=false;
  const busy=()=>document.querySelector(".sheet.on")||(document.activeElement&&/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName));
  const go=v=>{try{if(sessionStorage.getItem("gjrl")===v)return;sessionStorage.setItem("gjrl",v)}catch(_){return}if(busy()){need=v;return}location.reload()};
  const chk=()=>fetch("sw.js?v="+Date.now(),{cache:"no-store"}).then(r=>r.text()).then(t=>{const m=t.match(/gjapp-v\d+/);if(m&&m[0]!==APPV)go(m[0])}).catch(()=>{});
